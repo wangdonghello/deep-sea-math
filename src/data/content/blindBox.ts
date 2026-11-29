@@ -1,8 +1,8 @@
 /**
  * 盲盒奖励表与抽取规则（v4.3）。
  *
- * 奖励按概率从大到小：经验 21、食物 18、玩具 15、小狗 12、小猫 10、仓鼠 8、
- * 狮子 6、老虎 4.5、东海龙王 2、应龙 1.5、烛龙 1、青龙 0.5、
+ * 奖励按概率从大到小：经验 18.5、磷虾布丁 17.5、发光球 15、小狗 12、小猫 10、
+ * 仓鼠 8、狮子 6、老虎 4.5、熔岩布丁 3、东海龙王 2、应龙 1.5、烛龙 1、青龙 0.5、
  * 白虎 0.3、朱雀 0.15、玄武 0.05。
  *
  * - 动物唯一：已拥有的动物不再进入抽取池；食物、玩具、经验可以重复抽到。
@@ -27,14 +27,15 @@ export interface BlindBoxReward {
 }
 
 export const BLIND_BOX_REWARDS: readonly BlindBoxReward[] = [
-  { id: 'blind-xp', kind: 'xp', name: '经验 +25', emoji: '✨', weight: 21, xp: 25 },
-  { id: 'krill-pudding', kind: 'snack', name: '磷虾布丁', emoji: '🍮', weight: 18, itemId: 'krill-pudding' },
+  { id: 'blind-xp', kind: 'xp', name: '经验 +25', emoji: '✨', weight: 18.5, xp: 25 },
+  { id: 'krill-pudding', kind: 'snack', name: '磷虾布丁', emoji: '🍮', weight: 17.5, itemId: 'krill-pudding' },
   { id: 'glow-ball', kind: 'toy', name: '发光球', emoji: '🎾', weight: 15, itemId: 'glow-ball' },
   { id: 'companion-dog', kind: 'animal', name: '小狗', emoji: '🐶', weight: 12 },
   { id: 'companion-cat', kind: 'animal', name: '小猫', emoji: '🐱', weight: 10 },
   { id: 'companion-hamster', kind: 'animal', name: '仓鼠', emoji: '🐹', weight: 8 },
   { id: 'companion-lion', kind: 'animal', name: '狮子', emoji: '🦁', weight: 6 },
   { id: 'companion-tiger', kind: 'animal', name: '老虎', emoji: '🐯', weight: 4.5 },
+  { id: 'lava-pudding', kind: 'snack', name: '熔岩布丁', emoji: '🌋', weight: 3, itemId: 'lava-pudding' },
   { id: 'companion-dragon', kind: 'animal', name: '东海龙王', emoji: '🐉', weight: 2 },
   { id: 'companion-yinglong', kind: 'animal', name: '应龙', emoji: '🐲', weight: 1.5 },
   { id: 'companion-zhulong', kind: 'animal', name: '烛龙', emoji: '🔥', weight: 1 },
