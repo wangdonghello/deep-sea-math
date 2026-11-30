@@ -1,4 +1,5 @@
 import { isSessionPerfect, resolveLedger } from '@/domain/economy/ledger'
+import { SPIRIT_SHARDS_PER_UNLOCK } from '@/data/content/spirits'
 import { petItemById } from '@/data/content/petCatalog'
 import { levelFromXp, stageFromLevel, type PetStage } from './growth'
 import type { DomainEvent } from '@/domain/model/types'
@@ -33,6 +34,12 @@ export interface PetState {
   readonly nextTicketBoost: boolean
   /** 已拥有的动物伙伴 id（每种唯一）。 */
   readonly ownedAnimals: readonly string[]
+  /** 深海精灵碎片：精灵 id → 当前碎片数。 */
+  readonly spiritShards: Readonly<Record<string, number>>
+  /** 已集齐 3 片碎片的精灵 id。 */
+  readonly unlockedSpirits: readonly string[]
+  /** 今天是否已经签到（UTC 日）。 */
+  readonly checkedInToday: boolean
   /** 主宠物 id：进入房间时默认展示。 */
   readonly mainPetId: string
   /** 每只宠物的独立成长状态（小鲸鱼 + 盲盒动物）。 */
@@ -93,6 +100,8 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
   // 第一张券不能因为还没有宠物就消失。历史完成也会计入，作为老档案的迁移补偿。
   const ticketDays = new Set<string>()
   const completedSessionsByDay = new Map<string, string[]>()
+  const spiritShards: Record<string, number> = {}
+  const checkinDays = new Set<string>()
   for (const event of sorted) {
     if (event.profileId !== profileId || event.type !== 'session-completed') continue
     const day = dayKey(event.occurredAt)
@@ -101,6 +110,12 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
     sessions.push(event.sessionId)
     completedSessionsByDay.set(day, sessions)
   }
+  for (const event of sorted) {
+    if (event.profileId !== profileId || event.type !== 'daily-checkin') continue
+    spiritShards[event.spiritId] = (spiritShards[event.spiritId] ?? 0) + 1
+    checkinDays.add(dayKey(event.occurredAt))
+  }
+
   let adopted = false
   let hatched = false
   let petId: string | null = null
@@ -252,6 +267,9 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
     tickets: Math.max(0, ticketDays.size - openedBoxes),
     nextTicketBoost,
     ownedAnimals: [...ownedAnimals].sort(),
+    spiritShards,
+    unlockedSpirits: Object.keys(spiritShards).filter((id) => spiritShards[id] >= SPIRIT_SHARDS_PER_UNLOCK).sort(),
+    checkedInToday: checkinDays.has(dayKey(now)),
     mainPetId,
     pets,
     hunger,

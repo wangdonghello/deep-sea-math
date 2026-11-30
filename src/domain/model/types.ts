@@ -383,6 +383,7 @@ export const EVENT_TYPES = [
   'blind-box-opened',
   'main-pet-set',
   'free-practice-answered',
+  'daily-checkin',
 ] as const
 
 /** 事件类型字面量，与 {@link EVENT_TYPES} 一一对应。 */
@@ -593,6 +594,13 @@ export interface FreePracticeAnsweredEvent extends EventBase {
   specialCategory?: string
 }
 
+/** 每日签到：获得一枚深海精灵碎片。 */
+export interface DailyCheckinEvent extends EventBase {
+  type: 'daily-checkin'
+  /** 获得碎片的精灵 id（见 `data/content/spirits`）。 */
+  spiritId: string
+}
+
 /** 设置主宠物：进入宠物房间时默认展示它。 */
 export interface MainPetSetEvent extends EventBase {
   type: 'main-pet-set'
@@ -676,3 +684,4 @@ export type DomainEvent =
   | BlindBoxOpenedEvent
   | MainPetSetEvent
   | FreePracticeAnsweredEvent
+  | DailyCheckinEvent

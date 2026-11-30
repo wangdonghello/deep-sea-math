@@ -133,6 +133,7 @@ describe('domain/model: 事件 union', () => {
       'blind-box-opened': true,
       'main-pet-set': true,
       'free-practice-answered': true,
+      'daily-checkin': true,
     }
 
     expect(Object.keys(exhaustive).sort()).toEqual([...EVENT_TYPES].sort())

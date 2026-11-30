@@ -25,6 +25,7 @@ import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 
 import { ANIMAL_REWARDS, BLIND_BOX_REWARDS, type BlindBoxReward } from '@/data/content/blindBox'
 import { FOOD_ITEMS, TOY_ITEMS } from '@/data/content/petCatalog'
+import { SPIRIT_REWARDS } from '@/data/content/spirits'
 import type { PetItem } from '@/data/content/petCatalog'
 import { decayedHunger, levelFromXp, levelProgress, stageFromLevel } from '@/domain/pet/growth'
 import { MAX_PET_PER_DAY, MAX_PLAY_PER_DAY } from '@/domain/pet/petProjection'
@@ -67,6 +68,7 @@ const {
   play,
   openBlindBox,
   setMainPet,
+  checkIn,
 } = usePet({
   store: props.store,
   profileId: () => props.profileId,
@@ -152,6 +154,28 @@ function closeBox(): void {
 const busy = ref(false)
 
 const noProfile = computed(() => props.profileId === null)
+const checkinBusy = ref(false)
+const checkinResult = ref('')
+
+function spiritImage(image: string): string {
+  return `${import.meta.env.BASE_URL}spirits/${image}`
+}
+
+async function onCheckIn(): Promise<void> {
+  if (checkinBusy.value || state.value.checkedInToday) return
+  checkinBusy.value = true
+  checkinResult.value = ''
+  try {
+    const result = await checkIn()
+    checkinResult.value = result.unlocked
+      ? `集齐 ${result.shards} 枚碎片，${result.spirit.name} 精灵出现了！`
+      : `获得「${result.spirit.name}」碎片 1 枚（${result.shards}/3）。`
+  } catch (err) {
+    checkinResult.value = err instanceof Error ? err.message : '签到没成功，再试一次吧'
+  } finally {
+    checkinBusy.value = false
+  }
+}
 
 const displayName = computed(() => {
   if (!state.value.adopted) return '还没有宠物'
@@ -630,6 +654,27 @@ onBeforeUnmount(() => {
           </button>
         </section>
       </template>
+
+        <section class="pet-room__signin" aria-label="每日签到">
+          <header class="pet-room__signin-head">
+            <span>📅 每日签到</span>
+            <button type="button" data-testid="daily-checkin" :disabled="checkinBusy || state.checkedInToday" @click="onCheckIn">
+              {{ state.checkedInToday ? '今日已签到' : (checkinBusy ? '签到中…' : '签到领碎片') }}
+            </button>
+          </header>
+          <p class="pet-room__signin-note">每天领 1 枚随机深海精灵碎片，集齐 3 枚合成一只精灵。</p>
+          <div class="pet-room__spirits">
+            <article v-for="spirit in SPIRIT_REWARDS" :key="spirit.id" class="pet-room__spirit" :class="{ 'is-unlocked': state.unlockedSpirits.includes(spirit.id) }">
+              <img :src="spiritImage(spirit.image)" :alt="spirit.name" loading="lazy">
+              <div>
+                <strong>{{ spirit.emoji }} {{ spirit.name }}</strong>
+                <small v-if="state.unlockedSpirits.includes(spirit.id)">已合成</small>
+                <small v-else>碎片 {{ state.spiritShards[spirit.id] ?? 0 }} / 3</small>
+              </div>
+            </article>
+          </div>
+          <p v-if="checkinResult" class="pet-room__signin-result" data-testid="daily-checkin-result">{{ checkinResult }}</p>
+        </section>
 
         <section class="pet-room__blindbox" aria-label="盲盒">
           <header class="pet-room__blindbox-head">
@@ -1498,6 +1543,18 @@ onBeforeUnmount(() => {
 .pet-room__onboarding-open { background: #ffd479; color: #3a2412; }
 .pet-room__onboarding-note { font-size: var(--ds-font-size-caption); }
 
+.pet-room__signin { display: grid; gap: var(--ds-space-sm); padding: var(--ds-space-md); border: 1px solid var(--ds-glass-border); border-radius: var(--ds-radius-lg); background: rgb(7 24 42 / 78%); }
+.pet-room__signin-head { display: flex; align-items: center; justify-content: space-between; gap: var(--ds-space-sm); color: var(--ds-text-primary); font-weight: 700; }
+.pet-room__signin-head button { min-height: 2.2rem; padding: 0 .8rem; border: 1px solid var(--ds-glow-primary); border-radius: var(--ds-radius-pill); background: rgb(24 78 116 / 82%); color: var(--ds-text-primary); font: inherit; font-size: .75rem; }
+.pet-room__signin-head button:disabled { opacity: .55; }
+.pet-room__signin-note, .pet-room__signin-result { margin: 0; color: var(--ds-text-secondary); font-size: .78rem; line-height: 1.5; }
+.pet-room__signin-result { color: #9ef0b8; }
+.pet-room__spirits { display: flex; gap: var(--ds-space-sm); overflow-x: auto; }
+.pet-room__spirit { display: flex; flex: 0 0 auto; align-items: center; gap: .5rem; padding: .4rem; border: 1px solid var(--ds-glass-border); border-radius: var(--ds-radius-md); opacity: .72; }
+.pet-room__spirit.is-unlocked { opacity: 1; border-color: rgb(126 224 168 / 55%); }
+.pet-room__spirit img { width: 3.4rem; height: 3.4rem; border-radius: .5rem; object-fit: cover; }
+.pet-room__spirit strong { display: block; color: var(--ds-text-primary); font-size: .78rem; }
+.pet-room__spirit small { color: var(--ds-text-secondary); font-size: .68rem; }
 .pet-room__blindbox {
   display: grid;
   gap: var(--ds-space-sm);

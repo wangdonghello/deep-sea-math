@@ -293,7 +293,8 @@ function foldEvent(
     event.type === 'item-purchased' ||
     event.type === 'blind-box-opened' ||
     event.type === 'main-pet-set' ||
-    event.type === 'free-practice-answered'
+    event.type === 'free-practice-answered' ||
+    event.type === 'daily-checkin'
   ) {
     return draft
   }

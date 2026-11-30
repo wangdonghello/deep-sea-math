@@ -286,6 +286,20 @@ describe('replayPet 盲盒', () => {
     expect(replayPet(imperfect, 'p1', 10).nextTicketBoost).toBe(false)
   })
 
+  it('每日签到累计碎片，3 片合成精灵', () => {
+    const events: DomainEvent[] = Array.from({ length: 3 }, (_, i) => ({
+      eventId: `checkin-${i}`, profileId: 'p1', occurredAt: i + 1,
+      type: 'daily-checkin' as const, spiritId: 'spirit-anglerfish',
+    }))
+    const pet = replayPet(events, 'p1', day * 2)
+    expect(pet.spiritShards['spirit-anglerfish']).toBe(3)
+    expect(pet.unlockedSpirits).toContain('spirit-anglerfish')
+    expect(pet.checkedInToday).toBe(false)
+    const today = replayPet([...events, { eventId: 'today', profileId: 'p1', occurredAt: day * 2, type: 'daily-checkin', spiritId: 'spirit-uglyfish' }], 'p1', day * 2)
+    expect(today.checkedInToday).toBe(true)
+    expect(today.spiritShards['spirit-uglyfish']).toBe(1)
+  })
+
   it('经验与动物奖励生效，动物不重复', () => {
     const events: DomainEvent[] = [
       adopted,

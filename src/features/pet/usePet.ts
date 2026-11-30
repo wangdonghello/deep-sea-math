@@ -19,6 +19,7 @@ import { computed, ref, toValue, watch, type MaybeRefOrGetter } from 'vue'
 
 import { drawBlindBox, type BlindBoxDraw } from '@/data/content/blindBox'
 import { petItemById } from '@/data/content/petCatalog'
+import { SPIRIT_REWARDS, SPIRIT_SHARDS_PER_UNLOCK, type SpiritReward } from '@/data/content/spirits'
 import { randomUuid } from '@/domain/crypto/randomUuid'
 import { trackPetAdopted } from '@/shared/analytics'
 import {
@@ -281,6 +282,22 @@ export function usePet(options: {
     })
   }
 
+  /** 每日签到：随机获得一枚深海精灵碎片，3 片自动合成。 */
+  function checkIn(): Promise<{ spirit: SpiritReward; shards: number; unlocked: boolean }> {
+    const profileId = toValue(options.profileId)
+    if (profileId === null) throw new Error('没有选择档案')
+    return enqueue(async () => {
+      const current = snapshot(profileId)
+      if (current.checkedInToday) throw new Error('今天已经签到过了')
+      const spirit = SPIRIT_REWARDS[Math.floor((options.random ?? Math.random)() * SPIRIT_REWARDS.length)]
+      await append([{
+        ...base(profileId), eventId: randomUuid(), type: 'daily-checkin', spiritId: spirit.id,
+      }], profileId)
+      const shards = (current.spiritShards[spirit.id] ?? 0) + 1
+      return { spirit, shards, unlocked: shards >= SPIRIT_SHARDS_PER_UNLOCK }
+    })
+  }
+
   /** 把某只已拥有的宠物设为主宠物。 */
   function setMainPet(petId: string): Promise<void> {
     const profileId = toValue(options.profileId)
@@ -323,5 +340,5 @@ export function usePet(options: {
   }
 
   watch(() => toValue(options.profileId), () => { void load() }, { immediate: true })
-  return { events, state, loading, error, load, buy, feed, pet, play, openBlindBox, setMainPet, answerFreePractice }
+  return { events, state, loading, error, load, buy, feed, pet, play, openBlindBox, setMainPet, answerFreePractice, checkIn }
 }
