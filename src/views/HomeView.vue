@@ -36,6 +36,7 @@ import type { DomainEvent, Question } from '@/domain/model/types'
 import { randomUuid } from '@/domain/crypto/randomUuid'
 import FreePracticePanel from '@/features/pet/FreePracticePanel.vue'
 import SpecialPracticePanel from '@/features/mathPractice/SpecialPracticePanel.vue'
+import SeasonHub from '@/features/mathPractice/SeasonHub.vue'
 
 const props = defineProps<{
   store: HomeStore
@@ -282,6 +283,9 @@ onMounted(async () => {
           @close="specialPracticeOpen = false" />
         <p v-if="practiceError !== ''" class="home__practice-error" role="alert">{{ practiceError }}</p>
       </section>
+
+      <SeasonHub v-if="activeSubject === 'math' && home.profile.value !== null"
+        :profile-id="home.profile.value.profileId" :store="props.store" :clock="props.clock" />
 
       <button v-if="activeSubject === 'chinese'" type="button" class="home__chinese" data-testid="start-chinese" @click="emit('start-chinese')">
         🀄 语文探险 <small>每天 6 题 · 拼音/识字/阅读</small>

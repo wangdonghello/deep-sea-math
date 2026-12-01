@@ -314,6 +314,22 @@ describe('replayPet 盲盒', () => {
     expect(replayPet(events, 'p1', 10).seasonOutfits).toContain('S1')
   })
 
+  it('答对 3 道赛季题得 3 枚币，兑换赛季蛋得 3 片碎片', () => {
+    const events: DomainEvent[] = Array.from({ length: 3 }, (_, i) => ({
+      eventId: `season-${i}`, profileId: 'p1', occurredAt: i + 1,
+      type: 'season-answered' as const, seasonId: 'S1', questionId: `q${i}`, correct: true,
+    }))
+    expect(replayPet(events, 'p1', 10).seasonCoins).toBe(3)
+    events.push({
+      eventId: 'egg', profileId: 'p1', occurredAt: 10, type: 'season-egg-opened',
+      seasonId: 'S1', spiritId: 'spirit-anglerfish', cost: 3, shards: 3,
+    })
+    const pet = replayPet(events, 'p1', 10)
+    expect(pet.seasonCoins).toBe(0)
+    expect(pet.spiritShards['spirit-anglerfish']).toBe(3)
+    expect(pet.unlockedSpirits).toContain('spirit-anglerfish')
+  })
+
   it('经验与动物奖励生效，动物不重复', () => {
     const events: DomainEvent[] = [
       adopted,

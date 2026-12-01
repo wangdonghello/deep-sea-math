@@ -385,6 +385,7 @@ export const EVENT_TYPES = [
   'free-practice-answered',
   'daily-checkin',
   'season-answered',
+  'season-egg-opened',
 ] as const
 
 /** 事件类型字面量，与 {@link EVENT_TYPES} 一一对应。 */
@@ -610,6 +611,16 @@ export interface SeasonAnsweredEvent extends EventBase {
   correct: boolean
 }
 
+/** 赛季蛋：消耗赛季币兑换并孵化一枚随机精灵碎片。 */
+export interface SeasonEggOpenedEvent extends EventBase {
+  type: 'season-egg-opened'
+  seasonId: string
+  spiritId: string
+  cost: number
+  /** 蛋里含有的碎片数；当前为 3，正好合成一只精灵。 */
+  shards: number
+}
+
 /** 设置主宠物：进入宠物房间时默认展示它。 */
 export interface MainPetSetEvent extends EventBase {
   type: 'main-pet-set'
@@ -695,3 +706,4 @@ export type DomainEvent =
   | FreePracticeAnsweredEvent
   | DailyCheckinEvent
   | SeasonAnsweredEvent
+  | SeasonEggOpenedEvent

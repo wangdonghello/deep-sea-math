@@ -43,6 +43,8 @@ export interface PetState {
   readonly checkedInToday: boolean
   /** 赛季已答对的题目：赛季 id → 题目 id 去重列表。 */
   readonly seasonCorrect: Readonly<Record<string, readonly string[]>>
+  /** 可用赛季币：每答对一道赛季题 +1，兑换赛季蛋 -3。 */
+  readonly seasonCoins: number
   /** 已集齐 3 颗星的赛季装扮 id。 */
   readonly seasonOutfits: readonly string[]
   /** 主宠物 id：进入房间时默认展示。 */
@@ -108,6 +110,7 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
   const spiritShards: Record<string, number> = {}
   const checkinDays = new Set<string>()
   const seasonCorrect: Record<string, Set<string>> = {}
+  let seasonCoinsSpent = 0
   for (const event of sorted) {
     if (event.profileId !== profileId || event.type !== 'session-completed') continue
     const day = dayKey(event.occurredAt)
@@ -123,7 +126,13 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
   }
 
   for (const event of sorted) {
-    if (event.profileId !== profileId || event.type !== 'season-answered' || !event.correct) continue
+    if (event.profileId !== profileId) continue
+    if (event.type === 'season-egg-opened') {
+      spiritShards[event.spiritId] = (spiritShards[event.spiritId] ?? 0) + event.shards
+      seasonCoinsSpent += event.cost
+      continue
+    }
+    if (event.type !== 'season-answered' || !event.correct) continue
     const set = seasonCorrect[event.seasonId] ?? new Set<string>()
     set.add(event.questionId)
     seasonCorrect[event.seasonId] = set
@@ -283,6 +292,7 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
     spiritShards,
     unlockedSpirits: Object.keys(spiritShards).filter((id) => spiritShards[id] >= SPIRIT_SHARDS_PER_UNLOCK).sort(),
     seasonCorrect: Object.fromEntries(Object.entries(seasonCorrect).map(([id, set]) => [id, [...set].sort()])),
+    seasonCoins: Math.max(0, Object.values(seasonCorrect).reduce((sum, set) => sum + set.size, 0) - seasonCoinsSpent),
     seasonOutfits: Object.entries(seasonCorrect)
       .filter(([, set]) => set.size >= SEASON_STARS_TO_UNLOCK)
       .map(([id]) => id)

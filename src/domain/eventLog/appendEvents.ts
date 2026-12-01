@@ -86,6 +86,7 @@ export function logicalEventKey(event: DomainEvent): string | null {
     case 'free-practice-answered':
     case 'daily-checkin':
     case 'season-answered':
+    case 'season-egg-opened':
       return null
   }
 }

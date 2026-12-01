@@ -295,7 +295,8 @@ function foldEvent(
     event.type === 'main-pet-set' ||
     event.type === 'free-practice-answered' ||
     event.type === 'daily-checkin' ||
-    event.type === 'season-answered'
+    event.type === 'season-answered' ||
+    event.type === 'season-egg-opened'
   ) {
     return draft
   }
