@@ -298,6 +298,22 @@ export function usePet(options: {
     })
   }
 
+  /** 用 3 枚赛季币兑换赛季蛋：随机获得一只深海精灵的 3 枚碎片。 */
+  function exchangeSeasonEgg(): Promise<{ spirit: SpiritReward }> {
+    const profileId = toValue(options.profileId)
+    if (profileId === null) throw new Error('没有选择档案')
+    return enqueue(async () => {
+      const current = snapshot(profileId)
+      if (current.seasonCoins < 3) throw new Error('还差几枚赛季币，先做赛季题吧')
+      const spirit = SPIRIT_REWARDS[Math.floor((options.random ?? Math.random)() * SPIRIT_REWARDS.length)]
+      await append([{
+        ...base(profileId), eventId: randomUuid(), type: 'season-egg-opened',
+        seasonId: 'S1', spiritId: spirit.id, cost: 3, shards: 3,
+      }], profileId)
+      return { spirit }
+    })
+  }
+
   /** 赛季题：写入一条答题记录；答对且集齐 3 题即解锁当季装扮。 */
   function answerSeason(seasonId: string, questionId: string, correct: boolean): Promise<void> {
     const profileId = toValue(options.profileId)
@@ -351,5 +367,5 @@ export function usePet(options: {
   }
 
   watch(() => toValue(options.profileId), () => { void load() }, { immediate: true })
-  return { events, state, loading, error, load, buy, feed, pet, play, openBlindBox, setMainPet, answerFreePractice, checkIn, answerSeason }
+  return { events, state, loading, error, load, buy, feed, pet, play, openBlindBox, setMainPet, answerFreePractice, checkIn, answerSeason, exchangeSeasonEgg }
 }
