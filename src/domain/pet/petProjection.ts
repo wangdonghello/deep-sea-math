@@ -1,6 +1,6 @@
 import { isSessionPerfect, resolveLedger } from '@/domain/economy/ledger'
 import { PERFECT_SESSIONS_PER_SHINY, SPIRIT_SHARDS_PER_UNLOCK } from '@/data/content/spirits'
-import { SEASON_STARS_TO_UNLOCK } from '@/data/content/seasons'
+import { SEASON_CORRECT_PER_COIN, SEASON_STARS_TO_UNLOCK } from '@/data/content/seasons'
 import { petItemById } from '@/data/content/petCatalog'
 import { levelFromXp, stageFromLevel, type PetStage } from './growth'
 import type { DomainEvent } from '@/domain/model/types'
@@ -49,6 +49,8 @@ export interface PetState {
   readonly seasonOutfits: readonly string[]
   /** 已获得的异色精灵 id。 */
   readonly shinySpirits: readonly string[]
+  /** 已获得的赛季换装精灵 id。 */
+  readonly seasonSkins: readonly string[]
   /** 累计全对题组数。 */
   readonly perfectSessions: number
   /** 当前可领取的异色精灵数量。 */
@@ -118,6 +120,7 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
   const seasonCorrect: Record<string, Set<string>> = {}
   const completedSessionIds = new Set<string>()
   const shinySpirits = new Set<string>()
+  const seasonSkins = new Set<string>()
   let seasonCoinsSpent = 0
   for (const event of sorted) {
     if (event.profileId !== profileId || event.type !== 'session-completed') continue
@@ -137,7 +140,8 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
   for (const event of sorted) {
     if (event.profileId !== profileId) continue
     if (event.type === 'season-egg-opened') {
-      spiritShards[event.spiritId] = (spiritShards[event.spiritId] ?? 0) + event.shards
+      if (event.skinId !== undefined) seasonSkins.add(event.skinId)
+      else spiritShards[event.spiritId] = (spiritShards[event.spiritId] ?? 0) + (event.shards ?? 3)
       seasonCoinsSpent += event.cost
       continue
     }
@@ -309,12 +313,13 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
     spiritShards,
     unlockedSpirits: Object.keys(spiritShards).filter((id) => spiritShards[id] >= SPIRIT_SHARDS_PER_UNLOCK).sort(),
     seasonCorrect: Object.fromEntries(Object.entries(seasonCorrect).map(([id, set]) => [id, [...set].sort()])),
-    seasonCoins: Math.max(0, Object.values(seasonCorrect).reduce((sum, set) => sum + set.size, 0) - seasonCoinsSpent),
+    seasonCoins: Math.max(0, Math.floor(Object.values(seasonCorrect).reduce((sum, set) => sum + set.size, 0) / SEASON_CORRECT_PER_COIN) - seasonCoinsSpent),
     seasonOutfits: Object.entries(seasonCorrect)
       .filter(([, set]) => set.size >= SEASON_STARS_TO_UNLOCK)
       .map(([id]) => id)
       .sort(),
     shinySpirits: [...shinySpirits].sort(),
+    seasonSkins: [...seasonSkins].sort(),
     perfectSessions,
     availableShiny,
     checkedInToday: checkinDays.has(dayKey(now)),

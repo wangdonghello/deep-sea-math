@@ -2,8 +2,7 @@
 /** 学习 → 数学 → 赛季专用：做赛季题赚币，3 币兑换赛季蛋。 */
 import { computed, onMounted, ref, watch } from 'vue'
 
-import { SEASONS } from '@/data/content/seasons'
-import { SPIRIT_REWARDS } from '@/data/content/spirits'
+import { SEASON_CORRECT_PER_COIN, SEASON_SKINS, SEASONS } from '@/data/content/seasons'
 import type { DomainEvent, SeasonEggOpenedEvent } from '@/domain/model/types'
 import SeasonChallengePanel from './SeasonChallengePanel.vue'
 
@@ -16,6 +15,7 @@ const props = defineProps<{
   profileId: string | null
   store: SeasonStore
   clock?: () => number
+  subject?: 'math' | 'chinese'
 }>()
 
 const events = ref<readonly DomainEvent[]>([])
@@ -39,7 +39,7 @@ const spent = computed(() => events.value
   .reduce((sum, event) => sum + event.cost, 0))
 
 const earned = computed(() => Object.values(correctBySeason.value).reduce((sum, ids) => sum + ids.length, 0))
-const coins = computed(() => Math.max(0, earned.value - spent.value))
+const coins = computed(() => Math.max(0, Math.floor(earned.value / SEASON_CORRECT_PER_COIN) - spent.value))
 
 async function load(): Promise<void> {
   if (props.profileId === null) return
@@ -80,13 +80,13 @@ async function exchangeEgg(): Promise<void> {
   busy.value = true
   message.value = ''
   try {
-    const spirit = SPIRIT_REWARDS[Math.floor(Math.random() * SPIRIT_REWARDS.length)]
+    const skin = SEASON_SKINS[Math.floor(Math.random() * SEASON_SKINS.length)]
     const event: DomainEvent = {
       eventId: crypto.randomUUID(), profileId: props.profileId, occurredAt: (props.clock ?? Date.now)(),
-      type: 'season-egg-opened', seasonId: activeSeasonId.value ?? 'S1', spiritId: spirit.id, cost: 3, shards: 3,
+      type: 'season-egg-opened', seasonId: skin.seasonId, spiritId: skin.baseId, cost: 3, skinId: skin.id,
     }
     events.value = await props.store.appendEvents([event])
-    message.value = `赛季蛋孵出了「${spirit.name}」碎片 3 枚，已合成精灵！`
+    message.value = `赛季蛋孵出了换装精灵「${skin.name}」！`
   } catch {
     message.value = '兑换失败，再试一次吧。'
   } finally {
@@ -100,7 +100,7 @@ async function exchangeEgg(): Promise<void> {
     <header class="season-hub__head">
       <div>
         <strong>🏆 赛季专用</strong>
-        <small>做赛季数学题赚赛季币，3 枚兑换赛季蛋</small>
+        <small>做{{ props.subject === 'chinese' ? '赛季语文题' : '赛季数学题' }}，答对 2 题 = 1 赛季币</small>
       </div>
       <span class="season-hub__coins" data-testid="season-coins">🪙 {{ coins }}</span>
     </header>
@@ -113,7 +113,7 @@ async function exchangeEgg(): Promise<void> {
       </button>
     </div>
     <SeasonChallengePanel v-if="activeSeasonId !== null" :season="SEASONS.find((season) => season.id === activeSeasonId)!"
-      :answered="correctBySeason[activeSeasonId] ?? []" @answer="onAnswer" @close="activeSeasonId = null" />
+      :answered="correctBySeason[activeSeasonId] ?? []" :subject="props.subject ?? 'math'" @answer="onAnswer" @close="activeSeasonId = null" />
     <button type="button" class="season-hub__exchange" data-testid="exchange-egg" :disabled="coins < 3 || busy" @click="exchangeEgg">
       🥚 兑换赛季蛋（3 币）
     </button>

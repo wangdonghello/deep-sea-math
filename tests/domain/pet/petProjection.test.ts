@@ -314,8 +314,8 @@ describe('replayPet 盲盒', () => {
     expect(replayPet(events, 'p1', 10).seasonOutfits).toContain('S1')
   })
 
-  it('答对 3 道赛季题得 3 枚币，兑换赛季蛋得 3 片碎片', () => {
-    const events: DomainEvent[] = Array.from({ length: 3 }, (_, i) => ({
+  it('答对 6 道赛季题得 3 枚币，兑换赛季蛋得 3 片碎片', () => {
+    const events: DomainEvent[] = Array.from({ length: 6 }, (_, i) => ({
       eventId: `season-${i}`, profileId: 'p1', occurredAt: i + 1,
       type: 'season-answered' as const, seasonId: 'S1', questionId: `q${i}`, correct: true,
     }))

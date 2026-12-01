@@ -5,6 +5,7 @@ import TabBar from '@/features/home/TabBar.vue'
 import { usePet, type PetStore } from '@/features/pet/usePet'
 import { DECOR_ITEMS, FOOD_ITEMS, TOY_ITEMS, type PetItem } from '@/data/content/petCatalog'
 import { SPIRIT_REWARDS } from '@/data/content/spirits'
+import { SEASON_SKINS } from '@/data/content/seasons'
 
 const props = defineProps<{
   profileId: string | null
@@ -29,7 +30,7 @@ async function exchangeEgg(): Promise<void> {
   eggMessage.value = ''
   try {
     const result = await pet.exchangeSeasonEgg()
-    eggMessage.value = `赛季蛋孵出了「${result.spirit.name}」碎片 3 枚，已合成精灵！`
+    eggMessage.value = `赛季蛋孵出了换装精灵「${result.skin.name}」！`
   } catch (err) {
     eggMessage.value = err instanceof Error ? err.message : '兑换失败，再试一次吧'
   } finally {
@@ -161,6 +162,14 @@ async function buy(item: PetItem): Promise<void> {
           <strong>{{ spirit.emoji }} {{ spirit.name }}</strong>
           <small v-if="pet.state.value.unlockedSpirits.includes(spirit.id)">已合成</small>
           <small v-else>碎片 {{ pet.state.value.spiritShards[spirit.id] ?? 0 }} / 3</small>
+        </article>
+      </div>
+      <div class="shop__skins">
+        <article v-for="skin in SEASON_SKINS" :key="skin.id" class="shop__spirit"
+          :class="{ 'is-unlocked': pet.state.value.seasonSkins.includes(skin.id) }">
+          <img :src="spiritImage(skin.image)" :alt="skin.name" loading="lazy">
+          <strong>{{ skin.emoji }} {{ pet.state.value.seasonSkins.includes(skin.id) ? skin.name : '???' }}</strong>
+          <small>{{ pet.state.value.seasonSkins.includes(skin.id) ? '已获得' : skin.seasonId + ' 换装' }}</small>
         </article>
       </div>
       <p v-if="eggMessage" class="shop__season-message" data-testid="shop-season-message">{{ eggMessage }}</p>
@@ -362,6 +371,7 @@ async function buy(item: PetItem): Promise<void> {
 .shop__spirits { display: flex; gap: var(--ds-space-sm); overflow-x: auto; }
 .shop__spirit { display: grid; flex: 0 0 auto; justify-items: center; gap: .15rem; width: 6.4rem; padding: .4rem; border: 1px solid var(--ds-glass-border); border-radius: var(--ds-radius-md); opacity: .65; }
 .shop__spirit.is-unlocked { opacity: 1; border-color: rgb(126 224 168 / 55%); }
+.shop__skins { display: flex; gap: var(--ds-space-sm); overflow-x: auto; }
 .shop__spirit img { width: 4.6rem; height: 4.6rem; border-radius: .5rem; object-fit: cover; }
 .shop__spirit strong { font-size: .72rem; }
 .shop__spirit small { color: var(--ds-text-secondary); font-size: .66rem; }

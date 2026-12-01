@@ -8,6 +8,7 @@ import { SEASON_STARS_TO_UNLOCK } from '@/data/content/seasons'
 const props = defineProps<{
   season: Season
   answered: readonly string[]
+  subject?: 'math' | 'chinese'
 }>()
 const emit = defineEmits<{
   (event: 'answer', seasonId: string, questionId: string, correct: boolean): void
@@ -20,7 +21,8 @@ const result = ref<'correct' | 'wrong' | null>(null)
 const localCorrect = ref<string[]>([])
 
 const solved = computed(() => new Set([...props.answered, ...localCorrect.value]))
-const question = computed(() => props.season.questions[index.value])
+const questions = computed(() => props.subject === 'chinese' ? props.season.chineseQuestions : props.season.questions)
+const question = computed(() => questions.value[index.value])
 const stars = computed(() => Math.min(SEASON_STARS_TO_UNLOCK, solved.value.size))
 const unlocked = computed(() => stars.value >= SEASON_STARS_TO_UNLOCK)
 
@@ -42,7 +44,7 @@ function submit(): void {
 }
 
 function next(): void {
-  if (index.value + 1 < props.season.questions.length) index.value += 1
+  if (index.value + 1 < questions.value.length) index.value += 1
   input.value = ''
   result.value = null
 }

@@ -20,6 +20,7 @@ import { computed, ref, toValue, watch, type MaybeRefOrGetter } from 'vue'
 import { drawBlindBox, type BlindBoxDraw } from '@/data/content/blindBox'
 import { petItemById } from '@/data/content/petCatalog'
 import { SHINY_SPIRITS, SPIRIT_REWARDS, SPIRIT_SHARDS_PER_UNLOCK, type ShinySpirit, type SpiritReward } from '@/data/content/spirits'
+import { SEASON_SKINS, type SeasonSkin } from '@/data/content/seasons'
 import { randomUuid } from '@/domain/crypto/randomUuid'
 import { trackPetAdopted } from '@/shared/analytics'
 import {
@@ -316,18 +317,18 @@ export function usePet(options: {
   }
 
   /** 用 3 枚赛季币兑换赛季蛋：随机获得一只深海精灵的 3 枚碎片。 */
-  function exchangeSeasonEgg(): Promise<{ spirit: SpiritReward }> {
+  function exchangeSeasonEgg(): Promise<{ skin: SeasonSkin }> {
     const profileId = toValue(options.profileId)
     if (profileId === null) throw new Error('没有选择档案')
     return enqueue(async () => {
       const current = snapshot(profileId)
       if (current.seasonCoins < 3) throw new Error('还差几枚赛季币，先做赛季题吧')
-      const spirit = SPIRIT_REWARDS[Math.floor((options.random ?? Math.random)() * SPIRIT_REWARDS.length)]
+      const skin = SEASON_SKINS[Math.floor((options.random ?? Math.random)() * SEASON_SKINS.length)]
       await append([{
         ...base(profileId), eventId: randomUuid(), type: 'season-egg-opened',
-        seasonId: 'S1', spiritId: spirit.id, cost: 3, shards: 3,
+        seasonId: skin.seasonId, spiritId: skin.baseId, cost: 3, skinId: skin.id,
       }], profileId)
-      return { spirit }
+      return { skin }
     })
   }
 

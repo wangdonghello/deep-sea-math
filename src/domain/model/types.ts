@@ -618,8 +618,10 @@ export interface SeasonEggOpenedEvent extends EventBase {
   seasonId: string
   spiritId: string
   cost: number
-  /** 蛋里含有的碎片数；当前为 3，正好合成一只精灵。 */
-  shards: number
+  /** 蛋里含有的碎片数；旧事件使用，新赛季蛋改为直接给换装精灵。 */
+  shards?: number
+  /** 获得的赛季换装精灵 id。 */
+  skinId?: string
 }
 
 /** 异色精灵解锁：多次全对题组后领取。 */

@@ -285,11 +285,13 @@ onMounted(async () => {
       </section>
 
       <SeasonHub v-if="activeSubject === 'math' && home.profile.value !== null"
-        :profile-id="home.profile.value.profileId" :store="props.store" :clock="props.clock" />
+        :profile-id="home.profile.value.profileId" :store="props.store" :clock="props.clock" subject="math" />
 
       <button v-if="activeSubject === 'chinese'" type="button" class="home__chinese" data-testid="start-chinese" @click="emit('start-chinese')">
         🀄 语文探险 <small>每天 6 题 · 拼音/识字/阅读</small>
       </button>
+      <SeasonHub v-if="activeSubject === 'chinese' && home.profile.value !== null"
+        :profile-id="home.profile.value.profileId" :store="props.store" :clock="props.clock" subject="chinese" />
 
       <button type="button" class="home__mistakes" data-testid="open-mistakes"
         @click="emit('open-mistakes')">
