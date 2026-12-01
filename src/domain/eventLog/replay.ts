@@ -296,7 +296,8 @@ function foldEvent(
     event.type === 'free-practice-answered' ||
     event.type === 'daily-checkin' ||
     event.type === 'season-answered' ||
-    event.type === 'season-egg-opened'
+    event.type === 'season-egg-opened' ||
+    event.type === 'shiny-unlocked'
   ) {
     return draft
   }

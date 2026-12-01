@@ -1,5 +1,5 @@
 import { isSessionPerfect, resolveLedger } from '@/domain/economy/ledger'
-import { SPIRIT_SHARDS_PER_UNLOCK } from '@/data/content/spirits'
+import { PERFECT_SESSIONS_PER_SHINY, SPIRIT_SHARDS_PER_UNLOCK } from '@/data/content/spirits'
 import { SEASON_STARS_TO_UNLOCK } from '@/data/content/seasons'
 import { petItemById } from '@/data/content/petCatalog'
 import { levelFromXp, stageFromLevel, type PetStage } from './growth'
@@ -47,6 +47,12 @@ export interface PetState {
   readonly seasonCoins: number
   /** 已集齐 3 颗星的赛季装扮 id。 */
   readonly seasonOutfits: readonly string[]
+  /** 已获得的异色精灵 id。 */
+  readonly shinySpirits: readonly string[]
+  /** 累计全对题组数。 */
+  readonly perfectSessions: number
+  /** 当前可领取的异色精灵数量。 */
+  readonly availableShiny: number
   /** 主宠物 id：进入房间时默认展示。 */
   readonly mainPetId: string
   /** 每只宠物的独立成长状态（小鲸鱼 + 盲盒动物）。 */
@@ -110,6 +116,8 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
   const spiritShards: Record<string, number> = {}
   const checkinDays = new Set<string>()
   const seasonCorrect: Record<string, Set<string>> = {}
+  const completedSessionIds = new Set<string>()
+  const shinySpirits = new Set<string>()
   let seasonCoinsSpent = 0
   for (const event of sorted) {
     if (event.profileId !== profileId || event.type !== 'session-completed') continue
@@ -118,6 +126,7 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
     const sessions = completedSessionsByDay.get(day) ?? []
     sessions.push(event.sessionId)
     completedSessionsByDay.set(day, sessions)
+    completedSessionIds.add(event.sessionId)
   }
   for (const event of sorted) {
     if (event.profileId !== profileId || event.type !== 'daily-checkin') continue
@@ -132,11 +141,19 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
       seasonCoinsSpent += event.cost
       continue
     }
+    if (event.type === 'shiny-unlocked') {
+      shinySpirits.add(event.spiritId)
+      continue
+    }
     if (event.type !== 'season-answered' || !event.correct) continue
     const set = seasonCorrect[event.seasonId] ?? new Set<string>()
     set.add(event.questionId)
     seasonCorrect[event.seasonId] = set
   }
+
+  const perfectSessions = [...completedSessionIds]
+    .filter((sessionId) => isSessionPerfect(sorted, profileId, sessionId)).length
+  const availableShiny = Math.max(0, Math.floor(perfectSessions / PERFECT_SESSIONS_PER_SHINY) - shinySpirits.size)
 
   let adopted = false
   let hatched = false
@@ -297,6 +314,9 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
       .filter(([, set]) => set.size >= SEASON_STARS_TO_UNLOCK)
       .map(([id]) => id)
       .sort(),
+    shinySpirits: [...shinySpirits].sort(),
+    perfectSessions,
+    availableShiny,
     checkedInToday: checkinDays.has(dayKey(now)),
     mainPetId,
     pets,

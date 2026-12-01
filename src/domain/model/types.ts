@@ -386,6 +386,7 @@ export const EVENT_TYPES = [
   'daily-checkin',
   'season-answered',
   'season-egg-opened',
+  'shiny-unlocked',
 ] as const
 
 /** 事件类型字面量，与 {@link EVENT_TYPES} 一一对应。 */
@@ -621,6 +622,12 @@ export interface SeasonEggOpenedEvent extends EventBase {
   shards: number
 }
 
+/** 异色精灵解锁：多次全对题组后领取。 */
+export interface ShinyUnlockedEvent extends EventBase {
+  type: 'shiny-unlocked'
+  spiritId: string
+}
+
 /** 设置主宠物：进入宠物房间时默认展示它。 */
 export interface MainPetSetEvent extends EventBase {
   type: 'main-pet-set'
@@ -707,3 +714,4 @@ export type DomainEvent =
   | DailyCheckinEvent
   | SeasonAnsweredEvent
   | SeasonEggOpenedEvent
+  | ShinyUnlockedEvent

@@ -330,6 +330,24 @@ describe('replayPet 盲盒', () => {
     expect(pet.unlockedSpirits).toContain('spirit-anglerfish')
   })
 
+  it('5 次全对题组可领取异色精灵', () => {
+    const events: DomainEvent[] = []
+    for (let i = 0; i < 5; i += 1) {
+      events.push(
+        { eventId: `st-${i}`, profileId: 'p1', occurredAt: i * 10 + 1, type: 'session-started', sessionId: `s${i}`, questionIds: ['q'], difficultyTrace: [1] },
+        { eventId: `ans-${i}`, profileId: 'p1', occurredAt: i * 10 + 2, type: 'answer-submitted', sessionId: `s${i}`, questionId: 'q', submitted: '1', correct: true, usedHintLevel: 0, retryCount: 0, ms: 10 },
+        { eventId: `done-${i}`, profileId: 'p1', occurredAt: i * 10 + 3, type: 'session-completed', sessionId: `s${i}`, rewards: [] },
+      )
+    }
+    const pet = replayPet(events, 'p1', 100)
+    expect(pet.perfectSessions).toBe(5)
+    expect(pet.availableShiny).toBe(1)
+    events.push({ eventId: 'shiny', profileId: 'p1', occurredAt: 101, type: 'shiny-unlocked', spiritId: 'shiny-anglerfish-red' })
+    const claimed = replayPet(events, 'p1', 102)
+    expect(claimed.shinySpirits).toContain('shiny-anglerfish-red')
+    expect(claimed.availableShiny).toBe(0)
+  })
+
   it('经验与动物奖励生效，动物不重复', () => {
     const events: DomainEvent[] = [
       adopted,

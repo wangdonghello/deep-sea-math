@@ -19,7 +19,7 @@ import { computed, ref, toValue, watch, type MaybeRefOrGetter } from 'vue'
 
 import { drawBlindBox, type BlindBoxDraw } from '@/data/content/blindBox'
 import { petItemById } from '@/data/content/petCatalog'
-import { SPIRIT_REWARDS, SPIRIT_SHARDS_PER_UNLOCK, type SpiritReward } from '@/data/content/spirits'
+import { SHINY_SPIRITS, SPIRIT_REWARDS, SPIRIT_SHARDS_PER_UNLOCK, type ShinySpirit, type SpiritReward } from '@/data/content/spirits'
 import { randomUuid } from '@/domain/crypto/randomUuid'
 import { trackPetAdopted } from '@/shared/analytics'
 import {
@@ -298,6 +298,23 @@ export function usePet(options: {
     })
   }
 
+  /** 每 5 次全对题组可领取一只异色精灵。 */
+  function claimShiny(): Promise<{ shiny: ShinySpirit }> {
+    const profileId = toValue(options.profileId)
+    if (profileId === null) throw new Error('没有选择档案')
+    return enqueue(async () => {
+      const current = snapshot(profileId)
+      if (current.availableShiny <= 0) throw new Error('还没有集齐全对次数，继续做全对题组吧')
+      const candidates = SHINY_SPIRITS.filter((item) => !current.shinySpirits.includes(item.id))
+      if (candidates.length === 0) throw new Error('异色精灵已经全部收集完了')
+      const shiny = candidates[Math.floor((options.random ?? Math.random)() * candidates.length)]
+      await append([{
+        ...base(profileId), eventId: randomUuid(), type: 'shiny-unlocked', spiritId: shiny.id,
+      }], profileId)
+      return { shiny }
+    })
+  }
+
   /** 用 3 枚赛季币兑换赛季蛋：随机获得一只深海精灵的 3 枚碎片。 */
   function exchangeSeasonEgg(): Promise<{ spirit: SpiritReward }> {
     const profileId = toValue(options.profileId)
@@ -367,5 +384,5 @@ export function usePet(options: {
   }
 
   watch(() => toValue(options.profileId), () => { void load() }, { immediate: true })
-  return { events, state, loading, error, load, buy, feed, pet, play, openBlindBox, setMainPet, answerFreePractice, checkIn, answerSeason, exchangeSeasonEgg }
+  return { events, state, loading, error, load, buy, feed, pet, play, openBlindBox, setMainPet, answerFreePractice, checkIn, answerSeason, exchangeSeasonEgg, claimShiny }
 }
