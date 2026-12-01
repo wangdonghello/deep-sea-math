@@ -26,6 +26,8 @@ import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { ANIMAL_REWARDS, BLIND_BOX_REWARDS, type BlindBoxReward } from '@/data/content/blindBox'
 import { FOOD_ITEMS, TOY_ITEMS } from '@/data/content/petCatalog'
 import { SPIRIT_REWARDS } from '@/data/content/spirits'
+import { SEASONS } from '@/data/content/seasons'
+import SeasonChallengePanel from '@/features/mathPractice/SeasonChallengePanel.vue'
 import type { PetItem } from '@/data/content/petCatalog'
 import { decayedHunger, levelFromXp, levelProgress, stageFromLevel } from '@/domain/pet/growth'
 import { MAX_PET_PER_DAY, MAX_PLAY_PER_DAY } from '@/domain/pet/petProjection'
@@ -69,6 +71,7 @@ const {
   openBlindBox,
   setMainPet,
   checkIn,
+  answerSeason,
 } = usePet({
   store: props.store,
   profileId: () => props.profileId,
@@ -156,9 +159,24 @@ const busy = ref(false)
 const noProfile = computed(() => props.profileId === null)
 const checkinBusy = ref(false)
 const checkinResult = ref('')
+const activeSeasonId = ref<string | null>(null)
+const seasonError = ref('')
 
 function spiritImage(image: string): string {
   return `${import.meta.env.BASE_URL}spirits/${image}`
+}
+
+function openSeason(seasonId: string): void {
+  activeSeasonId.value = activeSeasonId.value === seasonId ? null : seasonId
+  seasonError.value = ''
+}
+
+async function onSeasonAnswer(seasonId: string, questionId: string, correct: boolean): Promise<void> {
+  try {
+    await answerSeason(seasonId, questionId, correct)
+  } catch (err) {
+    seasonError.value = err instanceof Error ? err.message : '赛季题没记上，再试一次吧'
+  }
 }
 
 async function onCheckIn(): Promise<void> {
@@ -664,16 +682,37 @@ onBeforeUnmount(() => {
           </header>
           <p class="pet-room__signin-note">每天领 1 枚随机深海精灵碎片，集齐 3 枚合成一只精灵。</p>
           <div class="pet-room__spirits">
-            <article v-for="spirit in SPIRIT_REWARDS" :key="spirit.id" class="pet-room__spirit" :class="{ 'is-unlocked': state.unlockedSpirits.includes(spirit.id) }">
+            <article v-for="spirit in SPIRIT_REWARDS" :key="spirit.id" class="pet-room__spirit" :class="{ 'is-unlocked': state.unlockedSpirits.includes(spirit.id), 'has-outfit': state.seasonOutfits.length > 0 }">
               <img :src="spiritImage(spirit.image)" :alt="spirit.name" loading="lazy">
               <div>
                 <strong>{{ spirit.emoji }} {{ spirit.name }}</strong>
+                <small v-if="state.seasonOutfits.length > 0" class="pet-room__outfit">🎪 赛季装扮</small>
                 <small v-if="state.unlockedSpirits.includes(spirit.id)">已合成</small>
                 <small v-else>碎片 {{ state.spiritShards[spirit.id] ?? 0 }} / 3</small>
               </div>
             </article>
           </div>
           <p v-if="checkinResult" class="pet-room__signin-result" data-testid="daily-checkin-result">{{ checkinResult }}</p>
+        </section>
+
+        <section class="pet-room__season" aria-label="赛季活动">
+          <header class="pet-room__season-head">
+            <span>🎪 赛季活动</span>
+            <small>做赛季题集星，解锁当季装扮</small>
+          </header>
+          <div class="pet-room__season-list">
+            <button v-for="season in SEASONS" :key="season.id" type="button" class="pet-room__season-card"
+              :class="{ 'is-unlocked': state.seasonOutfits.includes(season.id), 'is-active': activeSeasonId === season.id }"
+              @click="openSeason(season.id)">
+              <strong>{{ season.emoji }} {{ season.name }}</strong>
+              <small v-if="state.seasonOutfits.includes(season.id)">✓ {{ season.outfitName }}已解锁</small>
+              <small v-else>⭐ {{ (state.seasonCorrect[season.id] ?? []).length }} / 3 · 点击做题</small>
+            </button>
+          </div>
+          <SeasonChallengePanel v-if="activeSeasonId !== null" :season="SEASONS.find((season) => season.id === activeSeasonId)!"
+            :answered="state.seasonCorrect[activeSeasonId] ?? []"
+            @answer="onSeasonAnswer" @close="activeSeasonId = null" />
+          <p v-if="seasonError" class="pet-room__season-error">{{ seasonError }}</p>
         </section>
 
         <section class="pet-room__blindbox" aria-label="盲盒">
@@ -1551,10 +1590,23 @@ onBeforeUnmount(() => {
 .pet-room__signin-result { color: #9ef0b8; }
 .pet-room__spirits { display: flex; gap: var(--ds-space-sm); overflow-x: auto; }
 .pet-room__spirit { display: flex; flex: 0 0 auto; align-items: center; gap: .5rem; padding: .4rem; border: 1px solid var(--ds-glass-border); border-radius: var(--ds-radius-md); opacity: .72; }
+.pet-room__spirit { position: relative; }
 .pet-room__spirit.is-unlocked { opacity: 1; border-color: rgb(126 224 168 / 55%); }
+.pet-room__spirit.has-outfit { border-color: #ffd479; box-shadow: 0 0 0 1px rgb(255 212 121 / 35%); }
+.pet-room__spirit.has-outfit::after { content: '🎪'; position: absolute; right: -.2rem; top: -.35rem; font-size: .95rem; }
 .pet-room__spirit img { width: 3.4rem; height: 3.4rem; border-radius: .5rem; object-fit: cover; }
 .pet-room__spirit strong { display: block; color: var(--ds-text-primary); font-size: .78rem; }
 .pet-room__spirit small { color: var(--ds-text-secondary); font-size: .68rem; }
+.pet-room__season { display: grid; gap: var(--ds-space-sm); padding: var(--ds-space-md); border: 1px solid rgb(255 196 92 / 45%); border-radius: var(--ds-radius-lg); background: rgb(50 34 12 / 45%); }
+.pet-room__season-head { display: flex; flex-wrap: wrap; gap: .3rem .8rem; align-items: baseline; color: var(--ds-text-primary); font-weight: 700; }
+.pet-room__season-head small { color: var(--ds-text-secondary); font-size: .72rem; font-weight: 400; }
+.pet-room__season-list { display: flex; gap: var(--ds-space-sm); overflow-x: auto; }
+.pet-room__season-card { display: grid; flex: 0 0 auto; gap: .2rem; min-width: 8.5rem; padding: .55rem .65rem; border: 1px solid var(--ds-glass-border); border-radius: var(--ds-radius-md); background: rgb(7 24 42 / 78%); color: var(--ds-text-primary); font: inherit; text-align: left; }
+.pet-room__season-card small { color: var(--ds-text-secondary); font-size: .7rem; }
+.pet-room__season-card.is-unlocked { border-color: rgb(126 224 168 / 55%); }
+.pet-room__season-card.is-active { border-color: #ffd479; }
+.pet-room__season-error { margin: 0; color: #ffd0a6; font-size: .8rem; }
+.pet-room__outfit { color: #ffd479 !important; }
 .pet-room__blindbox {
   display: grid;
   gap: var(--ds-space-sm);

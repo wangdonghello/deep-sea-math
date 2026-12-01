@@ -298,6 +298,17 @@ export function usePet(options: {
     })
   }
 
+  /** 赛季题：写入一条答题记录；答对且集齐 3 题即解锁当季装扮。 */
+  function answerSeason(seasonId: string, questionId: string, correct: boolean): Promise<void> {
+    const profileId = toValue(options.profileId)
+    if (profileId === null) throw new Error('没有选择档案')
+    return enqueue(async () => {
+      await append([{
+        ...base(profileId), eventId: randomUuid(), type: 'season-answered', seasonId, questionId, correct,
+      }], profileId)
+    })
+  }
+
   /** 把某只已拥有的宠物设为主宠物。 */
   function setMainPet(petId: string): Promise<void> {
     const profileId = toValue(options.profileId)
@@ -340,5 +351,5 @@ export function usePet(options: {
   }
 
   watch(() => toValue(options.profileId), () => { void load() }, { immediate: true })
-  return { events, state, loading, error, load, buy, feed, pet, play, openBlindBox, setMainPet, answerFreePractice, checkIn }
+  return { events, state, loading, error, load, buy, feed, pet, play, openBlindBox, setMainPet, answerFreePractice, checkIn, answerSeason }
 }

@@ -1,5 +1,6 @@
 import { isSessionPerfect, resolveLedger } from '@/domain/economy/ledger'
 import { SPIRIT_SHARDS_PER_UNLOCK } from '@/data/content/spirits'
+import { SEASON_STARS_TO_UNLOCK } from '@/data/content/seasons'
 import { petItemById } from '@/data/content/petCatalog'
 import { levelFromXp, stageFromLevel, type PetStage } from './growth'
 import type { DomainEvent } from '@/domain/model/types'
@@ -40,6 +41,10 @@ export interface PetState {
   readonly unlockedSpirits: readonly string[]
   /** 今天是否已经签到（UTC 日）。 */
   readonly checkedInToday: boolean
+  /** 赛季已答对的题目：赛季 id → 题目 id 去重列表。 */
+  readonly seasonCorrect: Readonly<Record<string, readonly string[]>>
+  /** 已集齐 3 颗星的赛季装扮 id。 */
+  readonly seasonOutfits: readonly string[]
   /** 主宠物 id：进入房间时默认展示。 */
   readonly mainPetId: string
   /** 每只宠物的独立成长状态（小鲸鱼 + 盲盒动物）。 */
@@ -102,6 +107,7 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
   const completedSessionsByDay = new Map<string, string[]>()
   const spiritShards: Record<string, number> = {}
   const checkinDays = new Set<string>()
+  const seasonCorrect: Record<string, Set<string>> = {}
   for (const event of sorted) {
     if (event.profileId !== profileId || event.type !== 'session-completed') continue
     const day = dayKey(event.occurredAt)
@@ -114,6 +120,13 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
     if (event.profileId !== profileId || event.type !== 'daily-checkin') continue
     spiritShards[event.spiritId] = (spiritShards[event.spiritId] ?? 0) + 1
     checkinDays.add(dayKey(event.occurredAt))
+  }
+
+  for (const event of sorted) {
+    if (event.profileId !== profileId || event.type !== 'season-answered' || !event.correct) continue
+    const set = seasonCorrect[event.seasonId] ?? new Set<string>()
+    set.add(event.questionId)
+    seasonCorrect[event.seasonId] = set
   }
 
   let adopted = false
@@ -269,6 +282,11 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
     ownedAnimals: [...ownedAnimals].sort(),
     spiritShards,
     unlockedSpirits: Object.keys(spiritShards).filter((id) => spiritShards[id] >= SPIRIT_SHARDS_PER_UNLOCK).sort(),
+    seasonCorrect: Object.fromEntries(Object.entries(seasonCorrect).map(([id, set]) => [id, [...set].sort()])),
+    seasonOutfits: Object.entries(seasonCorrect)
+      .filter(([, set]) => set.size >= SEASON_STARS_TO_UNLOCK)
+      .map(([id]) => id)
+      .sort(),
     checkedInToday: checkinDays.has(dayKey(now)),
     mainPetId,
     pets,

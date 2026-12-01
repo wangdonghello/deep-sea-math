@@ -300,6 +300,20 @@ describe('replayPet 盲盒', () => {
     expect(today.spiritShards['spirit-uglyfish']).toBe(1)
   })
 
+  it('赛季题答对 3 道不同题集齐 3 颗星，重复答对不重复计', () => {
+    const events: DomainEvent[] = [
+      { eventId: 's1', profileId: 'p1', occurredAt: 1, type: 'season-answered', seasonId: 'S1', questionId: 'q1', correct: true },
+      { eventId: 's2', profileId: 'p1', occurredAt: 2, type: 'season-answered', seasonId: 'S1', questionId: 'q1', correct: true },
+      { eventId: 's3', profileId: 'p1', occurredAt: 3, type: 'season-answered', seasonId: 'S1', questionId: 'q2', correct: true },
+      { eventId: 's4', profileId: 'p1', occurredAt: 4, type: 'season-answered', seasonId: 'S1', questionId: 'q3', correct: false },
+    ]
+    const pet = replayPet(events, 'p1', 10)
+    expect(pet.seasonCorrect.S1).toEqual(['q1', 'q2'])
+    expect(pet.seasonOutfits).not.toContain('S1')
+    events.push({ eventId: 's5', profileId: 'p1', occurredAt: 5, type: 'season-answered', seasonId: 'S1', questionId: 'q3', correct: true })
+    expect(replayPet(events, 'p1', 10).seasonOutfits).toContain('S1')
+  })
+
   it('经验与动物奖励生效，动物不重复', () => {
     const events: DomainEvent[] = [
       adopted,

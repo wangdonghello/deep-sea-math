@@ -384,6 +384,7 @@ export const EVENT_TYPES = [
   'main-pet-set',
   'free-practice-answered',
   'daily-checkin',
+  'season-answered',
 ] as const
 
 /** 事件类型字面量，与 {@link EVENT_TYPES} 一一对应。 */
@@ -601,6 +602,14 @@ export interface DailyCheckinEvent extends EventBase {
   spiritId: string
 }
 
+/** 赛季题：答对后集赛季星星。 */
+export interface SeasonAnsweredEvent extends EventBase {
+  type: 'season-answered'
+  seasonId: string
+  questionId: string
+  correct: boolean
+}
+
 /** 设置主宠物：进入宠物房间时默认展示它。 */
 export interface MainPetSetEvent extends EventBase {
   type: 'main-pet-set'
@@ -685,3 +694,4 @@ export type DomainEvent =
   | MainPetSetEvent
   | FreePracticeAnsweredEvent
   | DailyCheckinEvent
+  | SeasonAnsweredEvent

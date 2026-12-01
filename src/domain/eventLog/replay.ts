@@ -294,7 +294,8 @@ function foldEvent(
     event.type === 'blind-box-opened' ||
     event.type === 'main-pet-set' ||
     event.type === 'free-practice-answered' ||
-    event.type === 'daily-checkin'
+    event.type === 'daily-checkin' ||
+    event.type === 'season-answered'
   ) {
     return draft
   }

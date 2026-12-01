@@ -134,6 +134,7 @@ describe('domain/model: 事件 union', () => {
       'main-pet-set': true,
       'free-practice-answered': true,
       'daily-checkin': true,
+      'season-answered': true,
     }
 
     expect(Object.keys(exhaustive).sort()).toEqual([...EVENT_TYPES].sort())
