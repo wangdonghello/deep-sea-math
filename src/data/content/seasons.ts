@@ -84,3 +84,21 @@ export const SEASON_SKINS: readonly SeasonSkin[] = [
   { id: 'skin-star-anglerfish', seasonId: 'S3', name: '星光·蓝金安康鱼', emoji: '✨', image: 'anglerfish-star.webp', baseId: 'spirit-anglerfish', description: '在星光祭发光的安康鱼。' },
   { id: 'skin-star-uglyfish', seasonId: 'S3', name: '星光·蓝光丑丑怪鱼', emoji: '✨', image: 'uglyfish-star.webp', baseId: 'spirit-uglyfish', description: '带着蓝色星光的丑丑怪鱼。' },
 ]
+
+/** 赛季限定精灵：每个赛季有自己的一套精灵，靠赛季蛋获得。 */
+export interface SeasonSpirit {
+  readonly id: string
+  readonly seasonId: string
+  readonly name: string
+  readonly emoji: string
+  readonly description: string
+}
+
+export const SEASON_SPIRITS: readonly SeasonSpirit[] = [
+  { id: 'circus-clownfish', seasonId: 'S1', name: '马戏团小丑鱼', emoji: '🐠', description: '脸上画着油彩的小丑鱼。' },
+  { id: 'circus-seal', seasonId: 'S1', name: '马戏团海豹', emoji: '🦭', description: '会顶球的海豹演员。' },
+  { id: 'fairytale-jelly', seasonId: 'S2', name: '童话水母', emoji: '🪼', description: '像小灯笼一样的童话水母。' },
+  { id: 'fairytale-seahorse', seasonId: 'S2', name: '童话海马', emoji: '🐴', description: '披着星光披风的小海马。' },
+  { id: 'star-ray', seasonId: 'S3', name: '星光鳐鱼', emoji: '🐟', description: '在夜海里拖着星光的鳐鱼。' },
+  { id: 'star-starfish', seasonId: 'S3', name: '星光海星', emoji: '⭐', description: '会在水里发亮的小海星。' },
+]

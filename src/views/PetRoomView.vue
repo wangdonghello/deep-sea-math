@@ -26,7 +26,7 @@ import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { ANIMAL_REWARDS, BLIND_BOX_REWARDS, type BlindBoxReward } from '@/data/content/blindBox'
 import { FOOD_ITEMS, TOY_ITEMS } from '@/data/content/petCatalog'
 import { PERFECT_SESSIONS_PER_SHINY, SHINY_SPIRITS, SPIRIT_REWARDS } from '@/data/content/spirits'
-import { SEASON_SKINS } from '@/data/content/seasons'
+import { SEASON_SPIRITS } from '@/data/content/seasons'
 import { SEASONS } from '@/data/content/seasons'
 import SeasonChallengePanel from '@/features/mathPractice/SeasonChallengePanel.vue'
 import type { PetItem } from '@/data/content/petCatalog'
@@ -109,7 +109,6 @@ const levelPercent = computed(() => {
 })
 const activeHatched = computed(() => activeProgress.value.hatched)
 const isWhale = computed(() => activePetId.value === 'baby-whale')
-const mainOutfit = computed(() => SEASON_SKINS.find((skin) => state.value.seasonSkins.includes(skin.id)))
 const activeCompanionId = computed<CompanionId>(() => (activeAnimal.value?.id ?? 'companion-dog') as CompanionId)
 const activePetName = computed(() => {
   if (!state.value.adopted) return '还没有宠物'
@@ -185,7 +184,7 @@ async function onExchangeSkin(): Promise<void> {
   skinMessage.value = ''
   try {
     const result = await exchangeSeasonEgg()
-    skinMessage.value = `获得赛季换装精灵「${result.skin.name}」！`
+    skinMessage.value = `获得赛季换装精灵「${result.spirit.name}」！`
   } catch (err) {
     skinMessage.value = err instanceof Error ? err.message : '兑换失败，再试一次吧'
   } finally {
@@ -580,13 +579,9 @@ onBeforeUnmount(() => {
         </section>
 
         <section v-if="state.adopted" class="pet-room__stage" aria-label="宠物房间">
-          <div class="pet-room__pet" :class="mainOutfit ? `has-outfit outfit-${mainOutfit.seasonId.toLowerCase()}` : ''">
-            <span v-if="mainOutfit" class="pet-room__outfit-prop" aria-hidden="true">
-              {{ mainOutfit.seasonId === 'S1' ? '🎩' : mainOutfit.seasonId === 'S2' ? '👑' : '✨' }}
-            </span>
+          <div class="pet-room__pet">
             <PetAvatar v-if="isWhale" :stage="avatarStage" :mood="state.mood" @tap="onPetTap" />
             <CompanionAvatar v-else :animal-id="activeCompanionId" :level="activeLevel" :mood="state.mood" :action="avatarAction" :action-nonce="avatarNonce" @tap="onPetTap" />
-            <span v-if="mainOutfit" class="pet-room__outfit-name">{{ mainOutfit.name }}</span>
           </div>
           <div class="pet-room__nameplate">
             <span class="pet-room__nameplate-name">{{ displayName }}</span>
@@ -735,19 +730,18 @@ onBeforeUnmount(() => {
           <p v-if="checkinResult" class="pet-room__signin-result" data-testid="daily-checkin-result">{{ checkinResult }}</p>
           <div class="pet-room__skin-shop">
             <div class="pet-room__skin-top">
-              <strong>🎪 赛季换装精灵</strong>
+              <strong>🎪 赛季限定精灵</strong>
               <span>🪙 {{ state.seasonCoins }} 赛季币</span>
               <button type="button" :disabled="skinBusy || state.seasonCoins < 3" @click="onExchangeSkin">
                 {{ skinBusy ? '孵化中…' : '兑换赛季蛋（3 币）' }}
               </button>
             </div>
             <div class="pet-room__spirits">
-              <article v-for="skin in SEASON_SKINS" :key="skin.id" class="pet-room__spirit"
-                :class="{ 'is-unlocked': state.seasonSkins.includes(skin.id), 'has-outfit': state.seasonSkins.includes(skin.id) }">
-                <img :src="spiritImage(skin.image)" :alt="skin.name" loading="lazy">
+              <article v-for="spirit in SEASON_SPIRITS" :key="spirit.id" class="pet-room__spirit"
+                :class="{ 'is-unlocked': state.seasonSpirits.includes(spirit.id), 'has-outfit': state.seasonSpirits.includes(spirit.id) }">
                 <div>
-                  <strong>{{ skin.emoji }} {{ state.seasonSkins.includes(skin.id) ? skin.name : '???' }}</strong>
-                  <small>{{ state.seasonSkins.includes(skin.id) ? '已获得' : skin.seasonId + ' 换装' }}</small>
+                  <strong>{{ spirit.emoji }} {{ state.seasonSpirits.includes(spirit.id) ? spirit.name : '???' }}</strong>
+                  <small>{{ state.seasonSpirits.includes(spirit.id) ? '已获得' : spirit.seasonId + ' 限定' }}</small>
                 </div>
               </article>
             </div>

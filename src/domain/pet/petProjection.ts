@@ -49,8 +49,8 @@ export interface PetState {
   readonly seasonOutfits: readonly string[]
   /** 已获得的异色精灵 id。 */
   readonly shinySpirits: readonly string[]
-  /** 已获得的赛季换装精灵 id。 */
-  readonly seasonSkins: readonly string[]
+  /** 已获得的赛季限定精灵 id。 */
+  readonly seasonSpirits: readonly string[]
   /** 当前连续全对题组数（遇到非全对清零）。 */
   readonly perfectSessions: number
   /** 当前可领取的异色精灵数量。 */
@@ -121,7 +121,7 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
   const completedSessionIds = new Set<string>()
   const completedSessions: { sessionId: string; occurredAt: number }[] = []
   const shinySpirits = new Set<string>()
-  const seasonSkins = new Set<string>()
+  const seasonSpirits = new Set<string>()
   let seasonCoinsSpent = 0
   for (const event of sorted) {
     if (event.profileId !== profileId || event.type !== 'session-completed') continue
@@ -142,8 +142,13 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
   for (const event of sorted) {
     if (event.profileId !== profileId) continue
     if (event.type === 'season-egg-opened') {
-      if (event.skinId !== undefined) seasonSkins.add(event.skinId)
-      else spiritShards[event.spiritId] = (spiritShards[event.spiritId] ?? 0) + (event.shards ?? 3)
+      if (event.skinId !== undefined) {
+        // 旧版换装蛋：保留历史兼容，不再作为新奖池。
+      } else if (event.shards !== undefined) {
+        spiritShards[event.spiritId] = (spiritShards[event.spiritId] ?? 0) + event.shards
+      } else {
+        seasonSpirits.add(event.spiritId)
+      }
       seasonCoinsSpent += event.cost
       continue
     }
@@ -324,7 +329,7 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
       .map(([id]) => id)
       .sort(),
     shinySpirits: [...shinySpirits].sort(),
-    seasonSkins: [...seasonSkins].sort(),
+    seasonSpirits: [...seasonSpirits].sort(),
     perfectSessions,
     availableShiny,
     checkedInToday: checkinDays.has(dayKey(now)),
