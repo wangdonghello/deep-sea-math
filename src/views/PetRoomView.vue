@@ -109,6 +109,7 @@ const levelPercent = computed(() => {
 })
 const activeHatched = computed(() => activeProgress.value.hatched)
 const isWhale = computed(() => activePetId.value === 'baby-whale')
+const mainOutfit = computed(() => SEASON_SKINS.find((skin) => state.value.seasonSkins.includes(skin.id)))
 const activeCompanionId = computed<CompanionId>(() => (activeAnimal.value?.id ?? 'companion-dog') as CompanionId)
 const activePetName = computed(() => {
   if (!state.value.adopted) return '还没有宠物'
@@ -579,9 +580,13 @@ onBeforeUnmount(() => {
         </section>
 
         <section v-if="state.adopted" class="pet-room__stage" aria-label="宠物房间">
-          <div class="pet-room__pet">
+          <div class="pet-room__pet" :class="mainOutfit ? `has-outfit outfit-${mainOutfit.seasonId.toLowerCase()}` : ''">
+            <span v-if="mainOutfit" class="pet-room__outfit-prop" aria-hidden="true">
+              {{ mainOutfit.seasonId === 'S1' ? '🎩' : mainOutfit.seasonId === 'S2' ? '👑' : '✨' }}
+            </span>
             <PetAvatar v-if="isWhale" :stage="avatarStage" :mood="state.mood" @tap="onPetTap" />
             <CompanionAvatar v-else :animal-id="activeCompanionId" :level="activeLevel" :mood="state.mood" :action="avatarAction" :action-nonce="avatarNonce" @tap="onPetTap" />
+            <span v-if="mainOutfit" class="pet-room__outfit-name">{{ mainOutfit.name }}</span>
           </div>
           <div class="pet-room__nameplate">
             <span class="pet-room__nameplate-name">{{ displayName }}</span>
@@ -1237,6 +1242,14 @@ onBeforeUnmount(() => {
   pointer-events: none;
 }
 
+.pet-room__pet { position: relative; }
+.pet-room__pet.has-outfit::before { content: ''; position: absolute; inset: 7%; z-index: 0; border-radius: 50%; pointer-events: none; }
+.pet-room__pet.outfit-s1::before { background: radial-gradient(circle, rgb(255 196 92 / 18%), transparent 62%); box-shadow: 0 0 0 2px rgb(255 196 92 / 35%); }
+.pet-room__pet.outfit-s2::before { background: radial-gradient(circle, rgb(210 160 255 / 20%), transparent 62%); box-shadow: 0 0 0 2px rgb(210 160 255 / 38%); }
+.pet-room__pet.outfit-s3::before { background: radial-gradient(circle, rgb(126 220 255 / 20%), transparent 62%); box-shadow: 0 0 0 2px rgb(126 220 255 / 38%); }
+.pet-room__pet.has-outfit .companion, .pet-room__pet.has-outfit .pet-avatar { position: relative; z-index: 1; }
+.pet-room__outfit-prop { position: absolute; top: 1%; left: 50%; z-index: 2; transform: translateX(-50%); font-size: 2rem; pointer-events: none; filter: drop-shadow(0 2px 4px rgb(0 0 0 / 55%)); }
+.pet-room__outfit-name { position: absolute; bottom: 2%; left: 50%; z-index: 2; transform: translateX(-50%); padding: .12rem .5rem; border-radius: 999px; background: rgb(7 24 42 / 78%); color: #ffd479; font-size: .62rem; white-space: nowrap; pointer-events: none; }
 .pet-room__pet {
   position: relative;
   display: grid;
