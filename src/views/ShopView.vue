@@ -4,8 +4,6 @@ import { computed, ref } from 'vue'
 import TabBar from '@/features/home/TabBar.vue'
 import { usePet, type PetStore } from '@/features/pet/usePet'
 import { DECOR_ITEMS, FOOD_ITEMS, TOY_ITEMS, type PetItem } from '@/data/content/petCatalog'
-import { SPIRIT_REWARDS } from '@/data/content/spirits'
-import { SEASON_SKINS } from '@/data/content/seasons'
 
 const props = defineProps<{
   profileId: string | null
@@ -17,26 +15,6 @@ const emit = defineEmits<{ (event: 'back-home'): void; (event: 'navigate', tabId
 const pet = usePet({ store: props.store, profileId: computed(() => props.profileId), clock: props.clock })
 const actionError = ref('')
 const buying = ref<string | null>(null)
-const eggBusy = ref(false)
-const eggMessage = ref('')
-
-function spiritImage(image: string): string {
-  return `${import.meta.env.BASE_URL}spirits/${image}`
-}
-
-async function exchangeEgg(): Promise<void> {
-  if (eggBusy.value || pet.state.value.seasonCoins < 3) return
-  eggBusy.value = true
-  eggMessage.value = ''
-  try {
-    const result = await pet.exchangeSeasonEgg()
-    eggMessage.value = `赛季蛋孵出了换装精灵「${result.skin.name}」！`
-  } catch (err) {
-    eggMessage.value = err instanceof Error ? err.message : '兑换失败，再试一次吧'
-  } finally {
-    eggBusy.value = false
-  }
-}
 
 const sections = [
   { id: 'food', title: '食物', hint: '喂食可以增加成长值与饱食度', items: FOOD_ITEMS },
@@ -141,38 +119,6 @@ async function buy(item: PetItem): Promise<void> {
           </div>
         </li>
       </ul>
-    </section>
-
-    <section class="shop__season" data-testid="shop-season">
-      <header class="shop__section-head">
-        <h2>🏆 赛季精灵 · 赛季蛋</h2>
-        <p>做赛季数学题赚赛季币，3 枚兑换一个赛季蛋</p>
-      </header>
-      <div class="shop__season-top">
-        <span class="shop__season-coins">🪙 {{ pet.state.value.seasonCoins }} 赛季币</span>
-        <button type="button" class="shop__season-egg" data-testid="shop-exchange-egg"
-          :disabled="eggBusy || pet.state.value.seasonCoins < 3" @click="exchangeEgg">
-          {{ eggBusy ? '孵化中…' : '🥚 兑换赛季蛋（3 币）' }}
-        </button>
-      </div>
-      <div class="shop__spirits">
-        <article v-for="spirit in SPIRIT_REWARDS" :key="spirit.id" class="shop__spirit"
-          :class="{ 'is-unlocked': pet.state.value.unlockedSpirits.includes(spirit.id) }">
-          <img :src="spiritImage(spirit.image)" :alt="spirit.name" loading="lazy">
-          <strong>{{ spirit.emoji }} {{ spirit.name }}</strong>
-          <small v-if="pet.state.value.unlockedSpirits.includes(spirit.id)">已合成</small>
-          <small v-else>碎片 {{ pet.state.value.spiritShards[spirit.id] ?? 0 }} / 3</small>
-        </article>
-      </div>
-      <div class="shop__skins">
-        <article v-for="skin in SEASON_SKINS" :key="skin.id" class="shop__spirit"
-          :class="{ 'is-unlocked': pet.state.value.seasonSkins.includes(skin.id) }">
-          <img :src="spiritImage(skin.image)" :alt="skin.name" loading="lazy">
-          <strong>{{ skin.emoji }} {{ pet.state.value.seasonSkins.includes(skin.id) ? skin.name : '???' }}</strong>
-          <small>{{ pet.state.value.seasonSkins.includes(skin.id) ? '已获得' : skin.seasonId + ' 换装' }}</small>
-        </article>
-      </div>
-      <p v-if="eggMessage" class="shop__season-message" data-testid="shop-season-message">{{ eggMessage }}</p>
     </section>
 
     <section class="shop__bag" data-testid="shop-bag">

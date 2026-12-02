@@ -26,6 +26,7 @@ import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { ANIMAL_REWARDS, BLIND_BOX_REWARDS, type BlindBoxReward } from '@/data/content/blindBox'
 import { FOOD_ITEMS, TOY_ITEMS } from '@/data/content/petCatalog'
 import { PERFECT_SESSIONS_PER_SHINY, SHINY_SPIRITS, SPIRIT_REWARDS } from '@/data/content/spirits'
+import { SEASON_SKINS } from '@/data/content/seasons'
 import { SEASONS } from '@/data/content/seasons'
 import SeasonChallengePanel from '@/features/mathPractice/SeasonChallengePanel.vue'
 import type { PetItem } from '@/data/content/petCatalog'
@@ -73,6 +74,7 @@ const {
   checkIn,
   answerSeason,
   claimShiny,
+  exchangeSeasonEgg,
 } = usePet({
   store: props.store,
   profileId: () => props.profileId,
@@ -164,6 +166,8 @@ const activeSeasonId = ref<string | null>(null)
 const seasonError = ref('')
 const shinyBusy = ref(false)
 const shinyMessage = ref('')
+const skinBusy = ref(false)
+const skinMessage = ref('')
 
 function spiritImage(image: string): string {
   return `${import.meta.env.BASE_URL}spirits/${image}`
@@ -172,6 +176,20 @@ function spiritImage(image: string): string {
 function openSeason(seasonId: string): void {
   activeSeasonId.value = activeSeasonId.value === seasonId ? null : seasonId
   seasonError.value = ''
+}
+
+async function onExchangeSkin(): Promise<void> {
+  if (skinBusy.value || state.value.seasonCoins < 3) return
+  skinBusy.value = true
+  skinMessage.value = ''
+  try {
+    const result = await exchangeSeasonEgg()
+    skinMessage.value = `获得赛季换装精灵「${result.skin.name}」！`
+  } catch (err) {
+    skinMessage.value = err instanceof Error ? err.message : '兑换失败，再试一次吧'
+  } finally {
+    skinBusy.value = false
+  }
 }
 
 async function onClaimShiny(): Promise<void> {
@@ -710,6 +728,26 @@ onBeforeUnmount(() => {
             </article>
           </div>
           <p v-if="checkinResult" class="pet-room__signin-result" data-testid="daily-checkin-result">{{ checkinResult }}</p>
+          <div class="pet-room__skin-shop">
+            <div class="pet-room__skin-top">
+              <strong>🎪 赛季换装精灵</strong>
+              <span>🪙 {{ state.seasonCoins }} 赛季币</span>
+              <button type="button" :disabled="skinBusy || state.seasonCoins < 3" @click="onExchangeSkin">
+                {{ skinBusy ? '孵化中…' : '兑换赛季蛋（3 币）' }}
+              </button>
+            </div>
+            <div class="pet-room__spirits">
+              <article v-for="skin in SEASON_SKINS" :key="skin.id" class="pet-room__spirit"
+                :class="{ 'is-unlocked': state.seasonSkins.includes(skin.id), 'has-outfit': state.seasonSkins.includes(skin.id) }">
+                <img :src="spiritImage(skin.image)" :alt="skin.name" loading="lazy">
+                <div>
+                  <strong>{{ skin.emoji }} {{ state.seasonSkins.includes(skin.id) ? skin.name : '???' }}</strong>
+                  <small>{{ state.seasonSkins.includes(skin.id) ? '已获得' : skin.seasonId + ' 换装' }}</small>
+                </div>
+              </article>
+            </div>
+            <p v-if="skinMessage" class="pet-room__signin-result">{{ skinMessage }}</p>
+          </div>
         </section>
 
         <section class="pet-room__shiny" aria-label="异色精灵">
@@ -718,7 +756,7 @@ onBeforeUnmount(() => {
             <small>每 {{ PERFECT_SESSIONS_PER_SHINY }} 次全对题组可领取一只</small>
           </header>
           <div class="pet-room__shiny-top">
-            <span>全对进度 {{ state.perfectSessions % PERFECT_SESSIONS_PER_SHINY }} / {{ PERFECT_SESSIONS_PER_SHINY }}</span>
+            <span>全对进度 {{ state.perfectSessions >= PERFECT_SESSIONS_PER_SHINY ? PERFECT_SESSIONS_PER_SHINY : state.perfectSessions % PERFECT_SESSIONS_PER_SHINY }} / {{ PERFECT_SESSIONS_PER_SHINY }}</span>
             <button type="button" data-testid="claim-shiny" :disabled="shinyBusy || state.availableShiny <= 0" @click="onClaimShiny">
               {{ state.availableShiny > 0 ? `领取异色精灵（${state.availableShiny}）` : '继续攒全对次数' }}
             </button>
@@ -1627,6 +1665,11 @@ onBeforeUnmount(() => {
 .pet-room__signin-head button:disabled { opacity: .55; }
 .pet-room__signin-note, .pet-room__signin-result { margin: 0; color: var(--ds-text-secondary); font-size: .78rem; line-height: 1.5; }
 .pet-room__signin-result { color: #9ef0b8; }
+.pet-room__skin-shop { display: grid; gap: var(--ds-space-sm); padding-top: var(--ds-space-sm); border-top: 1px solid var(--ds-glass-border); }
+.pet-room__skin-top { display: flex; flex-wrap: wrap; gap: .4rem .8rem; align-items: center; justify-content: space-between; color: var(--ds-text-primary); }
+.pet-room__skin-top span { color: #ffd479; font-size: .78rem; }
+.pet-room__skin-top button { min-height: 2.2rem; padding: 0 .8rem; border: 1px solid #ffd479; border-radius: var(--ds-radius-pill); background: rgb(120 82 22 / 82%); color: var(--ds-text-primary); font: inherit; font-size: .72rem; }
+.pet-room__skin-top button:disabled { opacity: .5; }
 .pet-room__spirits { display: flex; gap: var(--ds-space-sm); overflow-x: auto; }
 .pet-room__spirit { display: flex; flex: 0 0 auto; align-items: center; gap: .5rem; padding: .4rem; border: 1px solid var(--ds-glass-border); border-radius: var(--ds-radius-md); opacity: .72; }
 .pet-room__spirit { position: relative; }

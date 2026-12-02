@@ -38,7 +38,7 @@ export interface ShinySpirit {
 }
 
 /** 每 5 次全对题组可以领取一只异色精灵。 */
-export const PERFECT_SESSIONS_PER_SHINY = 5
+export const PERFECT_SESSIONS_PER_SHINY = 15
 
 export const SHINY_SPIRITS: readonly ShinySpirit[] = [
   {

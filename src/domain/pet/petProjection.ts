@@ -51,7 +51,7 @@ export interface PetState {
   readonly shinySpirits: readonly string[]
   /** 已获得的赛季换装精灵 id。 */
   readonly seasonSkins: readonly string[]
-  /** 累计全对题组数。 */
+  /** 当前连续全对题组数（遇到非全对清零）。 */
   readonly perfectSessions: number
   /** 当前可领取的异色精灵数量。 */
   readonly availableShiny: number
@@ -119,6 +119,7 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
   const checkinDays = new Set<string>()
   const seasonCorrect: Record<string, Set<string>> = {}
   const completedSessionIds = new Set<string>()
+  const completedSessions: { sessionId: string; occurredAt: number }[] = []
   const shinySpirits = new Set<string>()
   const seasonSkins = new Set<string>()
   let seasonCoinsSpent = 0
@@ -130,6 +131,7 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
     sessions.push(event.sessionId)
     completedSessionsByDay.set(day, sessions)
     completedSessionIds.add(event.sessionId)
+    completedSessions.push({ sessionId: event.sessionId, occurredAt: event.occurredAt })
   }
   for (const event of sorted) {
     if (event.profileId !== profileId || event.type !== 'daily-checkin') continue
@@ -155,8 +157,11 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
     seasonCorrect[event.seasonId] = set
   }
 
-  const perfectSessions = [...completedSessionIds]
-    .filter((sessionId) => isSessionPerfect(sorted, profileId, sessionId)).length
+  let perfectSessions = 0
+  for (const session of [...completedSessions].sort((a, b) => a.occurredAt - b.occurredAt)) {
+    if (isSessionPerfect(sorted, profileId, session.sessionId)) perfectSessions += 1
+    else perfectSessions = 0
+  }
   const availableShiny = Math.max(0, Math.floor(perfectSessions / PERFECT_SESSIONS_PER_SHINY) - shinySpirits.size)
 
   let adopted = false
