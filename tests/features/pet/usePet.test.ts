@@ -329,8 +329,7 @@ describe('盲盒', () => {
     const store = memoryStore([
       { ...adoption, occurredAt: 1 },
       ...ids.map((id, i) => ({ eventId: `b${i}`, profileId: 'p1', occurredAt: 2, type: 'blind-box-opened' as const, rewardId: id, rewardKind: 'animal' as const })),
-      ...Array.from({ length: 13 }, (_, i) => ({ eventId: `a${i}`, profileId: 'p1', occurredAt: 2, type: 'answer-submitted' as const, sessionId: `s${i}`, questionId: 'q1', submitted: '1', correct: true, usedHintLevel: 0, retryCount: 0, ms: 10 })),
-      { eventId: 's0', profileId: 'p1', occurredAt: 2, type: 'session-completed' as const, sessionId: 's0', rewards: [] },
+      ...Array.from({ length: 15 }, (_, i) => ({ eventId: `s${i}`, profileId: 'p1', occurredAt: (i + 1) * day, type: 'session-completed' as const, sessionId: `s${i}`, rewards: [] })),
     ])
     const pet = usePet({ store, profileId: 'p1', clock: () => 16 * day, random: () => 0.5 })
     await pet.load()

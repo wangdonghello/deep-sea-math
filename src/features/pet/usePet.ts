@@ -361,7 +361,7 @@ export function usePet(options: {
     if (profileId === null) throw new Error('没有选择档案')
     return enqueue(async () => {
       const current = snapshot(profileId)
-      if (current.tickets <= 0) throw new Error('还没有盲盒券，先答对几道题吧')
+      if (current.tickets <= 0) throw new Error('还没有盲盒券，先完成今天的题组吧')
       const draw = drawBlindBox(options.random ?? Math.random, current.ownedAnimals, !current.adopted, current.nextTicketBoost)
       const now = clock()
       const incoming: DomainEvent[] = [{
