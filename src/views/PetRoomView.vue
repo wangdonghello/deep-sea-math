@@ -596,7 +596,7 @@ onBeforeUnmount(() => {
         <section v-else class="pet-room__onboarding" data-testid="pet-onboarding">
           <div class="pet-room__onboarding-egg" aria-hidden="true">🥚</div>
           <h2>先做今天的题，换一张盲盒券</h2>
-          <p>完成今天的题组就能得到 1 张盲盒券。打开盲盒，才会得到属于你的宠物蛋。</p>
+          <p>每天答对几道题，就能得到几张盲盒券；答对越多，能刮越多。</p>
           <button type="button" class="pet-room__onboarding-quest" data-testid="onboarding-start-quest" @click="emit('start-quest')">
             去完成今日题组
           </button>
@@ -693,7 +693,7 @@ onBeforeUnmount(() => {
             </div>
           </template>
 
-          <p v-else-if="!state.adopted" class="pet-room__empty">完成今日题组拿到盲盒券，开出第一只宠物后就能喂食、抚摸和玩耍。</p>
+          <p v-else-if="!state.adopted" class="pet-room__empty">答对题目拿到盲盒券，开出第一只宠物后就能喂食、抚摸和玩耍。</p>
           <p v-else class="pet-room__empty">孵化后就能喂食、抚摸和玩耍啦。</p>
 
           <button
@@ -847,7 +847,7 @@ onBeforeUnmount(() => {
           </details>
           <button type="button" class="pet-room__blindbox-open" data-testid="open-blind-box"
             :disabled="state.tickets <= 0 || boxRolling" @click="onOpenBox">
-            {{ state.tickets > 0 ? '开一个盲盒' : '完成今日题组得券' }}
+            {{ state.tickets > 0 ? '开一个盲盒' : '答对题目得券' }}
           </button>
         </section>
 

@@ -279,7 +279,9 @@ describe('盲盒', () => {
     let roll = 0
     const store = memoryStore([
       { ...adoption, occurredAt: 1 },
+      { eventId: 'a1', profileId: 'p1', occurredAt: 2, type: 'answer-submitted', sessionId: 'a', questionId: 'q1', submitted: '1', correct: true, usedHintLevel: 0, retryCount: 0, ms: 10 },
       { eventId: 's1', profileId: 'p1', occurredAt: 2, type: 'session-completed', sessionId: 'a', rewards: [] },
+      { eventId: 'a2', profileId: 'p1', occurredAt: day + 2, type: 'answer-submitted', sessionId: 'b', questionId: 'q1', submitted: '1', correct: true, usedHintLevel: 0, retryCount: 0, ms: 10 },
       { eventId: 's2', profileId: 'p1', occurredAt: day + 2, type: 'session-completed', sessionId: 'b', rewards: [] },
     ])
     const pet = usePet({ store, profileId: 'p1', clock: () => day * 2, random: () => roll })
@@ -300,6 +302,7 @@ describe('盲盒', () => {
 
   it('新档案第一张券开盒时领养、孵化并设为主宠物', async () => {
     const store = memoryStore([
+      { eventId: 'a1', profileId: 'p1', occurredAt: 2, type: 'answer-submitted', sessionId: 'a', questionId: 'q1', submitted: '1', correct: true, usedHintLevel: 0, retryCount: 0, ms: 10 },
       { eventId: 's1', profileId: 'p1', occurredAt: 2, type: 'session-completed', sessionId: 'a', rewards: [] },
     ])
     const pet = usePet({ store, profileId: 'p1', clock: () => 3, random: () => 0.1 })
@@ -326,7 +329,8 @@ describe('盲盒', () => {
     const store = memoryStore([
       { ...adoption, occurredAt: 1 },
       ...ids.map((id, i) => ({ eventId: `b${i}`, profileId: 'p1', occurredAt: 2, type: 'blind-box-opened' as const, rewardId: id, rewardKind: 'animal' as const })),
-      ...Array.from({ length: 15 }, (_, i) => ({ eventId: `s${i}`, profileId: 'p1', occurredAt: (i + 1) * day, type: 'session-completed' as const, sessionId: `s${i}`, rewards: [] })),
+      ...Array.from({ length: 13 }, (_, i) => ({ eventId: `a${i}`, profileId: 'p1', occurredAt: 2, type: 'answer-submitted' as const, sessionId: `s${i}`, questionId: 'q1', submitted: '1', correct: true, usedHintLevel: 0, retryCount: 0, ms: 10 })),
+      { eventId: 's0', profileId: 'p1', occurredAt: 2, type: 'session-completed' as const, sessionId: 's0', rewards: [] },
     ])
     const pet = usePet({ store, profileId: 'p1', clock: () => 16 * day, random: () => 0.5 })
     await pet.load()

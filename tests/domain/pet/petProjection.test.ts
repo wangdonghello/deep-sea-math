@@ -262,7 +262,9 @@ describe('replayPet 盲盒', () => {
   it('每完成一天得一张券，开盒扣一张', () => {
     const events: DomainEvent[] = [
       adopted,
+      { eventId: 'a1', profileId: 'p1', occurredAt: 2, type: 'answer-submitted', sessionId: 'a', questionId: 'q1', submitted: '1', correct: true, usedHintLevel: 0, retryCount: 0, ms: 10 },
       { eventId: 's1', profileId: 'p1', occurredAt: 2, type: 'session-completed', sessionId: 'a', rewards: [] },
+      { eventId: 'a2', profileId: 'p1', occurredAt: day + 2, type: 'answer-submitted', sessionId: 'b', questionId: 'q1', submitted: '1', correct: true, usedHintLevel: 0, retryCount: 0, ms: 10 },
       { eventId: 's2', profileId: 'p1', occurredAt: day + 2, type: 'session-completed', sessionId: 'b', rewards: [] },
     ]
     expect(replayPet(events, 'p1', day * 2).tickets).toBe(2)

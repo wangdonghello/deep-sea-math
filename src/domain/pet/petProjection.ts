@@ -29,7 +29,7 @@ export interface PetState {
   readonly points: number
   readonly inventory: Readonly<Record<string, number>>
   readonly owned: readonly string[]
-  /** 盲盒券：完成过的天数减去已开盒次数。 */
+  /** 盲盒券：答对的题目数减去已开盒次数；答对几次就能刮几次。 */
   readonly tickets: number
   /** 下一张券是否来自正确率 100% 的题组（抽到龙的概率 ×10）。 */
   readonly nextTicketBoost: boolean
@@ -113,7 +113,7 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
   const scoped = active.filter((event) => event.profileId === profileId)
   // 盲盒券按“完成过题组的天数”发，不受领养水位线影响：新档案先做题、后领养，
   // 第一张券不能因为还没有宠物就消失。历史完成也会计入，作为老档案的迁移补偿。
-  const ticketDays = new Set<string>()
+  const correctQuestionKeys = new Set<string>()
   const completedSessionsByDay = new Map<string, string[]>()
   const spiritShards: Record<string, number> = {}
   const checkinDays = new Set<string>()
@@ -124,9 +124,12 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
   const seasonSpirits = new Set<string>()
   let seasonCoinsSpent = 0
   for (const event of sorted) {
-    if (event.profileId !== profileId || event.type !== 'session-completed') continue
+    if (event.profileId !== profileId) continue
+    if (event.type === 'answer-submitted' && event.correct) {
+      correctQuestionKeys.add(`${event.sessionId}|${event.questionId}`)
+    }
+    if (event.type !== 'session-completed') continue
     const day = dayKey(event.occurredAt)
-    ticketDays.add(day)
     const sessions = completedSessionsByDay.get(day) ?? []
     sessions.push(event.sessionId)
     completedSessionsByDay.set(day, sessions)
@@ -299,12 +302,9 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
   if (!hasPetStateEvent) lastUpdatedAt = now
 
   const level = levelFromXp(xp)
-  const sortedTicketDays = [...ticketDays].sort()
-  const nextTicketDay = sortedTicketDays[openedBoxes]
-  const nextTicketBoost = nextTicketDay !== undefined &&
-    (completedSessionsByDay.get(nextTicketDay) ?? []).some((sessionId) =>
-      isSessionPerfect(sorted, profileId, sessionId),
-    )
+  const latestCompleted = [...completedSessions].sort((a, b) => b.occurredAt - a.occurredAt)[0]
+  const nextTicketBoost = correctQuestionKeys.size > openedBoxes && latestCompleted !== undefined &&
+    isSessionPerfect(sorted, profileId, latestCompleted.sessionId)
 
   return {
     adopted,
@@ -317,7 +317,7 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
     points: ledger.balance,
     inventory,
     owned: [...owned].sort(),
-    tickets: Math.max(0, ticketDays.size - openedBoxes),
+    tickets: Math.max(0, correctQuestionKeys.size - openedBoxes),
     nextTicketBoost,
     ownedAnimals: [...ownedAnimals].sort(),
     spiritShards,

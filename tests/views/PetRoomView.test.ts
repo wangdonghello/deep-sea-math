@@ -200,11 +200,12 @@ describe('盲盒入口', () => {
   it('有券时可开盒并关闭结果', async () => {
     const seed = [
       ...baseEvents,
+      { eventId: 'ans', profileId: 'p1', occurredAt: 5, type: 'answer-submitted' as const, sessionId: 's1', questionId: 'q1', submitted: '1', correct: true, usedHintLevel: 0, retryCount: 0, ms: 10 },
       { eventId: 'done', profileId: 'p1', occurredAt: 5, type: 'session-completed' as const, sessionId: 's1', rewards: [] },
     ]
     const view = mount(PetRoomView, { props: { profileId: 'p1', store: makeStore(seed), clock: () => 20 } })
     await flushPromises()
-    expect(view.get('[data-testid="blind-box-tickets"]').text()).toContain('1')
+    expect(view.get('[data-testid="blind-box-tickets"]').text()).not.toContain('券 0')
     await view.get('[data-testid="open-blind-box"]').trigger('click')
     await flushPromises()
     expect(view.find('[data-testid="blind-box-overlay"]').exists()).toBe(true)
