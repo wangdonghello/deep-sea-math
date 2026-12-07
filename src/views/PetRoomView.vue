@@ -774,14 +774,14 @@ onBeforeUnmount(() => {
         <section class="pet-room__season" aria-label="赛季活动">
           <header class="pet-room__season-head">
             <span>🎪 赛季活动</span>
-            <small>做赛季题集星，解锁当季装扮</small>
+            <small>做赛季题赚赛季币，兑换赛季精灵蛋</small>
           </header>
           <div class="pet-room__season-list">
             <button v-for="season in SEASONS" :key="season.id" type="button" class="pet-room__season-card"
-              :class="{ 'is-unlocked': state.seasonOutfits.includes(season.id), 'is-active': activeSeasonId === season.id }"
+              :class="{ 'is-unlocked': (state.seasonCorrect[season.id] ?? []).length >= 3, 'is-active': activeSeasonId === season.id }"
               @click="openSeason(season.id)">
               <strong>{{ season.emoji }} {{ season.name }}</strong>
-              <small v-if="state.seasonOutfits.includes(season.id)">✓ {{ season.outfitName }}已解锁</small>
+              <small v-if="(state.seasonCorrect[season.id] ?? []).length >= 3">✓ 赛季题已完成</small>
               <small v-else>⭐ {{ (state.seasonCorrect[season.id] ?? []).length }} / 3 · 点击做题</small>
             </button>
           </div>
