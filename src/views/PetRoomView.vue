@@ -749,6 +749,33 @@ onBeforeUnmount(() => {
           </div>
         </section>
 
+        <section class="pet-room__spirit-book" data-testid="spirit-book">
+          <header class="pet-room__spirit-book-head">
+            <strong>🧚 精灵图鉴</strong>
+            <small>碎片合成、赛季蛋、异色精灵都会收进这里</small>
+          </header>
+          <div class="pet-room__spirit-book-grid">
+            <article v-for="spirit in SPIRIT_REWARDS" :key="spirit.id" class="pet-room__spirit-book-card"
+              :class="{ 'is-owned': state.unlockedSpirits.includes(spirit.id) }">
+              <img :src="spiritImage(spirit.image)" :alt="spirit.name" loading="lazy">
+              <strong>{{ spirit.emoji }} {{ state.unlockedSpirits.includes(spirit.id) ? spirit.name : '???' }}</strong>
+              <small>{{ state.unlockedSpirits.includes(spirit.id) ? '已合成' : `碎片 ${state.spiritShards[spirit.id] ?? 0} / 3` }}</small>
+            </article>
+            <article v-for="spirit in SEASON_SPIRITS" :key="spirit.id" class="pet-room__spirit-book-card"
+              :class="{ 'is-owned': state.seasonSpirits.includes(spirit.id) }">
+              <span class="pet-room__spirit-book-emoji">{{ spirit.emoji }}</span>
+              <strong>{{ state.seasonSpirits.includes(spirit.id) ? spirit.name : '???' }}</strong>
+              <small>{{ state.seasonSpirits.includes(spirit.id) ? '赛季精灵' : spirit.seasonId + ' 限定' }}</small>
+            </article>
+            <article v-for="spirit in SHINY_SPIRITS" :key="spirit.id" class="pet-room__spirit-book-card"
+              :class="{ 'is-owned': state.shinySpirits.includes(spirit.id) }">
+              <img :src="spiritImage(spirit.image)" :alt="spirit.name" loading="lazy">
+              <strong>{{ spirit.emoji }} {{ state.shinySpirits.includes(spirit.id) ? spirit.name : '???' }}</strong>
+              <small>{{ state.shinySpirits.includes(spirit.id) ? '异色精灵' : '异色待发现' }}</small>
+            </article>
+          </div>
+        </section>
+
         <section class="pet-room__shiny" aria-label="异色精灵">
           <header class="pet-room__shiny-head">
             <span>🌈 异色精灵</span>
@@ -1686,6 +1713,17 @@ onBeforeUnmount(() => {
 .pet-room__spirit img { width: 3.4rem; height: 3.4rem; border-radius: .5rem; object-fit: cover; }
 .pet-room__spirit strong { display: block; color: var(--ds-text-primary); font-size: .78rem; }
 .pet-room__spirit small { color: var(--ds-text-secondary); font-size: .68rem; }
+.pet-room__spirit-book { display: grid; gap: var(--ds-space-sm); padding: var(--ds-space-md); border: 1px solid rgb(126 224 168 / 35%); border-radius: var(--ds-radius-lg); background: rgb(8 34 32 / 55%); }
+.pet-room__spirit-book-head { display: flex; flex-wrap: wrap; gap: .3rem .8rem; align-items: baseline; color: var(--ds-text-primary); font-weight: 700; }
+.pet-room__spirit-book-head small { color: var(--ds-text-secondary); font-size: .7rem; font-weight: 400; }
+.pet-room__spirit-book-grid { display: flex; gap: var(--ds-space-sm); overflow-x: auto; }
+.pet-room__spirit-book-card { display: grid; flex: 0 0 auto; justify-items: center; gap: .15rem; width: 6.2rem; padding: .4rem; border: 1px solid var(--ds-glass-border); border-radius: var(--ds-radius-md); opacity: .55; }
+.pet-room__spirit-book-card.is-owned { opacity: 1; border-color: rgb(126 224 168 / 55%); }
+.pet-room__spirit-book-card img { width: 4.4rem; height: 4.4rem; border-radius: .5rem; object-fit: cover; filter: grayscale(.55); }
+.pet-room__spirit-book-card.is-owned img { filter: none; }
+.pet-room__spirit-book-emoji { font-size: 2.4rem; }
+.pet-room__spirit-book-card strong { font-size: .66rem; text-align: center; }
+.pet-room__spirit-book-card small { color: var(--ds-text-secondary); font-size: .62rem; }
 .pet-room__shiny { display: grid; gap: var(--ds-space-sm); padding: var(--ds-space-md); border: 1px solid rgb(126 190 255 / 40%); border-radius: var(--ds-radius-lg); background: rgb(10 28 50 / 62%); }
 .pet-room__shiny-head { display: flex; flex-wrap: wrap; gap: .3rem .8rem; align-items: baseline; color: var(--ds-text-primary); font-weight: 700; }
 .pet-room__shiny-head small { color: var(--ds-text-secondary); font-size: .72rem; font-weight: 400; }
