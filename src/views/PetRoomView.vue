@@ -752,6 +752,10 @@ onBeforeUnmount(() => {
         <section class="pet-room__spirit-book" data-testid="spirit-book">
           <header class="pet-room__spirit-book-head">
             <strong>🧚 精灵图鉴</strong>
+            <span class="pet-room__spirit-book-coins">🪙 {{ state.seasonCoins }} 赛季币</span>
+            <button type="button" :disabled="skinBusy || state.seasonCoins < 3" @click="onExchangeSkin">
+              {{ skinBusy ? '孵化中…' : '🥚 兑换赛季精灵蛋（3 币）' }}
+            </button>
             <small>碎片合成、赛季蛋、异色精灵都会收进这里</small>
           </header>
           <div class="pet-room__spirit-book-grid">
@@ -774,6 +778,7 @@ onBeforeUnmount(() => {
               <small>{{ state.shinySpirits.includes(spirit.id) ? '异色精灵' : '异色待发现' }}</small>
             </article>
           </div>
+          <p v-if="skinMessage" class="pet-room__signin-result">{{ skinMessage }}</p>
         </section>
 
         <section class="pet-room__shiny" aria-label="异色精灵">
@@ -1715,6 +1720,9 @@ onBeforeUnmount(() => {
 .pet-room__spirit small { color: var(--ds-text-secondary); font-size: .68rem; }
 .pet-room__spirit-book { display: grid; gap: var(--ds-space-sm); padding: var(--ds-space-md); border: 1px solid rgb(126 224 168 / 35%); border-radius: var(--ds-radius-lg); background: rgb(8 34 32 / 55%); }
 .pet-room__spirit-book-head { display: flex; flex-wrap: wrap; gap: .3rem .8rem; align-items: baseline; color: var(--ds-text-primary); font-weight: 700; }
+.pet-room__spirit-book-coins { color: #ffd479; font-size: .78rem; }
+.pet-room__spirit-book-head button { min-height: 2.2rem; padding: 0 .8rem; border: 1px solid #ffd479; border-radius: var(--ds-radius-pill); background: rgb(120 82 22 / 82%); color: var(--ds-text-primary); font: inherit; font-size: .72rem; }
+.pet-room__spirit-book-head button:disabled { opacity: .5; }
 .pet-room__spirit-book-head small { color: var(--ds-text-secondary); font-size: .7rem; font-weight: 400; }
 .pet-room__spirit-book-grid { display: flex; gap: var(--ds-space-sm); overflow-x: auto; }
 .pet-room__spirit-book-card { display: grid; flex: 0 0 auto; justify-items: center; gap: .15rem; width: 6.2rem; padding: .4rem; border: 1px solid var(--ds-glass-border); border-radius: var(--ds-radius-md); opacity: .55; }

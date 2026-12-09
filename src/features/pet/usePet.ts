@@ -323,7 +323,9 @@ export function usePet(options: {
     return enqueue(async () => {
       const current = snapshot(profileId)
       if (current.seasonCoins < 3) throw new Error('还差几枚赛季币，先做赛季题吧')
-      const spirit = SEASON_SPIRITS[Math.floor((options.random ?? Math.random)() * SEASON_SPIRITS.length)]
+      const candidates = SEASON_SPIRITS.filter((item) => !current.seasonSpirits.includes(item.id))
+      if (candidates.length === 0) throw new Error('赛季精灵已经全部收集完了')
+      const spirit = candidates[Math.floor((options.random ?? Math.random)() * candidates.length)]
       await append([{
         ...base(profileId), eventId: randomUuid(), type: 'season-egg-opened',
         seasonId: spirit.seasonId, spiritId: spirit.id, cost: 3,
