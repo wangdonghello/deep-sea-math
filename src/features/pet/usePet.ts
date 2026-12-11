@@ -299,6 +299,28 @@ export function usePet(options: {
     })
   }
 
+  /** 把已合成的精灵领养成可喂养、可升级的宠物。 */
+  function adoptSpirit(spiritId: string): Promise<void> {
+    const profileId = toValue(options.profileId)
+    if (profileId === null) throw new Error('没有选择档案')
+    return enqueue(async () => {
+      const current = snapshot(profileId)
+      if (current.ownedAnimals.includes(spiritId)) return
+      const baseSpirit = SPIRIT_REWARDS.find((item) => item.id === spiritId)
+      const season = SEASON_SPIRITS.find((item) => item.id === spiritId)
+      const shiny = SHINY_SPIRITS.find((item) => item.id === spiritId)
+      const unlocked = current.unlockedSpirits.includes(spiritId) ||
+        current.seasonSpirits.includes(spiritId) || current.shinySpirits.includes(spiritId)
+      if (!unlocked) throw new Error('还没有获得这只精灵')
+      const name = baseSpirit?.name ?? season?.name ?? shiny?.name ?? '深海精灵'
+      await append([
+        { ...base(profileId), eventId: `adopt-spirit-${profileId}-${spiritId}`, type: 'pet-adopted', petId: spiritId, name },
+        { ...base(profileId), eventId: `hatch-spirit-${profileId}-${spiritId}`, type: 'pet-hatched', petId: spiritId },
+        { ...base(profileId), eventId: randomUuid(), type: 'main-pet-set', petId: spiritId },
+      ], profileId)
+    })
+  }
+
   /** 每 5 次全对题组可领取一只异色精灵。 */
   function claimShiny(): Promise<{ shiny: ShinySpirit }> {
     const profileId = toValue(options.profileId)
@@ -387,5 +409,5 @@ export function usePet(options: {
   }
 
   watch(() => toValue(options.profileId), () => { void load() }, { immediate: true })
-  return { events, state, loading, error, load, buy, feed, pet, play, openBlindBox, setMainPet, answerFreePractice, checkIn, answerSeason, exchangeSeasonEgg, claimShiny }
+  return { events, state, loading, error, load, buy, feed, pet, play, openBlindBox, setMainPet, answerFreePractice, checkIn, answerSeason, exchangeSeasonEgg, claimShiny, adoptSpirit }
 }

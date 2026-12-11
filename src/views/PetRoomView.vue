@@ -36,6 +36,7 @@ import type { DomainEvent } from '@/domain/model/types'
 import TabBar from '@/features/home/TabBar.vue'
 import CompanionAvatar, { type CompanionAnimation, type CompanionId } from '@/features/pet/CompanionAvatar.vue'
 import PetAvatar from '@/features/pet/PetAvatar.vue'
+import SpiritAvatar from '@/features/pet/SpiritAvatar.vue'
 import { usePet } from '@/features/pet/usePet'
 import type { PetStore } from '@/features/pet/usePet'
 
@@ -75,6 +76,7 @@ const {
   answerSeason,
   claimShiny,
   exchangeSeasonEgg,
+  adoptSpirit,
 } = usePet({
   store: props.store,
   profileId: () => props.profileId,
@@ -97,7 +99,13 @@ const boxConverted = ref('')
 const ownedAnimalIds = computed(() => state.value.ownedAnimals)
 const activePetId = ref('baby-whale')
 watch(() => state.value.mainPetId, (id) => { activePetId.value = id }, { immediate: true })
+const allSpirits = computed(() => [
+  ...SPIRIT_REWARDS.map((spirit) => ({ id: spirit.id, name: spirit.name, emoji: spirit.emoji, image: spirit.image as string | undefined })),
+  ...SEASON_SPIRITS.map((spirit) => ({ id: spirit.id, name: spirit.name, emoji: spirit.emoji, image: undefined as string | undefined })),
+  ...SHINY_SPIRITS.map((spirit) => ({ id: spirit.id, name: spirit.name, emoji: spirit.emoji, image: spirit.image as string | undefined })),
+])
 const activeAnimal = computed(() => ANIMAL_REWARDS.find((animal) => animal.id === activePetId.value))
+const activeSpirit = computed(() => allSpirits.value.find((spirit) => spirit.id === activePetId.value))
 const activeProgress = computed(() => state.value.pets[activePetId.value] ?? { xp: 0, hatched: false })
 const activeXp = computed(() => activeProgress.value.xp)
 const activeLevel = computed(() => levelFromXp(activeXp.value))
@@ -112,7 +120,7 @@ const isWhale = computed(() => activePetId.value === 'baby-whale')
 const activeCompanionId = computed<CompanionId>(() => (activeAnimal.value?.id ?? 'companion-dog') as CompanionId)
 const activePetName = computed(() => {
   if (!state.value.adopted) return '还没有宠物'
-  return activeAnimal.value?.name ?? (state.value.name.trim() === '' ? '小海宠' : state.value.name)
+  return activeAnimal.value?.name ?? activeSpirit.value?.name ?? (state.value.name.trim() === '' ? '小海宠' : state.value.name)
 })
 const petOptions = computed(() => {
   if (!state.value.adopted) return []
@@ -123,6 +131,8 @@ const petOptions = computed(() => {
     ...whale,
     ...ANIMAL_REWARDS.filter((animal) => state.value.ownedAnimals.includes(animal.id))
       .map((animal) => ({ id: animal.id, name: animal.name, emoji: animal.emoji })),
+    ...allSpirits.value.filter((spirit) => state.value.ownedAnimals.includes(spirit.id))
+      .map((spirit) => ({ id: spirit.id, name: spirit.name, emoji: spirit.emoji })),
   ]
 })
 const isMainPet = computed(() => activePetId.value === state.value.mainPetId)
@@ -131,7 +141,7 @@ async function onSetMainPet(): Promise<void> {
     actionError.value = err instanceof Error ? err.message : '设置失败，再试一次吧'
   }
 }
-const animalLabel = (id: string): string => ANIMAL_REWARDS.find((reward) => reward.id === id)?.name ?? id
+const animalLabel = (id: string): string => ANIMAL_REWARDS.find((reward) => reward.id === id)?.name ?? allSpirits.value.find((spirit) => spirit.id === id)?.name ?? id
 
 async function onOpenBox(): Promise<void> {
   if (boxOpen.value) return
@@ -168,6 +178,30 @@ const shinyBusy = ref(false)
 const shinyMessage = ref('')
 const skinBusy = ref(false)
 const skinMessage = ref('')
+const adoptBusy = ref<string | null>(null)
+const adoptMessage = ref('')
+
+function spiritUnlocked(id: string): boolean {
+  return state.value.unlockedSpirits.includes(id) || state.value.seasonSpirits.includes(id) || state.value.shinySpirits.includes(id)
+}
+
+function spiritOwned(id: string): boolean {
+  return state.value.ownedAnimals.includes(id)
+}
+
+async function onAdoptSpirit(id: string): Promise<void> {
+  if (adoptBusy.value !== null || !spiritUnlocked(id) || spiritOwned(id)) return
+  adoptBusy.value = id
+  adoptMessage.value = ''
+  try {
+    await adoptSpirit(id)
+    adoptMessage.value = '领养成功，可以在上面切换主精灵了。'
+  } catch (err) {
+    adoptMessage.value = err instanceof Error ? err.message : '领养失败，再试一次吧'
+  } finally {
+    adoptBusy.value = null
+  }
+}
 
 function spiritImage(image: string): string {
   return `${import.meta.env.BASE_URL}spirits/${image}`
@@ -581,6 +615,7 @@ onBeforeUnmount(() => {
         <section v-if="state.adopted" class="pet-room__stage" aria-label="宠物房间">
           <div class="pet-room__pet">
             <PetAvatar v-if="isWhale" :stage="avatarStage" :mood="state.mood" @tap="onPetTap" />
+            <SpiritAvatar v-else-if="activeSpirit" :spirit="activeSpirit" :level="activeLevel" :mood="state.mood" @tap="onPetTap" />
             <CompanionAvatar v-else :animal-id="activeCompanionId" :level="activeLevel" :mood="state.mood" :action="avatarAction" :action-nonce="avatarNonce" @tap="onPetTap" />
           </div>
           <div class="pet-room__nameplate">
@@ -764,21 +799,28 @@ onBeforeUnmount(() => {
               <img :src="spiritImage(spirit.image)" :alt="spirit.name" loading="lazy">
               <strong>{{ spirit.emoji }} {{ state.unlockedSpirits.includes(spirit.id) ? spirit.name : '???' }}</strong>
               <small>{{ state.unlockedSpirits.includes(spirit.id) ? '已合成' : `碎片 ${state.spiritShards[spirit.id] ?? 0} / 3` }}</small>
+              <button v-if="spiritUnlocked(spirit.id) && !spiritOwned(spirit.id)" type="button" :disabled="adoptBusy !== null" @click.stop="onAdoptSpirit(spirit.id)">领养</button>
+              <small v-else-if="spiritOwned(spirit.id)" class="pet-room__adopted">已领养</small>
             </article>
             <article v-for="spirit in SEASON_SPIRITS" :key="spirit.id" class="pet-room__spirit-book-card"
               :class="{ 'is-owned': state.seasonSpirits.includes(spirit.id) }">
               <span class="pet-room__spirit-book-emoji">{{ spirit.emoji }}</span>
               <strong>{{ state.seasonSpirits.includes(spirit.id) ? spirit.name : '???' }}</strong>
               <small>{{ state.seasonSpirits.includes(spirit.id) ? '赛季精灵' : spirit.seasonId + ' 限定' }}</small>
+              <button v-if="spiritUnlocked(spirit.id) && !spiritOwned(spirit.id)" type="button" :disabled="adoptBusy !== null" @click.stop="onAdoptSpirit(spirit.id)">领养</button>
+              <small v-else-if="spiritOwned(spirit.id)" class="pet-room__adopted">已领养</small>
             </article>
             <article v-for="spirit in SHINY_SPIRITS" :key="spirit.id" class="pet-room__spirit-book-card"
               :class="{ 'is-owned': state.shinySpirits.includes(spirit.id) }">
               <img :src="spiritImage(spirit.image)" :alt="spirit.name" loading="lazy">
               <strong>{{ spirit.emoji }} {{ state.shinySpirits.includes(spirit.id) ? spirit.name : '???' }}</strong>
               <small>{{ state.shinySpirits.includes(spirit.id) ? '异色精灵' : '异色待发现' }}</small>
+              <button v-if="spiritUnlocked(spirit.id) && !spiritOwned(spirit.id)" type="button" :disabled="adoptBusy !== null" @click.stop="onAdoptSpirit(spirit.id)">领养</button>
+              <small v-else-if="spiritOwned(spirit.id)" class="pet-room__adopted">已领养</small>
             </article>
           </div>
           <p v-if="skinMessage" class="pet-room__signin-result">{{ skinMessage }}</p>
+          <p v-if="adoptMessage" class="pet-room__signin-result">{{ adoptMessage }}</p>
         </section>
 
         <section class="pet-room__shiny" aria-label="异色精灵">
@@ -1723,6 +1765,9 @@ onBeforeUnmount(() => {
 .pet-room__spirit-book-coins { color: #ffd479; font-size: .78rem; }
 .pet-room__spirit-book-head button { min-height: 2.2rem; padding: 0 .8rem; border: 1px solid #ffd479; border-radius: var(--ds-radius-pill); background: rgb(120 82 22 / 82%); color: var(--ds-text-primary); font: inherit; font-size: .72rem; }
 .pet-room__spirit-book-head button:disabled { opacity: .5; }
+.pet-room__spirit-book-card button { min-height: 1.7rem; padding: 0 .55rem; border: 1px solid #ffd479; border-radius: var(--ds-radius-pill); background: rgb(120 82 22 / 82%); color: var(--ds-text-primary); font: inherit; font-size: .64rem; }
+.pet-room__spirit-book-card button:disabled { opacity: .5; }
+.pet-room__adopted { color: #9ef0b8 !important; }
 .pet-room__spirit-book-head small { color: var(--ds-text-secondary); font-size: .7rem; font-weight: 400; }
 .pet-room__spirit-book-grid { display: flex; gap: var(--ds-space-sm); overflow-x: auto; }
 .pet-room__spirit-book-card { display: grid; flex: 0 0 auto; justify-items: center; gap: .15rem; width: 6.2rem; padding: .4rem; border: 1px solid var(--ds-glass-border); border-radius: var(--ds-radius-md); opacity: .55; }

@@ -206,6 +206,7 @@ export function replayPet(events: readonly DomainEvent[], profileId: string, now
       adopted = true
       petId = event.petId
       name = event.name
+      if (event.petId !== 'baby-whale') ownedAnimals.add(event.petId)
       ensurePet(event.petId)
       markPetEvent(event.occurredAt)
     } else if (event.type === 'pet-hatched') {

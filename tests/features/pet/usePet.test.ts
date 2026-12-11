@@ -317,6 +317,19 @@ describe('盲盒', () => {
     expect(store.events.filter((event) => event.type === 'pet-adopted')).toHaveLength(1)
   })
 
+  it('合成后的精灵可以领养并作为主宠物', async () => {
+    const store = memoryStore([
+      { ...adoption, occurredAt: 1 },
+      ...Array.from({ length: 3 }, (_, i) => ({ eventId: `c${i}`, profileId: 'p1', occurredAt: 2 + i, type: 'daily-checkin' as const, spiritId: 'spirit-anglerfish' })),
+    ])
+    const pet = usePet({ store, profileId: 'p1', clock: () => 10 })
+    await pet.load()
+    await pet.adoptSpirit('spirit-anglerfish')
+    expect(pet.state.value.ownedAnimals).toContain('spirit-anglerfish')
+    expect(pet.state.value.mainPetId).toBe('spirit-anglerfish')
+    expect(pet.state.value.pets['spirit-anglerfish']?.hatched).toBe(true)
+  })
+
   it('没有券时拒绝开盒', async () => {
     const store = memoryStore([{ ...adoption, occurredAt: 1 }])
     const pet = usePet({ store, profileId: 'p1', clock: () => 2 })
