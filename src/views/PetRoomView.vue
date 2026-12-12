@@ -753,7 +753,8 @@ onBeforeUnmount(() => {
           <p class="pet-room__signin-note">每天领 1 枚随机深海精灵碎片，集齐 3 枚合成一只精灵。</p>
           <div class="pet-room__spirits">
             <article v-for="spirit in SPIRIT_REWARDS" :key="spirit.id" class="pet-room__spirit" :class="{ 'is-unlocked': state.unlockedSpirits.includes(spirit.id), 'has-outfit': state.seasonOutfits.length > 0 }">
-              <img :src="spiritImage(spirit.image)" :alt="spirit.name" loading="lazy">
+              <img v-if="spirit.image" :src="spiritImage(spirit.image)" :alt="spirit.name" loading="lazy">
+              <span v-else class="pet-room__collection-emoji">{{ spirit.emoji }}</span>
               <div>
                 <strong>{{ spirit.emoji }} {{ spirit.name }}</strong>
                 <small v-if="state.seasonOutfits.length > 0" class="pet-room__outfit">🎪 赛季装扮</small>
@@ -796,7 +797,8 @@ onBeforeUnmount(() => {
           <div class="pet-room__spirit-book-grid">
             <article v-for="spirit in SPIRIT_REWARDS" :key="spirit.id" class="pet-room__spirit-book-card"
               :class="{ 'is-owned': state.unlockedSpirits.includes(spirit.id) }">
-              <img :src="spiritImage(spirit.image)" :alt="spirit.name" loading="lazy">
+              <img v-if="spirit.image" :src="spiritImage(spirit.image)" :alt="spirit.name" loading="lazy">
+              <span v-else class="pet-room__spirit-book-emoji">{{ spirit.emoji }}</span>
               <strong>{{ spirit.emoji }} {{ state.unlockedSpirits.includes(spirit.id) ? spirit.name : '???' }}</strong>
               <small>{{ state.unlockedSpirits.includes(spirit.id) ? '已合成' : `碎片 ${state.spiritShards[spirit.id] ?? 0} / 3` }}</small>
               <button v-if="spiritUnlocked(spirit.id) && !spiritOwned(spirit.id)" type="button" :disabled="adoptBusy !== null" @click.stop="onAdoptSpirit(spirit.id)">领养</button>

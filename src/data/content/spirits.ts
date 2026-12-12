@@ -3,8 +3,8 @@ export interface SpiritReward {
   readonly id: string
   readonly name: string
   readonly emoji: string
-  /** public/spirits 下的图片文件名。 */
-  readonly image: string
+  /** public/spirits 下的图片文件名；缺省时用 emoji 精灵形象。 */
+  readonly image?: string
   readonly description: string
 }
 
@@ -22,7 +22,6 @@ export const SPIRIT_REWARDS: readonly SpiritReward[] = [
     id: 'spirit-uglyfish',
     name: '丑丑怪鱼',
     emoji: '🐡',
-    image: 'uglyfish.webp',
     description: '长得有点着急，脾气却很好的深海怪鱼。',
   },
 ]
