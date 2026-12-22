@@ -5,6 +5,8 @@ export interface SpiritReward {
   readonly emoji: string
   /** public/spirits 下的图片文件名；缺省时用 emoji 精灵形象。 */
   readonly image?: string
+  /** 15 级成长插画目录：public/spirits/<dir>/lv1.webp … lv15.webp。 */
+  readonly dir?: string
   readonly description: string
 }
 
@@ -16,12 +18,14 @@ export const SPIRIT_REWARDS: readonly SpiritReward[] = [
     name: '安康鱼',
     emoji: '🐟',
     image: 'anglerfish.webp',
+    dir: 'angler',
     description: '头顶小灯笼的深海猎手，安静地等在黑暗里。',
   },
   {
     id: 'spirit-uglyfish',
     name: '丑丑怪鱼',
     emoji: '🐡',
+    dir: 'uglyfish',
     description: '长得有点着急，脾气却很好的深海怪鱼。',
   },
 ]

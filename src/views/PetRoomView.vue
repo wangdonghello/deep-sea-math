@@ -100,7 +100,7 @@ const ownedAnimalIds = computed(() => state.value.ownedAnimals)
 const activePetId = ref('baby-whale')
 watch(() => state.value.mainPetId, (id) => { activePetId.value = id }, { immediate: true })
 const allSpirits = computed(() => [
-  ...SPIRIT_REWARDS.map((spirit) => ({ id: spirit.id, name: spirit.name, emoji: spirit.emoji, image: spirit.image as string | undefined })),
+  ...SPIRIT_REWARDS.map((spirit) => ({ id: spirit.id, name: spirit.name, emoji: spirit.emoji, image: spirit.image as string | undefined, dir: spirit.dir })),
   ...SEASON_SPIRITS.map((spirit) => ({ id: spirit.id, name: spirit.name, emoji: spirit.emoji, image: undefined as string | undefined })),
   ...SHINY_SPIRITS.map((spirit) => ({ id: spirit.id, name: spirit.name, emoji: spirit.emoji, image: spirit.image as string | undefined })),
 ])
@@ -205,6 +205,12 @@ async function onAdoptSpirit(id: string): Promise<void> {
 
 function spiritImage(image: string): string {
   return `${import.meta.env.BASE_URL}spirits/${image}`
+}
+
+function spiritCardImage(spirit: { image?: string; dir?: string }): string {
+  return spirit.dir
+    ? `${import.meta.env.BASE_URL}spirits/${spirit.dir}/lv1.webp`
+    : `${import.meta.env.BASE_URL}spirits/${spirit.image ?? ''}`
 }
 
 function openSeason(seasonId: string): void {
@@ -753,7 +759,7 @@ onBeforeUnmount(() => {
           <p class="pet-room__signin-note">每天领 1 枚随机深海精灵碎片，集齐 3 枚合成一只精灵。</p>
           <div class="pet-room__spirits">
             <article v-for="spirit in SPIRIT_REWARDS" :key="spirit.id" class="pet-room__spirit" :class="{ 'is-unlocked': state.unlockedSpirits.includes(spirit.id), 'has-outfit': state.seasonOutfits.length > 0 }">
-              <img v-if="spirit.image" :src="spiritImage(spirit.image)" :alt="spirit.name" loading="lazy">
+              <img v-if="spirit.dir || spirit.image" :src="spiritCardImage(spirit)" :alt="spirit.name" loading="lazy">
               <span v-else class="pet-room__collection-emoji">{{ spirit.emoji }}</span>
               <div>
                 <strong>{{ spirit.emoji }} {{ spirit.name }}</strong>
@@ -797,7 +803,7 @@ onBeforeUnmount(() => {
           <div class="pet-room__spirit-book-grid">
             <article v-for="spirit in SPIRIT_REWARDS" :key="spirit.id" class="pet-room__spirit-book-card"
               :class="{ 'is-owned': state.unlockedSpirits.includes(spirit.id) }">
-              <img v-if="spirit.image" :src="spiritImage(spirit.image)" :alt="spirit.name" loading="lazy">
+              <img v-if="spirit.dir || spirit.image" :src="spiritCardImage(spirit)" :alt="spirit.name" loading="lazy">
               <span v-else class="pet-room__spirit-book-emoji">{{ spirit.emoji }}</span>
               <strong>{{ spirit.emoji }} {{ state.unlockedSpirits.includes(spirit.id) ? spirit.name : '???' }}</strong>
               <small>{{ state.unlockedSpirits.includes(spirit.id) ? '已合成' : `碎片 ${state.spiritShards[spirit.id] ?? 0} / 3` }}</small>
