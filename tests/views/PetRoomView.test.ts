@@ -226,6 +226,7 @@ describe('多宠物切换', () => {
     expect(view.find('[data-testid="pet-option-companion-cat"]').exists()).toBe(true)
     await view.get('[data-testid="pet-option-companion-cat"]').trigger('click')
     expect(view.get('[data-testid="pet-name"]').text()).toContain('小猫')
+    expect(view.get('.pet-room__nameplate-name').text()).toBe('小猫')
     expect(view.find('[data-testid="animal-avatar"]').exists()).toBe(true)
     expect(view.get('[data-testid="pet-xp"]').text()).toContain('Lv.1')
     await view.get('[data-testid="set-main-pet"]').trigger('click')

@@ -270,10 +270,11 @@ async function onCheckIn(): Promise<void> {
   }
 }
 
-const displayName = computed(() => {
-  if (!state.value.adopted) return '还没有宠物'
-  return state.value.name.trim() === '' ? '小海宠' : state.value.name
-})
+/**
+ * 头像下方名牌：与顶部宠物切换 tab / 标题共用 activePetName。
+ * 海宠显示玩家起的名字；伙伴与精灵显示物种名，避免切宠后上下名字不一致。
+ */
+const displayName = computed(() => activePetName.value)
 
 /**
  * 头像阶段。
