@@ -38,3 +38,14 @@ nginx 中 `/v3/` 的 location 指向该目录，SPA 回退到 `/v3/index.html`�
 
 `crypto.randomUUID()` 同样只在安全上下文可用；创建档案/题组的 ID 会退回
 `getRandomValues` 生成 v4 UUID（`src/domain/crypto/randomUuid.ts`）。
+
+
+## v4 服务器部署（2026-12-28）
+
+- v4：<http://47.103.22.160:10010/v4/>
+- 静态目录：`/var/www/deep-sea-math-v4`
+- 构建环境：`VITE_BASE=/v4/`、`VITE_DB_NAME=deep-sea-math-v4`
+- 同机 nginx 的 `location /v4/` 指向该目录，日志里旧 `/v3/` 地址会跳转到 v4。
+
+更新时重新构建 v4，打包后上传到服务器 `/tmp/v4-dist.tar.gz`，解压覆盖
+`/var/www/deep-sea-math-v4` 并确认目录可读即可。
