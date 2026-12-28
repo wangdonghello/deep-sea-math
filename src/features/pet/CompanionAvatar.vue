@@ -56,8 +56,8 @@ const mood = computed(() => {
 })
 const low = computed(() => mood.value < 40)
 const src = computed(() => `${import.meta.env.BASE_URL}pets/${look.value.dir}/lv${level.value}.webp?v=20261119`)
-/** 有满级视频的伙伴：东海龙王、烛龙；其他伙伴仍走图片。 */
-const MAX_VIDEO_DIRS = new Set(['donghai', 'zhulong'])
+/** 有满级视频的伙伴：东海龙王、烛龙、应龙；其他伙伴仍走图片。 */
+const MAX_VIDEO_DIRS = new Set(['donghai', 'zhulong', 'yinglong'])
 const isMaxVideo = computed(() => MAX_VIDEO_DIRS.has(look.value.dir) && level.value === 15)
 const videoSrc = computed(() => `${import.meta.env.BASE_URL}pets/${look.value.dir}/lv15.mp4?v=20261228`)
 const videoMuted = computed(() => props.videoMuted)

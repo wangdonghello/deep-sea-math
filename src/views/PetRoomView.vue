@@ -118,8 +118,8 @@ const levelPercent = computed(() => {
 const activeHatched = computed(() => activeProgress.value.hatched)
 const isWhale = computed(() => activePetId.value === 'baby-whale')
 const activeCompanionId = computed<CompanionId>(() => (activeAnimal.value?.id ?? 'companion-dog') as CompanionId)
-/** 东海龙王、烛龙满级时改用视频动画；声音由界面按钮控制，默认静音以允许自动播放。 */
-const MAX_VIDEO_PETS = new Set(['companion-dragon', 'companion-zhulong'])
+/** 东海龙王、烛龙、应龙满级时改用视频动画；声音由界面按钮控制，默认静音以允许自动播放。 */
+const MAX_VIDEO_PETS = new Set(['companion-dragon', 'companion-zhulong', 'companion-yinglong'])
 const isMaxVideoPet = computed(() => MAX_VIDEO_PETS.has(activeAnimal.value?.id ?? '') && activeLevel.value === 15)
 const maxVideoMuted = ref(true)
 watch(() => activePetId.value, () => { maxVideoMuted.value = true })
