@@ -257,7 +257,35 @@ describe('东海龙王满级动画', () => {
     expect(video.attributes('src')).toContain('/pets/donghai/lv15.mp4')
     expect(video.element.muted).toBe(true)
 
-    await view.get('[data-testid="dragon-video-sound"]').trigger('click')
+    await view.get('[data-testid="max-video-sound"]').trigger('click')
+    await flushPromises()
+    await nextTick()
+    expect(view.get('video').element.muted).toBe(false)
+  })
+})
+
+describe('烛龙满级动画', () => {
+  it('满级烛龙显示视频，并可切换声音', async () => {
+    const seed: DomainEvent[] = [
+      { eventId: 'adopt-zhulong', profileId: 'p1', occurredAt: 1, type: 'pet-adopted', petId: 'companion-zhulong', name: '烛龙' },
+      { eventId: 'main-zhulong', profileId: 'p1', occurredAt: 2, type: 'main-pet-set', petId: 'companion-zhulong' },
+      { eventId: 'hatch-zhulong', profileId: 'p1', occurredAt: 3, type: 'pet-hatched', petId: 'companion-zhulong' },
+      ...Array.from({ length: 87 }, (_, index) => ({
+        eventId: `zhulong-xp-${index}`, profileId: 'p1', occurredAt: 4 + index,
+        type: 'blind-box-opened' as const, rewardId: 'blind-xp', rewardKind: 'xp' as const,
+      })),
+    ]
+    const view = mount(PetRoomView, { props: { profileId: 'p1', store: makeStore(seed), clock: () => 200 } })
+    await flushPromises()
+    await nextTick()
+
+    expect(view.get('[data-testid="pet-name"]').text()).toContain('烛龙')
+    expect(view.get('[data-testid="pet-xp"]').text()).toContain('Lv.15')
+    const video = view.get('video')
+    expect(video.attributes('src')).toContain('/pets/zhulong/lv15.mp4')
+    expect(video.element.muted).toBe(true)
+
+    await view.get('[data-testid="max-video-sound"]').trigger('click')
     await flushPromises()
     await nextTick()
     expect(view.get('video').element.muted).toBe(false)

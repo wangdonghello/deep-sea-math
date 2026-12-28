@@ -56,8 +56,9 @@ const mood = computed(() => {
 })
 const low = computed(() => mood.value < 40)
 const src = computed(() => `${import.meta.env.BASE_URL}pets/${look.value.dir}/lv${level.value}.webp?v=20261119`)
-/** 东海龙王满级后用视频动画替换静态插画；其他伙伴仍走图片。 */
-const isMaxDragon = computed(() => look.value.dir === 'donghai' && level.value === 15)
+/** 有满级视频的伙伴：东海龙王、烛龙；其他伙伴仍走图片。 */
+const MAX_VIDEO_DIRS = new Set(['donghai', 'zhulong'])
+const isMaxVideo = computed(() => MAX_VIDEO_DIRS.has(look.value.dir) && level.value === 15)
 const videoSrc = computed(() => `${import.meta.env.BASE_URL}pets/${look.value.dir}/lv15.mp4?v=20261228`)
 const videoMuted = computed(() => props.videoMuted)
 const videoEl = ref<HTMLVideoElement | null>(null)
@@ -66,7 +67,7 @@ const videoEl = ref<HTMLVideoElement | null>(null)
 function syncVideoMuted(): void {
   if (videoEl.value !== null) videoEl.value.muted = videoMuted.value
 }
-watch([isMaxDragon, videoMuted], syncVideoMuted, { flush: 'post' })
+watch([isMaxVideo, videoMuted], syncVideoMuted, { flush: 'post' })
 watch(videoEl, syncVideoMuted, { flush: 'post' })
 onMounted(() => { void nextTick(syncVideoMuted) })
 
@@ -107,7 +108,7 @@ onBeforeUnmount(() => { if (timer !== undefined) window.clearTimeout(timer) })
     @click="tap"
   >
     <video
-      v-if="isMaxDragon"
+      v-if="isMaxVideo"
       class="companion__image companion__video"
       data-testid="companion-max-video"
       ref="videoEl"

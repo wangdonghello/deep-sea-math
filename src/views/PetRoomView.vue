@@ -118,10 +118,11 @@ const levelPercent = computed(() => {
 const activeHatched = computed(() => activeProgress.value.hatched)
 const isWhale = computed(() => activePetId.value === 'baby-whale')
 const activeCompanionId = computed<CompanionId>(() => (activeAnimal.value?.id ?? 'companion-dog') as CompanionId)
-/** 东海龙王满级时改用视频动画；声音由界面按钮控制，默认静音以允许自动播放。 */
-const isMaxDragon = computed(() => activeAnimal.value?.id === 'companion-dragon' && activeLevel.value === 15)
-const dragonVideoMuted = ref(true)
-watch(() => activePetId.value, () => { dragonVideoMuted.value = true })
+/** 东海龙王、烛龙满级时改用视频动画；声音由界面按钮控制，默认静音以允许自动播放。 */
+const MAX_VIDEO_PETS = new Set(['companion-dragon', 'companion-zhulong'])
+const isMaxVideoPet = computed(() => MAX_VIDEO_PETS.has(activeAnimal.value?.id ?? '') && activeLevel.value === 15)
+const maxVideoMuted = ref(true)
+watch(() => activePetId.value, () => { maxVideoMuted.value = true })
 const activePetName = computed(() => {
   if (!state.value.adopted) return '还没有宠物'
   return activeAnimal.value?.name ?? activeSpirit.value?.name ?? (state.value.name.trim() === '' ? '小海宠' : state.value.name)
@@ -627,17 +628,17 @@ onBeforeUnmount(() => {
           <div class="pet-room__pet">
             <PetAvatar v-if="isWhale" :stage="avatarStage" :mood="state.mood" @tap="onPetTap" />
             <SpiritAvatar v-else-if="activeSpirit" :spirit="activeSpirit" :level="activeLevel" :mood="state.mood" @tap="onPetTap" />
-            <CompanionAvatar v-else :animal-id="activeCompanionId" :level="activeLevel" :mood="state.mood" :action="avatarAction" :action-nonce="avatarNonce" :video-muted="dragonVideoMuted" @tap="onPetTap" />
+            <CompanionAvatar v-else :animal-id="activeCompanionId" :level="activeLevel" :mood="state.mood" :action="avatarAction" :action-nonce="avatarNonce" :video-muted="maxVideoMuted" @tap="onPetTap" />
           </div>
           <button
-            v-if="isMaxDragon"
+            v-if="isMaxVideoPet"
             type="button"
             class="pet-room__video-sound"
-            data-testid="dragon-video-sound"
-            :aria-pressed="!dragonVideoMuted"
-            @click="dragonVideoMuted = !dragonVideoMuted"
+            data-testid="max-video-sound"
+            :aria-pressed="!maxVideoMuted"
+            @click="maxVideoMuted = !maxVideoMuted"
           >
-            {{ dragonVideoMuted ? '🔇 开启声音' : '🔊 关闭声音' }}
+            {{ maxVideoMuted ? '🔇 开启声音' : '🔊 关闭声音' }}
           </button>
           <div class="pet-room__nameplate">
             <span class="pet-room__nameplate-name">{{ displayName }}</span>

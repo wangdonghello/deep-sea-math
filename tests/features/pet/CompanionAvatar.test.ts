@@ -56,7 +56,7 @@ describe('CompanionAvatar', () => {
     expect(view.find('img').exists()).toBe(false)
   })
 
-  it('只有东海龙王 Lv15 用视频，其他伙伴或低等级仍是插画', () => {
+  it('未配置满级视频的伙伴或低等级仍是插画', () => {
     const other = mount(CompanionAvatar, { props: { animalId: 'companion-yinglong', mood: 80, level: 15 } })
     expect(other.find('video').exists()).toBe(false)
     expect(other.get('img').attributes('src')).toContain('/pets/yinglong/lv15.webp')
@@ -64,6 +64,20 @@ describe('CompanionAvatar', () => {
     const lower = mount(CompanionAvatar, { props: { animalId: 'companion-dragon', mood: 80, level: 14 } })
     expect(lower.find('video').exists()).toBe(false)
     expect(lower.get('img').attributes('src')).toContain('/pets/donghai/lv14.webp')
+  })
+
+  it('烛龙 Lv15 满级时也使用视频动画', async () => {
+    const view = mount(CompanionAvatar, { props: { animalId: 'companion-zhulong', mood: 80, level: 15 } })
+    await nextTick()
+    const video = view.get('video')
+    expect(video.attributes('src')).toContain('/pets/zhulong/lv15.mp4')
+    expect(video.attributes('poster')).toContain('/pets/zhulong/lv15.webp')
+    expect(video.element.muted).toBe(true)
+    expect(view.find('img').exists()).toBe(false)
+
+    const lower = mount(CompanionAvatar, { props: { animalId: 'companion-zhulong', mood: 80, level: 14 } })
+    expect(lower.find('video').exists()).toBe(false)
+    expect(lower.get('img').attributes('src')).toContain('/pets/zhulong/lv14.webp')
   })
 
   it('东海龙王升到 Lv15 时从插画切换成视频', async () => {
