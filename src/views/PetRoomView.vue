@@ -118,6 +118,10 @@ const levelPercent = computed(() => {
 const activeHatched = computed(() => activeProgress.value.hatched)
 const isWhale = computed(() => activePetId.value === 'baby-whale')
 const activeCompanionId = computed<CompanionId>(() => (activeAnimal.value?.id ?? 'companion-dog') as CompanionId)
+/** 东海龙王满级时改用视频动画；声音由界面按钮控制，默认静音以允许自动播放。 */
+const isMaxDragon = computed(() => activeAnimal.value?.id === 'companion-dragon' && activeLevel.value === 15)
+const dragonVideoMuted = ref(true)
+watch(() => activePetId.value, () => { dragonVideoMuted.value = true })
 const activePetName = computed(() => {
   if (!state.value.adopted) return '还没有宠物'
   return activeAnimal.value?.name ?? activeSpirit.value?.name ?? (state.value.name.trim() === '' ? '小海宠' : state.value.name)
@@ -623,8 +627,18 @@ onBeforeUnmount(() => {
           <div class="pet-room__pet">
             <PetAvatar v-if="isWhale" :stage="avatarStage" :mood="state.mood" @tap="onPetTap" />
             <SpiritAvatar v-else-if="activeSpirit" :spirit="activeSpirit" :level="activeLevel" :mood="state.mood" @tap="onPetTap" />
-            <CompanionAvatar v-else :animal-id="activeCompanionId" :level="activeLevel" :mood="state.mood" :action="avatarAction" :action-nonce="avatarNonce" @tap="onPetTap" />
+            <CompanionAvatar v-else :animal-id="activeCompanionId" :level="activeLevel" :mood="state.mood" :action="avatarAction" :action-nonce="avatarNonce" :video-muted="dragonVideoMuted" @tap="onPetTap" />
           </div>
+          <button
+            v-if="isMaxDragon"
+            type="button"
+            class="pet-room__video-sound"
+            data-testid="dragon-video-sound"
+            :aria-pressed="!dragonVideoMuted"
+            @click="dragonVideoMuted = !dragonVideoMuted"
+          >
+            {{ dragonVideoMuted ? '🔇 开启声音' : '🔊 关闭声音' }}
+          </button>
           <div class="pet-room__nameplate">
             <span class="pet-room__nameplate-name">{{ displayName }}</span>
             <span class="pet-room__nameplate-meta">{{ isWhale ? stageLabel : '伙伴' }} · Lv.{{ activeLevel }}</span>
@@ -1343,6 +1357,15 @@ onBeforeUnmount(() => {
   background: rgb(6 20 38 / 78%);
   box-shadow: 0 4px 16px rgb(0 0 0 / 30%);
   backdrop-filter: blur(8px);
+}
+.pet-room__video-sound {
+  min-height: 2.1rem;
+  padding: 0.3rem 0.8rem;
+  border: 1px solid var(--ds-glass-border);
+  border-radius: var(--ds-radius-pill);
+  background: rgb(6 26 46 / 82%);
+  color: var(--ds-text-secondary);
+  font-size: var(--ds-font-size-caption);
 }
 
 .pet-room__nameplate-name {

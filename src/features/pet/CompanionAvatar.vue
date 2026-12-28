@@ -5,7 +5,7 @@
  * 页面只加载当前等级的一张 WebP；整张图做投喂/抚摸/玩耍的反馈动画。
  * 素材目录：public/pets/<animal>/lv<level>.webp
  */
-import { computed, onBeforeUnmount, ref, watch } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 
 export type CompanionId =
   | 'companion-cat' | 'companion-dog' | 'companion-hamster' | 'companion-lion' | 'companion-tiger'
@@ -33,13 +33,15 @@ const LOOKS: Record<CompanionId, CompanionLook> = {
   'companion-xuanwu': { name: '玄武', dir: 'xuanwu' },
 }
 
-const props = defineProps<{
+const props = withDefaults(defineProps<{
   animalId: CompanionId
   mood: number
   level?: number
   action?: CompanionAnimation | null
   actionNonce?: number
-}>()
+  /** 满级视频是否静音；默认静音，保证手机端可以自动播放。 */
+  videoMuted?: boolean
+}>(), { videoMuted: true })
 const emit = defineEmits<{ (event: 'tap'): void }>()
 
 const ANIMATION_MS = 680
@@ -54,6 +56,19 @@ const mood = computed(() => {
 })
 const low = computed(() => mood.value < 40)
 const src = computed(() => `${import.meta.env.BASE_URL}pets/${look.value.dir}/lv${level.value}.webp?v=20261119`)
+/** 东海龙王满级后用视频动画替换静态插画；其他伙伴仍走图片。 */
+const isMaxDragon = computed(() => look.value.dir === 'donghai' && level.value === 15)
+const videoSrc = computed(() => `${import.meta.env.BASE_URL}pets/${look.value.dir}/lv15.mp4?v=20261228`)
+const videoMuted = computed(() => props.videoMuted)
+const videoEl = ref<HTMLVideoElement | null>(null)
+
+/** `muted` 是视频元素的 DOM property；Vue 的属性绑定在部分环境下不会同步它。 */
+function syncVideoMuted(): void {
+  if (videoEl.value !== null) videoEl.value.muted = videoMuted.value
+}
+watch([isMaxDragon, videoMuted], syncVideoMuted, { flush: 'post' })
+watch(videoEl, syncVideoMuted, { flush: 'post' })
+onMounted(() => { void nextTick(syncVideoMuted) })
 
 const animation = ref<CompanionAnimation | null>(null)
 let timer: number | undefined
@@ -91,7 +106,21 @@ onBeforeUnmount(() => { if (timer !== undefined) window.clearTimeout(timer) })
     :aria-label="`${look.name}伙伴，Lv.${level}，心情 ${mood}/100，点我摸摸`"
     @click="tap"
   >
+    <video
+      v-if="isMaxDragon"
+      class="companion__image companion__video"
+      data-testid="companion-max-video"
+      ref="videoEl"
+      :src="videoSrc"
+      :poster="src"
+      :muted="videoMuted"
+      autoplay
+      loop
+      playsinline
+      preload="metadata"
+    ></video>
     <img
+      v-else
       class="companion__image"
       :src="src"
       :alt="`${look.name} Lv.${level}`"
@@ -122,6 +151,7 @@ onBeforeUnmount(() => { if (timer !== undefined) window.clearTimeout(timer) })
   -webkit-user-drag: none;
   transition: filter .25s ease;
 }
+.companion__video { border-radius: var(--ds-radius-md, 1rem); }
 .companion.is-low .companion__image { filter: saturate(.72) brightness(.9); }
 
 .companion.is-eat .companion__image { animation: companion-eat .34s ease-in-out 2; }

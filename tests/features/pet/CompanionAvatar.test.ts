@@ -43,6 +43,45 @@ describe('CompanionAvatar', () => {
     expect(view.get('img').attributes('alt')).toContain('Lv.15')
   })
 
+  it('东海龙王 Lv15 满级时使用视频动画', async () => {
+    const view = mount(CompanionAvatar, { props: { animalId: 'companion-dragon', mood: 80, level: 15 } })
+    await nextTick()
+    const video = view.get('video')
+    expect(video.attributes('src')).toContain('/pets/donghai/lv15.mp4')
+    expect(video.attributes('poster')).toContain('/pets/donghai/lv15.webp')
+    expect(video.attributes('autoplay')).toBeDefined()
+    expect(video.attributes('loop')).toBeDefined()
+    expect(video.attributes('playsinline')).toBeDefined()
+    expect(video.element.muted).toBe(true)
+    expect(view.find('img').exists()).toBe(false)
+  })
+
+  it('只有东海龙王 Lv15 用视频，其他伙伴或低等级仍是插画', () => {
+    const other = mount(CompanionAvatar, { props: { animalId: 'companion-yinglong', mood: 80, level: 15 } })
+    expect(other.find('video').exists()).toBe(false)
+    expect(other.get('img').attributes('src')).toContain('/pets/yinglong/lv15.webp')
+
+    const lower = mount(CompanionAvatar, { props: { animalId: 'companion-dragon', mood: 80, level: 14 } })
+    expect(lower.find('video').exists()).toBe(false)
+    expect(lower.get('img').attributes('src')).toContain('/pets/donghai/lv14.webp')
+  })
+
+  it('东海龙王升到 Lv15 时从插画切换成视频', async () => {
+    const view = mount(CompanionAvatar, { props: { animalId: 'companion-dragon', mood: 80, level: 14 } })
+    expect(view.find('video').exists()).toBe(false)
+    await view.setProps({ level: 15 })
+    await nextTick()
+    expect(view.get('video').attributes('src')).toContain('/pets/donghai/lv15.mp4')
+  })
+
+  it('满级视频可按属性切换静音', async () => {
+    const view = mount(CompanionAvatar, {
+      props: { animalId: 'companion-dragon', mood: 80, level: 15, videoMuted: false },
+    })
+    await nextTick()
+    expect(view.get('video').element.muted).toBe(false)
+  })
+
   it('点击 emit tap 并触发抚摸动画', async () => {
     const view = mount(CompanionAvatar, { props: { animalId: 'companion-cat', mood: 80 } })
     await view.get('[data-testid="animal-avatar"]').trigger('click')
