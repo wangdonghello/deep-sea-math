@@ -14,8 +14,8 @@
 
 ## 实现方式
 
-- 数学题追加到 `src/data/content/questionBank.grade{2,3,4}.json`；遵守现有题目 ID、年级、难度、题型、格式、标签、来源、提示和答案字段约定。避免重用旧 ID 或重复题干；四年级数学限定为基础难度、直接运算或一步应用题。
-- 语文题追加到 `src/data/content/chinese/grade{2,3,4}.json`，遵守现有题目 schema（题型、技能、选项、答案、解释、提示和标签）。若题目依赖阅读材料，随题或按既有 passage 引用规则提供材料，确保答案不会依赖缺失上下文。
+- 数学题追加到 `src/data/content/questionBank.grade{2,3,4}.json`；遵守现有题目 ID、年级、难度、题型、格式、标签、来源、提示和答案字段约定。避免重用旧 ID 或重复题干；四年级数学限定为基础难度、直接运算或一步应用题。由于数学题库校验器固定检查各年级题量，需同步将 `QUESTION_BANK_LIMITS.perGradeOverrides` 调整为二年级 241、三年级 346、四年级 236，继续保留精确题量校验。
+- 语文题追加到 `src/data/content/chinese/grade2.json`、`grade3-challenge.json`、`grade4.json`，遵守现有题目 schema（题型、技能、选项、答案、解释、提示和标签）。若题目依赖阅读材料，随题或按既有 passage 引用规则提供材料，确保答案不会依赖缺失上下文。
 - 更新对应测试的新增题数量、年级归属、唯一 ID、选择题答案与选项一致性等断言；为语文题增加必要的内容结构与答案匹配校验。
 
 ## 正确性与验证

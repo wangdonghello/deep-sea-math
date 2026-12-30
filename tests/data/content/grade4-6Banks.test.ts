@@ -8,11 +8,12 @@ const TYPES = ['number-sense', 'mul-div', 'two-step-app', 'unknown-relation', 'u
 describe('grade 4–6 question banks', () => {
   for (const grade of GRADES) {
     const bank = QUESTION_BANK_BY_GRADE[grade]
+    const baseline = grade === 4 ? bank.questions.slice(0, 216) : bank.questions
 
-    it(`grade ${grade} has 216 questions with balanced type/difficulty cells`, () => {
-      expect(bank.questions).toHaveLength(216)
+    it(`grade ${grade} keeps the original balanced 216 questions`, () => {
+      expect(bank.questions).toHaveLength(grade === 4 ? 236 : 216)
       for (const type of TYPES) {
-        const ofType = bank.questions.filter((question) => question.type === type)
+        const ofType = baseline.filter((question) => question.type === type)
         expect(ofType, type).toHaveLength(36)
         for (const difficulty of [1, 2, 3] as const) {
           const cell = ofType.filter((question) => question.difficulty === difficulty)
@@ -21,11 +22,20 @@ describe('grade 4–6 question banks', () => {
           expect(cell.filter((question) => question.format === 'open')).toHaveLength(8)
         }
       }
-      expect(bank.questions.filter((question) => question.format === 'choice')).toHaveLength(72)
+      expect(baseline.filter((question) => question.format === 'choice')).toHaveLength(72)
     })
 
+    if (grade === 4) {
+      it('adds exactly 20 simple grade 4 questions', () => {
+        const added = bank.questions.slice(216)
+        expect(added).toHaveLength(20)
+        expect(added.every((question) => question.grade === 4 && question.difficulty === 1)).toBe(true)
+        expect(new Set(added.map((question) => question.id)).size).toBe(20)
+      })
+    }
+
     it(`grade ${grade} has unique ids/bodies and only its own grade`, () => {
-      expect(new Set(bank.questions.map((question) => question.id)).size).toBe(216)
+      expect(new Set(bank.questions.map((question) => question.id)).size).toBe(grade === 4 ? 236 : 216)
       expect(new Set(bank.questions.map((question) => question.story.body)).size).toBeGreaterThan(100)
       expect(bank.questions.every((question) => question.grade === grade)).toBe(true)
     })

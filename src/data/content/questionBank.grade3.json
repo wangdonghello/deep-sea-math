@@ -11130,6 +11130,3551 @@
           "label": "猪"
         }
       ]
+    },
+    {
+      "id": "q247",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 1",
+        "body": "研究员整理了 126 份海洋观测卡，又收集到 212 份，现在一共有多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：126 + 212。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 338,
+        "expression": "126 + 212"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-addition",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q248",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 2",
+        "body": "研究员整理了 358 份水母记录，又收集到 340 份，现在一共有多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：358 + 340。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 698,
+        "expression": "358 + 340"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-addition",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q249",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 3",
+        "body": "研究员整理了 298 份海龟照片，又收集到 321 份，现在一共有多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：298 + 321。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 619,
+        "expression": "298 + 321"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-addition",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q250",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 4",
+        "body": "研究员整理了 745 份贝壳样本，送给研究站 238 份，还剩多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：745 - 238。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 507,
+        "expression": "745 - 238"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-subtraction",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q251",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 5",
+        "body": "研究员整理了 864 份珊瑚种子，送给研究站 452 份，还剩多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：864 - 452。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 412,
+        "expression": "864 - 452"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-subtraction",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q252",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 6",
+        "body": "研究员整理了 207 份海星贴纸，又收集到 386 份，现在一共有多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：207 + 386。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 593,
+        "expression": "207 + 386"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-addition",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q253",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 7",
+        "body": "研究员整理了 519 份潮汐记录，又收集到 274 份，现在一共有多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：519 + 274。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 793,
+        "expression": "519 + 274"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-addition",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q254",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 8",
+        "body": "研究员整理了 930 份潜水日志，送给研究站 415 份，还剩多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：930 - 415。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 515,
+        "expression": "930 - 415"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-subtraction",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q255",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 9",
+        "body": "研究员整理了 682 份海藻标本，送给研究站 259 份，还剩多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：682 - 259。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 423,
+        "expression": "682 - 259"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-subtraction",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q256",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 10",
+        "body": "研究员整理了 174 份鱼群图册，又收集到 508 份，现在一共有多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：174 + 508。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 682,
+        "expression": "174 + 508"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-addition",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q257",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 11",
+        "body": "研究员整理了 356 份海洋观测卡，又收集到 427 份，现在一共有多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：356 + 427。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 783,
+        "expression": "356 + 427"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-addition",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q258",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 12",
+        "body": "研究员整理了 801 份水母记录，送给研究站 366 份，还剩多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：801 - 366。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 435,
+        "expression": "801 - 366"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-subtraction",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q259",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 13",
+        "body": "研究员整理了 243 份海龟照片，又收集到 519 份，现在一共有多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：243 + 519。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 762,
+        "expression": "243 + 519"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-addition",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q260",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 14",
+        "body": "研究员整理了 700 份贝壳样本，送给研究站 284 份，还剩多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：700 - 284。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 416,
+        "expression": "700 - 284"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-subtraction",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q261",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 15",
+        "body": "研究员整理了 468 份珊瑚种子，又收集到 325 份，现在一共有多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：468 + 325。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 793,
+        "expression": "468 + 325"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-addition",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q262",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 16",
+        "body": "研究员整理了 915 份海星贴纸，送给研究站 478 份，还剩多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：915 - 478。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 437,
+        "expression": "915 - 478"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-subtraction",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q263",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 17",
+        "body": "研究员整理了 329 份潮汐记录，又收集到 406 份，现在一共有多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：329 + 406。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 735,
+        "expression": "329 + 406"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-addition",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q264",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 18",
+        "body": "研究员整理了 640 份潜水日志，送给研究站 157 份，还剩多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：640 - 157。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 483,
+        "expression": "640 - 157"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-subtraction",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q265",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 19",
+        "body": "研究员整理了 286 份海藻标本，又收集到 397 份，现在一共有多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：286 + 397。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 683,
+        "expression": "286 + 397"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-addition",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q266",
+      "grade": 3,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海补充练习 20",
+        "body": "研究员整理了 752 份鱼群图册，送给研究站 329 份，还剩多少份？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：752 - 329。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 423,
+        "expression": "752 - 329"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "skill-subtraction",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q267",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 1",
+        "body": "研究员把 12 组观察瓶排成队，每组放 4 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：12 × 4。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 48,
+        "expression": "12 × 4"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q268",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 2",
+        "body": "研究员把 14 组观察瓶排成队，每组放 3 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：14 × 3。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 42,
+        "expression": "14 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q269",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 3",
+        "body": "研究员把 15 组观察瓶排成队，每组放 6 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：15 × 6。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 90,
+        "expression": "15 × 6"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q270",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 4",
+        "body": "研究员把 17 组观察瓶排成队，每组放 5 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：17 × 5。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 85,
+        "expression": "17 × 5"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q271",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 5",
+        "body": "研究员把 18 组观察瓶排成队，每组放 4 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：18 × 4。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 72,
+        "expression": "18 × 4"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q272",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 6",
+        "body": "研究员把 21 组观察瓶排成队，每组放 3 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：21 × 3。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 63,
+        "expression": "21 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q273",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 7",
+        "body": "研究员把 22 组观察瓶排成队，每组放 4 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：22 × 4。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 88,
+        "expression": "22 × 4"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q274",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 8",
+        "body": "研究员把 23 组观察瓶排成队，每组放 3 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：23 × 3。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 69,
+        "expression": "23 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q275",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 9",
+        "body": "研究员把 24 组观察瓶排成队，每组放 4 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：24 × 4。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 96,
+        "expression": "24 × 4"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q276",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 10",
+        "body": "研究员把 25 组观察瓶排成队，每组放 3 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：25 × 3。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 75,
+        "expression": "25 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q277",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 11",
+        "body": "研究员把 26 组观察瓶排成队，每组放 3 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：26 × 3。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 78,
+        "expression": "26 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q278",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 12",
+        "body": "研究员把 28 组观察瓶排成队，每组放 3 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：28 × 3。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 84,
+        "expression": "28 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q279",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 13",
+        "body": "研究员把 32 组观察瓶排成队，每组放 2 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：32 × 2。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 64,
+        "expression": "32 × 2"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q280",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 14",
+        "body": "研究员把 33 组观察瓶排成队，每组放 2 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：33 × 2。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 66,
+        "expression": "33 × 2"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q281",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 15",
+        "body": "研究员把 34 组观察瓶排成队，每组放 2 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：34 × 2。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 68,
+        "expression": "34 × 2"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q282",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 16",
+        "body": "研究员把 35 组观察瓶排成队，每组放 2 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：35 × 2。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 70,
+        "expression": "35 × 2"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q283",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 17",
+        "body": "研究员把 36 组观察瓶排成队，每组放 2 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：36 × 2。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 72,
+        "expression": "36 × 2"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q284",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 18",
+        "body": "研究员把 42 组观察瓶排成队，每组放 2 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：42 × 2。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 84,
+        "expression": "42 × 2"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q285",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 19",
+        "body": "研究员把 45 组观察瓶排成队，每组放 2 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：45 × 2。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 90,
+        "expression": "45 × 2"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q286",
+      "grade": 3,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "等组计算 20",
+        "body": "研究员把 48 组观察瓶排成队，每组放 2 瓶。这样的观察瓶一共有多少瓶？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：48 × 2。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 96,
+        "expression": "48 × 2"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "skill-equal-groups-multiplication",
+        "standard:3.OA.3",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q287",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 1",
+        "body": "每个观察架放 12 盒样本，每盒有 6 个样本，另外又收集到 8 个。一共有多少个样本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：12 × 6 + 8。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 80,
+        "expression": "12 × 6 + 8"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-addition",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q288",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 2",
+        "body": "每个观察架放 13 盒样本，每盒有 7 个样本，另外又收集到 9 个。一共有多少个样本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：13 × 7 + 9。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 100,
+        "expression": "13 × 7 + 9"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-addition",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q289",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 3",
+        "body": "每个观察架放 14 盒样本，每盒有 4 个样本，另外又收集到 7 个。一共有多少个样本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：14 × 4 + 7。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 63,
+        "expression": "14 × 4 + 7"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-addition",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q290",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 4",
+        "body": "每个观察架放 15 盒样本，每盒有 3 个样本，另外又收集到 6 个。一共有多少个样本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：15 × 3 + 6。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 51,
+        "expression": "15 × 3 + 6"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-addition",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q291",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 5",
+        "body": "每个观察架放 16 盒样本，每盒有 5 个样本，另外又收集到 9 个。一共有多少个样本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：16 × 5 + 9。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 89,
+        "expression": "16 × 5 + 9"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-addition",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q292",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 6",
+        "body": "每个观察架放 17 盒样本，每盒有 4 个样本，另外又收集到 8 个。一共有多少个样本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：17 × 4 + 8。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 76,
+        "expression": "17 × 4 + 8"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-addition",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q293",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 7",
+        "body": "每个观察架放 18 盒样本，每盒有 3 个样本，另外又收集到 6 个。一共有多少个样本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：18 × 3 + 6。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 60,
+        "expression": "18 × 3 + 6"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-addition",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q294",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 8",
+        "body": "每个观察架放 12 盒样本，每盒有 9 个样本，另外又收集到 7 个。一共有多少个样本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：12 × 9 + 7。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 115,
+        "expression": "12 × 9 + 7"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-addition",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q295",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 9",
+        "body": "每个观察架放 13 盒样本，每盒有 8 个样本，另外又收集到 6 个。一共有多少个样本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：13 × 8 + 6。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 110,
+        "expression": "13 × 8 + 6"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-addition",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q296",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 10",
+        "body": "每个观察架放 14 盒样本，每盒有 6 个样本，另外又收集到 4 个。一共有多少个样本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：14 × 6 + 4。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 88,
+        "expression": "14 × 6 + 4"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-addition",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q297",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 11",
+        "body": "每个样本盘放 15 排贝壳，每排 8 枚，后来取走 5 枚。还剩多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：15 × 8 - 5。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 115,
+        "expression": "15 × 8 - 5"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-subtraction",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q298",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 12",
+        "body": "每个样本盘放 16 排贝壳，每排 7 枚，后来取走 8 枚。还剩多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：16 × 7 - 8。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 104,
+        "expression": "16 × 7 - 8"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-subtraction",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q299",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 13",
+        "body": "每个样本盘放 17 排贝壳，每排 5 枚，后来取走 7 枚。还剩多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：17 × 5 - 7。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 78,
+        "expression": "17 × 5 - 7"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-subtraction",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q300",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 14",
+        "body": "每个样本盘放 18 排贝壳，每排 6 枚，后来取走 9 枚。还剩多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：18 × 6 - 9。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 99,
+        "expression": "18 × 6 - 9"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-subtraction",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q301",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 15",
+        "body": "每个样本盘放 14 排贝壳，每排 9 枚，后来取走 8 枚。还剩多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：14 × 9 - 8。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 118,
+        "expression": "14 × 9 - 8"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-subtraction",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q302",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 16",
+        "body": "每个样本盘放 13 排贝壳，每排 9 枚，后来取走 6 枚。还剩多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：13 × 9 - 6。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 111,
+        "expression": "13 × 9 - 6"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-subtraction",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q303",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 17",
+        "body": "每个样本盘放 16 排贝壳，每排 8 枚，后来取走 5 枚。还剩多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：16 × 8 - 5。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 123,
+        "expression": "16 × 8 - 5"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-subtraction",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q304",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 18",
+        "body": "每个样本盘放 18 排贝壳，每排 5 枚，后来取走 4 枚。还剩多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：18 × 5 - 4。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 86,
+        "expression": "18 × 5 - 4"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-subtraction",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q305",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 19",
+        "body": "每个样本盘放 17 排贝壳，每排 6 枚，后来取走 7 枚。还剩多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：17 × 6 - 7。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 95,
+        "expression": "17 × 6 - 7"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-subtraction",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q306",
+      "grade": 3,
+      "format": "open",
+      "type": "two-step-app",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "两步应用练习 20",
+        "body": "每个样本盘放 15 排贝壳，每排 8 枚，后来取走 3 枚。还剩多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：15 × 8 - 3。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 117,
+        "expression": "15 × 8 - 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "two-step-app",
+        "difficulty-1",
+        "skill-multiplication-subtraction",
+        "standard:3.OA.8",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q307",
+      "grade": 3,
+      "format": "open",
+      "type": "unknown-relation",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "补全数量关系 1",
+        "body": "海洋图书角原有 27 本图册，后来添入一些后共有 68 本。添入了多少本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：68 - 27。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 41,
+        "expression": "68 - 27"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unknown-relation",
+        "difficulty-1",
+        "skill-addsub-unknown",
+        "missing-part",
+        "standard:3.OA.8",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/",
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q308",
+      "grade": 3,
+      "format": "open",
+      "type": "unknown-relation",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "补全数量关系 2",
+        "body": "海洋图书角原有 145 本图册，后来添入一些后共有 300 本。添入了多少本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：300 - 145。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 155,
+        "expression": "300 - 145"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unknown-relation",
+        "difficulty-1",
+        "skill-addsub-unknown",
+        "missing-part",
+        "standard:3.OA.8",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/",
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q309",
+      "grade": 3,
+      "format": "open",
+      "type": "unknown-relation",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "补全数量关系 3",
+        "body": "海洋图书角原有 236 本图册，后来添入一些后共有 500 本。添入了多少本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：500 - 236。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 264,
+        "expression": "500 - 236"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unknown-relation",
+        "difficulty-1",
+        "skill-addsub-unknown",
+        "missing-part",
+        "standard:3.OA.8",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/",
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q310",
+      "grade": 3,
+      "format": "open",
+      "type": "unknown-relation",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "补全数量关系 4",
+        "body": "海洋图书角原有 318 本图册，后来添入一些后共有 700 本。添入了多少本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：700 - 318。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 382,
+        "expression": "700 - 318"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unknown-relation",
+        "difficulty-1",
+        "skill-addsub-unknown",
+        "missing-part",
+        "standard:3.OA.8",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/",
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q311",
+      "grade": 3,
+      "format": "open",
+      "type": "unknown-relation",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "补全数量关系 5",
+        "body": "海洋图书角原有 129 本图册，后来添入一些后共有 450 本。添入了多少本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：450 - 129。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 321,
+        "expression": "450 - 129"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unknown-relation",
+        "difficulty-1",
+        "skill-addsub-unknown",
+        "missing-part",
+        "standard:3.OA.8",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/",
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q312",
+      "grade": 3,
+      "format": "open",
+      "type": "unknown-relation",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "补全数量关系 6",
+        "body": "海洋图书角原有 267 本图册，后来添入一些后共有 600 本。添入了多少本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：600 - 267。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 333,
+        "expression": "600 - 267"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unknown-relation",
+        "difficulty-1",
+        "skill-addsub-unknown",
+        "missing-part",
+        "standard:3.OA.8",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/",
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q313",
+      "grade": 3,
+      "format": "open",
+      "type": "unknown-relation",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "补全数量关系 7",
+        "body": "海洋图书角原有 354 本图册，后来添入一些后共有 800 本。添入了多少本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：800 - 354。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 446,
+        "expression": "800 - 354"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unknown-relation",
+        "difficulty-1",
+        "skill-addsub-unknown",
+        "missing-part",
+        "standard:3.OA.8",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/",
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q314",
+      "grade": 3,
+      "format": "open",
+      "type": "unknown-relation",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "补全数量关系 8",
+        "body": "海洋图书角原有 178 本图册，后来添入一些后共有 390 本。添入了多少本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：390 - 178。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 212,
+        "expression": "390 - 178"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unknown-relation",
+        "difficulty-1",
+        "skill-addsub-unknown",
+        "missing-part",
+        "standard:3.OA.8",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/",
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q315",
+      "grade": 3,
+      "format": "open",
+      "type": "unknown-relation",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "补全数量关系 9",
+        "body": "海洋图书角原有 421 本图册，后来添入一些后共有 900 本。添入了多少本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：900 - 421。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 479,
+        "expression": "900 - 421"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unknown-relation",
+        "difficulty-1",
+        "skill-addsub-unknown",
+        "missing-part",
+        "standard:3.OA.8",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/",
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q316",
+      "grade": 3,
+      "format": "open",
+      "type": "unknown-relation",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "补全数量关系 10",
+        "body": "海洋图书角原有 263 本图册，后来添入一些后共有 750 本。添入了多少本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：750 - 263。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 487,
+        "expression": "750 - 263"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unknown-relation",
+        "difficulty-1",
+        "skill-addsub-unknown",
+        "missing-part",
+        "standard:3.OA.8",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/",
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q317",
+      "grade": 3,
+      "format": "open",
+      "type": "unknown-relation",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "补全数量关系 11",
+        "body": "海洋图书角原有 94 本图册，后来添入一些后共有 250 本。添入了多少本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：250 - 94。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 156,
+        "expression": "250 - 94"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unknown-relation",
+        "difficulty-1",
+        "skill-addsub-unknown",
+        "missing-part",
+        "standard:3.OA.8",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/",
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q318",
+      "grade": 3,
+      "format": "open",
+      "type": "unknown-relation",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "补全数量关系 12",
+        "body": "海洋图书角原有 385 本图册，后来添入一些后共有 620 本。添入了多少本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：620 - 385。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 235,
+        "expression": "620 - 385"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unknown-relation",
+        "difficulty-1",
+        "skill-addsub-unknown",
+        "missing-part",
+        "standard:3.OA.8",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/",
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q319",
+      "grade": 3,
+      "format": "open",
+      "type": "unknown-relation",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "补全数量关系 13",
+        "body": "海洋图书角原有 117 本图册，后来添入一些后共有 480 本。添入了多少本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：480 - 117。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 363,
+        "expression": "480 - 117"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unknown-relation",
+        "difficulty-1",
+        "skill-addsub-unknown",
+        "missing-part",
+        "standard:3.OA.8",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/",
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q320",
+      "grade": 3,
+      "format": "open",
+      "type": "unknown-relation",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "补全数量关系 14",
+        "body": "海洋图书角原有 299 本图册，后来添入一些后共有 701 本。添入了多少本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：701 - 299。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 402,
+        "expression": "701 - 299"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unknown-relation",
+        "difficulty-1",
+        "skill-addsub-unknown",
+        "missing-part",
+        "standard:3.OA.8",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/",
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q321",
+      "grade": 3,
+      "format": "open",
+      "type": "unknown-relation",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "补全数量关系 15",
+        "body": "海洋图书角原有 206 本图册，后来添入一些后共有 555 本。添入了多少本？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：555 - 206。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 349,
+        "expression": "555 - 206"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unknown-relation",
+        "difficulty-1",
+        "skill-addsub-unknown",
+        "missing-part",
+        "standard:3.OA.8",
+        "standard:3.NBT.2",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/",
+        "https://www.thecorestandards.org/Math/Content/3/NBT/"
+      ]
+    },
+    {
+      "id": "q322",
+      "grade": 3,
+      "format": "open",
+      "type": "unit-time-route",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "时间小侦探 1",
+        "body": "海洋馆上午 8 时开始开放，连续参观 2 小时后结束。结束时是几时？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "把开始时刻和经过时间联系起来，按时间顺序往后推。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 10,
+        "expression": "8 + 2"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unit-time-route",
+        "difficulty-1",
+        "skill-add-elapsed-time",
+        "standard:3.MD.1",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/MD/"
+      ]
+    },
+    {
+      "id": "q323",
+      "grade": 3,
+      "format": "open",
+      "type": "unit-time-route",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "时间小侦探 2",
+        "body": "海洋馆上午 9 时开始开放，连续参观 3 小时后结束。结束时是几时？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "把开始时刻和经过时间联系起来，按时间顺序往后推。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 12,
+        "expression": "9 + 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unit-time-route",
+        "difficulty-1",
+        "skill-add-elapsed-time",
+        "standard:3.MD.1",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/MD/"
+      ]
+    },
+    {
+      "id": "q324",
+      "grade": 3,
+      "format": "open",
+      "type": "unit-time-route",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "时间小侦探 3",
+        "body": "海洋馆上午 7 时开始开放，连续参观 4 小时后结束。结束时是几时？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "把开始时刻和经过时间联系起来，按时间顺序往后推。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 11,
+        "expression": "7 + 4"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unit-time-route",
+        "difficulty-1",
+        "skill-add-elapsed-time",
+        "standard:3.MD.1",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/MD/"
+      ]
+    },
+    {
+      "id": "q325",
+      "grade": 3,
+      "format": "open",
+      "type": "unit-time-route",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "时间小侦探 4",
+        "body": "海洋馆上午 10 时开始开放，连续参观 2 小时后结束。结束时是几时？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "把开始时刻和经过时间联系起来，按时间顺序往后推。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 12,
+        "expression": "10 + 2"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unit-time-route",
+        "difficulty-1",
+        "skill-add-elapsed-time",
+        "standard:3.MD.1",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/MD/"
+      ]
+    },
+    {
+      "id": "q326",
+      "grade": 3,
+      "format": "open",
+      "type": "unit-time-route",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "时间小侦探 5",
+        "body": "海洋馆上午 6 时开始开放，连续参观 5 小时后结束。结束时是几时？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "把开始时刻和经过时间联系起来，按时间顺序往后推。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 11,
+        "expression": "6 + 5"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unit-time-route",
+        "difficulty-1",
+        "skill-add-elapsed-time",
+        "standard:3.MD.1",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/MD/"
+      ]
+    },
+    {
+      "id": "q327",
+      "grade": 3,
+      "format": "open",
+      "type": "unit-time-route",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "时间小侦探 6",
+        "body": "海洋馆上午 8 时开始开放，连续参观 3 小时后结束。结束时是几时？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "把开始时刻和经过时间联系起来，按时间顺序往后推。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 11,
+        "expression": "8 + 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unit-time-route",
+        "difficulty-1",
+        "skill-add-elapsed-time",
+        "standard:3.MD.1",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/MD/"
+      ]
+    },
+    {
+      "id": "q328",
+      "grade": 3,
+      "format": "open",
+      "type": "unit-time-route",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "时间小侦探 7",
+        "body": "海洋馆上午 9 时开始开放，连续参观 2 小时后结束。结束时是几时？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "把开始时刻和经过时间联系起来，按时间顺序往后推。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 11,
+        "expression": "9 + 2"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unit-time-route",
+        "difficulty-1",
+        "skill-add-elapsed-time",
+        "standard:3.MD.1",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/MD/"
+      ]
+    },
+    {
+      "id": "q329",
+      "grade": 3,
+      "format": "open",
+      "type": "unit-time-route",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "时间小侦探 8",
+        "body": "海洋馆上午 7 时开始开放，连续参观 5 小时后结束。结束时是几时？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "把开始时刻和经过时间联系起来，按时间顺序往后推。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 12,
+        "expression": "7 + 5"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unit-time-route",
+        "difficulty-1",
+        "skill-add-elapsed-time",
+        "standard:3.MD.1",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/MD/"
+      ]
+    },
+    {
+      "id": "q330",
+      "grade": 3,
+      "format": "open",
+      "type": "unit-time-route",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "时间小侦探 9",
+        "body": "海洋馆上午 6 时开始开放，连续参观 4 小时后结束。结束时是几时？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "把开始时刻和经过时间联系起来，按时间顺序往后推。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 10,
+        "expression": "6 + 4"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unit-time-route",
+        "difficulty-1",
+        "skill-add-elapsed-time",
+        "standard:3.MD.1",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/MD/"
+      ]
+    },
+    {
+      "id": "q331",
+      "grade": 3,
+      "format": "open",
+      "type": "unit-time-route",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "时间小侦探 10",
+        "body": "海洋馆上午 10 时开始开放，连续参观 1 小时后结束。结束时是几时？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "把开始时刻和经过时间联系起来，按时间顺序往后推。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 11,
+        "expression": "10 + 1"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unit-time-route",
+        "difficulty-1",
+        "skill-add-elapsed-time",
+        "standard:3.MD.1",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/MD/"
+      ]
+    },
+    {
+      "id": "q332",
+      "grade": 3,
+      "format": "open",
+      "type": "unit-time-route",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "时间小侦探 11",
+        "body": "海洋馆上午 8 时开始开放，连续参观 4 小时后结束。结束时是几时？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "把开始时刻和经过时间联系起来，按时间顺序往后推。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 12,
+        "expression": "8 + 4"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unit-time-route",
+        "difficulty-1",
+        "skill-add-elapsed-time",
+        "standard:3.MD.1",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/MD/"
+      ]
+    },
+    {
+      "id": "q333",
+      "grade": 3,
+      "format": "open",
+      "type": "unit-time-route",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "时间小侦探 12",
+        "body": "海洋馆上午 9 时开始开放，连续参观 1 小时后结束。结束时是几时？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "把开始时刻和经过时间联系起来，按时间顺序往后推。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 10,
+        "expression": "9 + 1"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unit-time-route",
+        "difficulty-1",
+        "skill-add-elapsed-time",
+        "standard:3.MD.1",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/MD/"
+      ]
+    },
+    {
+      "id": "q334",
+      "grade": 3,
+      "format": "open",
+      "type": "unit-time-route",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "时间小侦探 13",
+        "body": "海洋馆上午 7 时开始开放，连续参观 3 小时后结束。结束时是几时？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "把开始时刻和经过时间联系起来，按时间顺序往后推。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 10,
+        "expression": "7 + 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unit-time-route",
+        "difficulty-1",
+        "skill-add-elapsed-time",
+        "standard:3.MD.1",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/MD/"
+      ]
+    },
+    {
+      "id": "q335",
+      "grade": 3,
+      "format": "open",
+      "type": "unit-time-route",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "时间小侦探 14",
+        "body": "海洋馆上午 6 时开始开放，连续参观 6 小时后结束。结束时是几时？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "把开始时刻和经过时间联系起来，按时间顺序往后推。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 12,
+        "expression": "6 + 6"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unit-time-route",
+        "difficulty-1",
+        "skill-add-elapsed-time",
+        "standard:3.MD.1",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/MD/"
+      ]
+    },
+    {
+      "id": "q336",
+      "grade": 3,
+      "format": "open",
+      "type": "unit-time-route",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "时间小侦探 15",
+        "body": "海洋馆上午 11 时开始开放，连续参观 1 小时后结束。结束时是几时？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "把开始时刻和经过时间联系起来，按时间顺序往后推。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 12,
+        "expression": "11 + 1"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "unit-time-route",
+        "difficulty-1",
+        "skill-add-elapsed-time",
+        "standard:3.MD.1",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/MD/"
+      ]
+    },
+    {
+      "id": "q337",
+      "grade": 3,
+      "format": "open",
+      "type": "pattern-data",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "找规律练习 1",
+        "body": "观察到潮汐灯按规律闪亮：4、7、10、□。方框里应填多少？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "观察相邻两项的变化规律，再继续推算。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 13,
+        "expression": "4 + 3 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "pattern-data",
+        "difficulty-1",
+        "skill-constant-difference-sequence",
+        "standard:3.OA.9",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q338",
+      "grade": 3,
+      "format": "open",
+      "type": "pattern-data",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "找规律练习 2",
+        "body": "观察到潮汐灯按规律闪亮：7、9、11、□。方框里应填多少？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "观察相邻两项的变化规律，再继续推算。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 13,
+        "expression": "7 + 2 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "pattern-data",
+        "difficulty-1",
+        "skill-constant-difference-sequence",
+        "standard:3.OA.9",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q339",
+      "grade": 3,
+      "format": "open",
+      "type": "pattern-data",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "找规律练习 3",
+        "body": "观察到潮汐灯按规律闪亮：5、9、13、□。方框里应填多少？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "观察相邻两项的变化规律，再继续推算。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 17,
+        "expression": "5 + 4 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "pattern-data",
+        "difficulty-1",
+        "skill-constant-difference-sequence",
+        "standard:3.OA.9",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q340",
+      "grade": 3,
+      "format": "open",
+      "type": "pattern-data",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "找规律练习 4",
+        "body": "观察到潮汐灯按规律闪亮：11、14、17、□。方框里应填多少？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "观察相邻两项的变化规律，再继续推算。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 20,
+        "expression": "11 + 3 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "pattern-data",
+        "difficulty-1",
+        "skill-constant-difference-sequence",
+        "standard:3.OA.9",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q341",
+      "grade": 3,
+      "format": "open",
+      "type": "pattern-data",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "找规律练习 5",
+        "body": "观察到潮汐灯按规律闪亮：8、13、18、□。方框里应填多少？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "观察相邻两项的变化规律，再继续推算。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 23,
+        "expression": "8 + 5 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "pattern-data",
+        "difficulty-1",
+        "skill-constant-difference-sequence",
+        "standard:3.OA.9",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q342",
+      "grade": 3,
+      "format": "open",
+      "type": "pattern-data",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "找规律练习 6",
+        "body": "观察到潮汐灯按规律闪亮：13、15、17、□。方框里应填多少？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "观察相邻两项的变化规律，再继续推算。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 19,
+        "expression": "13 + 2 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "pattern-data",
+        "difficulty-1",
+        "skill-constant-difference-sequence",
+        "standard:3.OA.9",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q343",
+      "grade": 3,
+      "format": "open",
+      "type": "pattern-data",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "找规律练习 7",
+        "body": "观察到潮汐灯按规律闪亮：6、12、18、□。方框里应填多少？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "观察相邻两项的变化规律，再继续推算。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 24,
+        "expression": "6 + 6 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "pattern-data",
+        "difficulty-1",
+        "skill-constant-difference-sequence",
+        "standard:3.OA.9",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q344",
+      "grade": 3,
+      "format": "open",
+      "type": "pattern-data",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "找规律练习 8",
+        "body": "观察到潮汐灯按规律闪亮：15、19、23、□。方框里应填多少？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "观察相邻两项的变化规律，再继续推算。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 27,
+        "expression": "15 + 4 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "pattern-data",
+        "difficulty-1",
+        "skill-constant-difference-sequence",
+        "standard:3.OA.9",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q345",
+      "grade": 3,
+      "format": "open",
+      "type": "pattern-data",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "找规律练习 9",
+        "body": "观察到潮汐灯按规律闪亮：9、16、23、□。方框里应填多少？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "观察相邻两项的变化规律，再继续推算。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 30,
+        "expression": "9 + 7 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "pattern-data",
+        "difficulty-1",
+        "skill-constant-difference-sequence",
+        "standard:3.OA.9",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
+    },
+    {
+      "id": "q346",
+      "grade": 3,
+      "format": "open",
+      "type": "pattern-data",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "找规律练习 10",
+        "body": "观察到潮汐灯按规律闪亮：18、21、24、□。方框里应填多少？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "观察相邻两项的变化规律，再继续推算。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 27,
+        "expression": "18 + 3 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "pattern-data",
+        "difficulty-1",
+        "skill-constant-difference-sequence",
+        "standard:3.OA.9",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/3/OA/"
+      ]
     }
   ]
 }

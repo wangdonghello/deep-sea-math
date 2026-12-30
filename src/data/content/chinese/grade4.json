@@ -2120,6 +2120,416 @@
         "poem-recitation",
         "extra"
       ]
+    },
+    {
+      "id": "cn4-extra-001",
+      "subject": "chinese",
+      "grade": 4,
+      "difficulty": 3,
+      "kind": "pinyin",
+      "skill": "pinyin-polyphone",
+      "prompt": "“供品” 的“供”读什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "gòng"
+        },
+        {
+          "id": "B",
+          "label": "gōng"
+        },
+        {
+          "id": "C",
+          "label": "gǒng"
+        },
+        {
+          "id": "D",
+          "label": "gùng"
+        }
+      ],
+      "answer": {
+        "value": "gòng",
+        "optionId": "A"
+      },
+      "explanation": "“供品”指祭祀时供奉的物品，“供”读 gòng。",
+      "hints": [
+        "想想“供奉”的意思。",
+        "这里读第四声。"
+      ],
+      "tags": [
+        "pinyin",
+        "pinyin-polyphone",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn4-extra-002",
+      "subject": "chinese",
+      "grade": 4,
+      "difficulty": 3,
+      "kind": "pinyin",
+      "skill": "pinyin-polyphone",
+      "prompt": "“薄弱” 的“薄”读什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "bó"
+        },
+        {
+          "id": "B",
+          "label": "báo"
+        },
+        {
+          "id": "C",
+          "label": "bò"
+        },
+        {
+          "id": "D",
+          "label": "bāo"
+        }
+      ],
+      "answer": {
+        "value": "bó",
+        "optionId": "A"
+      },
+      "explanation": "“薄弱”表示不坚强、不牢固，“薄”读 bó。",
+      "hints": [
+        "和“薄饼”的读法不同。",
+        "这里读第二声。"
+      ],
+      "tags": [
+        "pinyin",
+        "pinyin-polyphone",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn4-extra-003",
+      "subject": "chinese",
+      "grade": 4,
+      "difficulty": 3,
+      "kind": "pinyin",
+      "skill": "pinyin-polyphone",
+      "prompt": "“折断” 的“折”读什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "zhé"
+        },
+        {
+          "id": "B",
+          "label": "zhē"
+        },
+        {
+          "id": "C",
+          "label": "shé"
+        },
+        {
+          "id": "D",
+          "label": "zhè"
+        }
+      ],
+      "answer": {
+        "value": "zhé",
+        "optionId": "A"
+      },
+      "explanation": "“折断”表示弄断，“折”读 zhé。",
+      "hints": [
+        "想想“折纸”的读音。",
+        "这里读第二声。"
+      ],
+      "tags": [
+        "pinyin",
+        "pinyin-polyphone",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn4-extra-004",
+      "subject": "chinese",
+      "grade": 4,
+      "difficulty": 3,
+      "kind": "pinyin",
+      "skill": "pinyin-polyphone",
+      "prompt": "“一刹那” 的“刹”读什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "chà"
+        },
+        {
+          "id": "B",
+          "label": "shā"
+        },
+        {
+          "id": "C",
+          "label": "chā"
+        },
+        {
+          "id": "D",
+          "label": "shà"
+        }
+      ],
+      "answer": {
+        "value": "chà",
+        "optionId": "A"
+      },
+      "explanation": "“一刹那”表示极短的时间，“刹”读 chà。",
+      "hints": [
+        "想想“刹那间”的读音。",
+        "这里读第四声。"
+      ],
+      "tags": [
+        "pinyin",
+        "pinyin-polyphone",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn4-extra-005",
+      "subject": "chinese",
+      "grade": 4,
+      "difficulty": 3,
+      "kind": "character",
+      "skill": "character-confusion",
+      "prompt": "“即使下雨，我们也去”中的“即”应选哪个字？",
+      "options": [
+        {
+          "id": "A",
+          "label": "即"
+        },
+        {
+          "id": "B",
+          "label": "既"
+        },
+        {
+          "id": "C",
+          "label": "级"
+        },
+        {
+          "id": "D",
+          "label": "极"
+        }
+      ],
+      "answer": {
+        "value": "即",
+        "optionId": "A"
+      },
+      "explanation": "“即使……也……”是固定关联词，写作“即使”。",
+      "hints": [
+        "这是表示假设的关联词。",
+        "“既然”才写“既”。"
+      ],
+      "tags": [
+        "character",
+        "character-confusion",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn4-extra-006",
+      "subject": "chinese",
+      "grade": 4,
+      "difficulty": 3,
+      "kind": "character",
+      "skill": "character-confusion",
+      "prompt": "“既然答应了，就要做到”中的字应选哪个？",
+      "options": [
+        {
+          "id": "A",
+          "label": "既"
+        },
+        {
+          "id": "B",
+          "label": "即"
+        },
+        {
+          "id": "C",
+          "label": "级"
+        },
+        {
+          "id": "D",
+          "label": "极"
+        }
+      ],
+      "answer": {
+        "value": "既",
+        "optionId": "A"
+      },
+      "explanation": "“既然……就……”表示已经有了某种事实，写作“既然”。",
+      "hints": [
+        "和“即使……也……”区分。",
+        "这里的关联词是“既然”。"
+      ],
+      "tags": [
+        "character",
+        "character-confusion",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn4-extra-007",
+      "subject": "chinese",
+      "grade": 4,
+      "difficulty": 3,
+      "kind": "word",
+      "skill": "idiom-meaning",
+      "prompt": "“未雨绸缪”比喻什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "事先做好准备"
+        },
+        {
+          "id": "B",
+          "label": "事情结束后才庆祝"
+        },
+        {
+          "id": "C",
+          "label": "遇到困难就退缩"
+        },
+        {
+          "id": "D",
+          "label": "不做准备等待结果"
+        }
+      ],
+      "answer": {
+        "value": "事先做好准备",
+        "optionId": "A"
+      },
+      "explanation": "“未雨绸缪”比喻趁还没下雨，先修好门窗，泛指事先做好准备。",
+      "hints": [
+        "想想下雨前修补房屋的做法。",
+        "关键是提前准备。"
+      ],
+      "tags": [
+        "word",
+        "idiom-meaning",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn4-extra-008",
+      "subject": "chinese",
+      "grade": 4,
+      "difficulty": 3,
+      "kind": "word",
+      "skill": "idiom-meaning",
+      "prompt": "“引人注目”的意思是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "吸引别人的注意"
+        },
+        {
+          "id": "B",
+          "label": "让人感到疲倦"
+        },
+        {
+          "id": "C",
+          "label": "使人远离某处"
+        },
+        {
+          "id": "D",
+          "label": "把东西藏起来"
+        }
+      ],
+      "answer": {
+        "value": "吸引别人的注意",
+        "optionId": "A"
+      },
+      "explanation": "“引人注目”表示引起别人的注意。",
+      "hints": [
+        "想想“注目”就是把目光投向某处。",
+        "选择和吸引注意有关的解释。"
+      ],
+      "tags": [
+        "word",
+        "idiom-meaning",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn4-extra-009",
+      "subject": "chinese",
+      "grade": 4,
+      "difficulty": 3,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "苏轼《题西林壁》中，“横看成岭侧成峰”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "远近高低各不同"
+        },
+        {
+          "id": "B",
+          "label": "不识庐山真面目"
+        },
+        {
+          "id": "C",
+          "label": "只缘身在此山中"
+        },
+        {
+          "id": "D",
+          "label": "山重水复疑无路"
+        }
+      ],
+      "answer": {
+        "value": "远近高低各不同",
+        "optionId": "A"
+      },
+      "explanation": "《题西林壁》前两句是“横看成岭侧成峰，远近高低各不同”。",
+      "hints": [
+        "想想从不同角度看山的样子。",
+        "这一句说远近高低看到的都不一样。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn4-extra-010",
+      "subject": "chinese",
+      "grade": 4,
+      "difficulty": 3,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "陆游《游山西村》中，“山重水复疑无路”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "柳暗花明又一村"
+        },
+        {
+          "id": "B",
+          "label": "箫鼓追随春社近"
+        },
+        {
+          "id": "C",
+          "label": "丰年留客足鸡豚"
+        },
+        {
+          "id": "D",
+          "label": "不识庐山真面目"
+        }
+      ],
+      "answer": {
+        "value": "柳暗花明又一村",
+        "optionId": "A"
+      },
+      "explanation": "《游山西村》写道：“山重水复疑无路，柳暗花明又一村。”",
+      "hints": [
+        "想想绕过山水后又看见了什么。",
+        "这一句写景色转变后出现村庄。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
     }
   ]
 }

@@ -44,12 +44,15 @@ describe('grade 1/2 arithmetic audit', () => {
       const [a, b] = values
       if (question.story.body.includes('平均分给')) {
         expect(question.answer.value, question.story.body).toBe(a / b)
-        expect(question.answer.unit).toBe('颗')
+        const isNewQuestion = question.id.startsWith('g2-') && Number(question.id.slice(3)) >= 232
+        expect(question.answer.unit, question.id).toBe(isNewQuestion ? '枚' : '颗')
       } else if (question.story.body.includes('每盒装')) {
         expect(question.answer.value, question.story.body).toBe(a / b)
         expect(question.answer.unit).toBe('盒')
       } else {
         expect(question.answer.value, question.story.body).toBe(a * b)
+        const isNewQuestion = question.id.startsWith('g2-') && Number(question.id.slice(3)) >= 232
+        if (isNewQuestion) expect(question.answer.unit, question.id).toBe('张')
       }
     }
   })

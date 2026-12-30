@@ -4,9 +4,9 @@ import { QUESTION_BANK, QUESTION_INDEX } from '@/data/content'
 import { assertValidQuestionBank } from '@/data/content/schema'
 
 describe('grade 3 question bank', () => {
-  it('has 246 grade 3 questions and at least 72 choice questions', () => {
+  it('has 346 grade 3 questions and at least 72 choice questions', () => {
     const questions = QUESTION_BANK.questions
-    expect(questions).toHaveLength(246)
+    expect(questions).toHaveLength(346)
     expect(questions.every((question) => question.grade === 3)).toBe(true)
     expect(questions.filter((question) => question.format === 'choice')).toHaveLength(78)
     expect(questions.filter((question) => question.category === 'applied').length).toBeGreaterThanOrEqual(72)
@@ -23,7 +23,7 @@ describe('grade 3 question bank', () => {
   })
 
   it('exposes a grade 3 index bucket', () => {
-    expect(QUESTION_INDEX.byGrade[3]).toHaveLength(246)
+    expect(QUESTION_INDEX.byGrade[3]).toHaveLength(346)
     expect(QUESTION_INDEX.byGrade[1]).toHaveLength(0)
     expect(QUESTION_INDEX.byGrade[2]).toHaveLength(0)
   })

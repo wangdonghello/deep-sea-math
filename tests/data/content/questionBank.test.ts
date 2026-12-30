@@ -9,8 +9,8 @@ import { CREATURE_BANK, QUESTION_BANK, QUESTION_INDEX } from '../../../src/data/
 /**
  * `tests/data/content/questionBank.test.ts` —— 正式题库的内容契约。
  *
- * 题库由 `scripts/generate-question-bank.mjs` 生成（216 题 = 6 题型 × 3 难度
- * × 12 题，固定种子）。这里锁：
+ * 三年级数学题库包含 246 题原始基线和 100 道按本次需求追加的补充题。
+ * 这里锁：
  * 1. 规模与覆盖（216 题、每格 12 题、category 分布 6/4/2、索引桶对拍）；
  * 2. 来源域映射（技能 → standard:* → Common Core 领域页）；
  * 3. 相似题链接约束（同题型、共享技能、答案形态一致、双向值不同）；
@@ -100,10 +100,10 @@ function byId(id: string): RawQuestion {
 }
 
 describe('question bank content', () => {
-  it('contains 246 complete questions spanning every type × difficulty cell', () => {
+  it('contains 346 complete questions spanning every type × difficulty cell', () => {
     const bank = readQuestionBank()
-    expect(bank.questions).toHaveLength(246)
-    expect(QUESTION_BANK_LIMITS.maxQuestions).toBeGreaterThanOrEqual(246)
+    expect(bank.questions).toHaveLength(346)
+    expect(QUESTION_BANK_LIMITS.maxQuestions).toBeGreaterThanOrEqual(346)
     assertValidQuestionBank(bank)
 
     for (const { type, difficulty } of CELLS) {
@@ -112,8 +112,8 @@ describe('question bank content', () => {
       const split = QUEST_CATEGORIES.map((category) => cell.filter((question) => question.category === category).length)
       expect(split.reduce((sum, count) => sum + count, 0), `${type} difficulty ${difficulty} category split`).toBe(cell.length)
     }
-    expect(QUESTION_INDEX.byCategory.basic.length + QUESTION_INDEX.byCategory.applied.length + QUESTION_INDEX.byCategory.probe.length).toBe(246)
-    expect(QUESTION_INDEX.byDifficulty[1].length + QUESTION_INDEX.byDifficulty[2].length + QUESTION_INDEX.byDifficulty[3].length).toBe(246)
+    expect(QUESTION_INDEX.byCategory.basic.length + QUESTION_INDEX.byCategory.applied.length + QUESTION_INDEX.byCategory.probe.length).toBe(346)
+    expect(QUESTION_INDEX.byDifficulty[1].length + QUESTION_INDEX.byDifficulty[2].length + QUESTION_INDEX.byDifficulty[3].length).toBe(346)
 
     const creatureIds = new Set(CREATURE_BANK.creatures.map((creature) => creature.id))
     expect(bank.questions.every((question) => question.creatureRef === undefined || creatureIds.has(question.creatureRef))).toBe(true)
@@ -164,7 +164,7 @@ describe('question bank content', () => {
   it('maps every pattern sequence skill to 3.OA.9 even when presented as a data table', () => {
     const bank = readQuestionBank()
     const patternQuestions = bank.questions.filter((question) => question.type === 'pattern-data')
-    expect(patternQuestions).toHaveLength(42)
+    expect(patternQuestions).toHaveLength(52)
     expect(patternQuestions.every((question) => question.tags.some((tag: string) => (PATTERN_SEQUENCE_SKILLS as readonly string[]).includes(tag)))).toBe(true)
 
     for (const skill of PATTERN_SEQUENCE_SKILLS) {
@@ -246,7 +246,7 @@ describe('question bank content', () => {
       question.type === 'mul-div' && question.difficulty === 1 &&
       !question.tags.some((tag: string) => tag.startsWith('skill-fraction')),
     )
-    expect(cell).toHaveLength(12)
+    expect(cell).toHaveLength(32)
     for (const question of cell) {
       const operands = expressionOperands(question)
       expect(operands.length, `${question.id} has an equation hint`).toBeGreaterThanOrEqual(2)
@@ -462,4 +462,3 @@ describe('question bank content', () => {
     expect(() => assertValidQuestionBank(invalid)).toThrow(/must differ in value/)
   })
 })
-

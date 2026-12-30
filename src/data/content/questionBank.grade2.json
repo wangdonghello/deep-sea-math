@@ -9219,6 +9219,856 @@
       "sources": [
         "https://www.thecorestandards.org/Math/Content/2/OA/"
       ]
+    },
+    {
+      "id": "g2-217",
+      "grade": 2,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海算术练习 1",
+        "body": "观察员原来记录了 128 个小虾，又发现 156 个。现在一共记录了多少个？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：128 + 156。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 284,
+        "expression": "128 + 156"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "standard:2.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/NBT/"
+      ]
+    },
+    {
+      "id": "g2-218",
+      "grade": 2,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海算术练习 2",
+        "body": "观察员原来记录了 365 个海星，又发现 128 个。现在一共记录了多少个？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：365 + 128。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 493,
+        "expression": "365 + 128"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "standard:2.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/NBT/"
+      ]
+    },
+    {
+      "id": "g2-219",
+      "grade": 2,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海算术练习 3",
+        "body": "观察员原来记录了 240 个贝壳，又发现 370 个。现在一共记录了多少个？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：240 + 370。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 610,
+        "expression": "240 + 370"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "standard:2.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/NBT/"
+      ]
+    },
+    {
+      "id": "g2-220",
+      "grade": 2,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海算术练习 4",
+        "body": "观察员原来记录了 459 个海龟，又发现 231 个。现在一共记录了多少个？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：459 + 231。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 690,
+        "expression": "459 + 231"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "standard:2.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/NBT/"
+      ]
+    },
+    {
+      "id": "g2-221",
+      "grade": 2,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海算术练习 5",
+        "body": "观察员原来记录了 307 个小鱼，又发现 284 个。现在一共记录了多少个？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：307 + 284。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 591,
+        "expression": "307 + 284"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "standard:2.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/NBT/"
+      ]
+    },
+    {
+      "id": "g2-222",
+      "grade": 2,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海算术练习 6",
+        "body": "观察员原来记录了 186 个珍珠，又发现 407 个。现在一共记录了多少个？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：186 + 407。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 593,
+        "expression": "186 + 407"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "standard:2.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/NBT/"
+      ]
+    },
+    {
+      "id": "g2-223",
+      "grade": 2,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海算术练习 7",
+        "body": "观察员原来记录了 511 个珊瑚珠，又发现 208 个。现在一共记录了多少个？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：511 + 208。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 719,
+        "expression": "511 + 208"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "standard:2.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/NBT/"
+      ]
+    },
+    {
+      "id": "g2-224",
+      "grade": 2,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海算术练习 8",
+        "body": "观察员原来记录了 273 个海马，又发现 416 个。现在一共记录了多少个？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：273 + 416。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 689,
+        "expression": "273 + 416"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "standard:2.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/NBT/"
+      ]
+    },
+    {
+      "id": "g2-225",
+      "grade": 2,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海算术练习 9",
+        "body": "观察员原来记录了 124 个螺贝，又发现 275 个。现在一共记录了多少个？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：124 + 275。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 399,
+        "expression": "124 + 275"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "standard:2.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/NBT/"
+      ]
+    },
+    {
+      "id": "g2-226",
+      "grade": 2,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海算术练习 10",
+        "body": "观察员原来记录了 338 个水母，又发现 159 个。现在一共记录了多少个？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：338 + 159。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 497,
+        "expression": "338 + 159"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "standard:2.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/NBT/"
+      ]
+    },
+    {
+      "id": "g2-227",
+      "grade": 2,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海算术练习 11",
+        "body": "收藏柜里有 700 枚海螺主题贴纸，送出 248 枚后还剩多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：700 - 248。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 452,
+        "expression": "700 - 248"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "standard:2.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/NBT/"
+      ]
+    },
+    {
+      "id": "g2-228",
+      "grade": 2,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海算术练习 12",
+        "body": "收藏柜里有 603 枚水滴主题贴纸，送出 175 枚后还剩多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：603 - 175。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 428,
+        "expression": "603 - 175"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "standard:2.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/NBT/"
+      ]
+    },
+    {
+      "id": "g2-229",
+      "grade": 2,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海算术练习 13",
+        "body": "收藏柜里有 842 枚小蟹主题贴纸，送出 326 枚后还剩多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：842 - 326。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 516,
+        "expression": "842 - 326"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "standard:2.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/NBT/"
+      ]
+    },
+    {
+      "id": "g2-230",
+      "grade": 2,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海算术练习 14",
+        "body": "收藏柜里有 500 枚海藻主题贴纸，送出 267 枚后还剩多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：500 - 267。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 233,
+        "expression": "500 - 267"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "standard:2.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/NBT/"
+      ]
+    },
+    {
+      "id": "g2-231",
+      "grade": 2,
+      "format": "open",
+      "type": "add-sub",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "深海算术练习 15",
+        "body": "收藏柜里有 921 枚鱼苗主题贴纸，送出 438 枚后还剩多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：921 - 438。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 483,
+        "expression": "921 - 438"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "add-sub",
+        "difficulty-1",
+        "standard:2.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/NBT/"
+      ]
+    },
+    {
+      "id": "g2-232",
+      "grade": 2,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "乘除练习 1",
+        "body": "每页贴 7 张观察卡，这样的页面有 8 页。一共贴了多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：7 × 8。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 56,
+        "unit": "张"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:2.OA.4",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/OA/"
+      ]
+    },
+    {
+      "id": "g2-233",
+      "grade": 2,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "乘除练习 2",
+        "body": "每页贴 9 张贝壳，这样的页面有 6 页。一共贴了多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：9 × 6。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 54,
+        "unit": "张"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:2.OA.4",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/OA/"
+      ]
+    },
+    {
+      "id": "g2-234",
+      "grade": 2,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "乘除练习 3",
+        "body": "每页贴 5 张彩珠，这样的页面有 9 页。一共贴了多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：5 × 9。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 45,
+        "unit": "张"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:2.OA.4",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/OA/"
+      ]
+    },
+    {
+      "id": "g2-235",
+      "grade": 2,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "乘除练习 4",
+        "body": "每页贴 4 张小鱼贴纸，这样的页面有 8 页。一共贴了多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：4 × 8。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 32,
+        "unit": "张"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:2.OA.4",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/OA/"
+      ]
+    },
+    {
+      "id": "g2-236",
+      "grade": 2,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "乘除练习 5",
+        "body": "每页贴 6 张珊瑚图章，这样的页面有 7 页。一共贴了多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：6 × 7。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 42,
+        "unit": "张"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:2.OA.4",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/OA/"
+      ]
+    },
+    {
+      "id": "g2-237",
+      "grade": 2,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "乘除练习 6",
+        "body": "把 72 枚海星卡平均分给 8 个小组，每组分到多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：72 ÷ 8。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 9,
+        "unit": "枚"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:2.OA.4",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/OA/"
+      ]
+    },
+    {
+      "id": "g2-238",
+      "grade": 2,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "乘除练习 7",
+        "body": "把 63 枚玻璃珠平均分给 7 个小组，每组分到多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：63 ÷ 7。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 9,
+        "unit": "枚"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:2.OA.4",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/OA/"
+      ]
+    },
+    {
+      "id": "g2-239",
+      "grade": 2,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "乘除练习 8",
+        "body": "把 54 枚海洋邮票平均分给 6 个小组，每组分到多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：54 ÷ 6。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 9,
+        "unit": "枚"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:2.OA.4",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/OA/"
+      ]
+    },
+    {
+      "id": "g2-240",
+      "grade": 2,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "乘除练习 9",
+        "body": "把 48 枚珍珠贴纸平均分给 6 个小组，每组分到多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：48 ÷ 6。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 8,
+        "unit": "枚"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:2.OA.4",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/OA/"
+      ]
+    },
+    {
+      "id": "g2-241",
+      "grade": 2,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "乘除练习 10",
+        "body": "把 81 枚海螺卡平均分给 9 个小组，每组分到多少枚？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：81 ÷ 9。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 9,
+        "unit": "枚"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:2.OA.4",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/2/OA/"
+      ]
     }
   ]
 }

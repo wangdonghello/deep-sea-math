@@ -8628,6 +8628,686 @@
       "sources": [
         "https://www.thecorestandards.org/Math/Content/4/OA/"
       ]
+    },
+    {
+      "id": "g4-217",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 1",
+        "body": "美术小组准备了 12 盒海洋贴纸，每盒有 3 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：12 × 3。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 36,
+        "expression": "12 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
+    },
+    {
+      "id": "g4-218",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 2",
+        "body": "美术小组准备了 14 盒贝壳标本，每盒有 4 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：14 × 4。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 56,
+        "expression": "14 × 4"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
+    },
+    {
+      "id": "g4-219",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 3",
+        "body": "美术小组准备了 16 盒蓝色珠子，每盒有 5 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：16 × 5。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 80,
+        "expression": "16 × 5"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
+    },
+    {
+      "id": "g4-220",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 4",
+        "body": "美术小组准备了 18 盒观测记录，每盒有 3 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：18 × 3。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 54,
+        "expression": "18 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
+    },
+    {
+      "id": "g4-221",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 5",
+        "body": "美术小组准备了 21 盒鱼形书签，每盒有 4 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：21 × 4。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 84,
+        "expression": "21 × 4"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
+    },
+    {
+      "id": "g4-222",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 6",
+        "body": "美术小组准备了 23 盒珊瑚模型，每盒有 3 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：23 × 3。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 69,
+        "expression": "23 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
+    },
+    {
+      "id": "g4-223",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 7",
+        "body": "美术小组准备了 24 盒海星图卡，每盒有 4 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：24 × 4。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 96,
+        "expression": "24 × 4"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
+    },
+    {
+      "id": "g4-224",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 8",
+        "body": "美术小组准备了 25 盒小船徽章，每盒有 3 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：25 × 3。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 75,
+        "expression": "25 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
+    },
+    {
+      "id": "g4-225",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 9",
+        "body": "美术小组准备了 27 盒潮汐照片，每盒有 3 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：27 × 3。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 81,
+        "expression": "27 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
+    },
+    {
+      "id": "g4-226",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 10",
+        "body": "美术小组准备了 32 盒水母图册，每盒有 2 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：32 × 2。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 64,
+        "expression": "32 × 2"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
+    },
+    {
+      "id": "g4-227",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 11",
+        "body": "美术小组准备了 15 盒海龟贴画，每盒有 6 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：15 × 6。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 90,
+        "expression": "15 × 6"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
+    },
+    {
+      "id": "g4-228",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 12",
+        "body": "美术小组准备了 17 盒海藻卡片，每盒有 4 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：17 × 4。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 68,
+        "expression": "17 × 4"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
+    },
+    {
+      "id": "g4-229",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 13",
+        "body": "美术小组准备了 19 盒潜水徽章，每盒有 3 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：19 × 3。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 57,
+        "expression": "19 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
+    },
+    {
+      "id": "g4-230",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 14",
+        "body": "美术小组准备了 22 盒鲸鱼书签，每盒有 4 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：22 × 4。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 88,
+        "expression": "22 × 4"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
+    },
+    {
+      "id": "g4-231",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 15",
+        "body": "美术小组准备了 26 盒海螺标本，每盒有 3 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：26 × 3。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 78,
+        "expression": "26 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
+    },
+    {
+      "id": "g4-232",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 16",
+        "body": "美术小组准备了 28 盒海洋邮票，每盒有 3 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：28 × 3。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 84,
+        "expression": "28 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
+    },
+    {
+      "id": "g4-233",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 17",
+        "body": "美术小组准备了 31 盒水滴图案，每盒有 3 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：31 × 3。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 93,
+        "expression": "31 × 3"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
+    },
+    {
+      "id": "g4-234",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 18",
+        "body": "美术小组准备了 33 盒珊瑚贴纸，每盒有 2 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：33 × 2。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 66,
+        "expression": "33 × 2"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
+    },
+    {
+      "id": "g4-235",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 19",
+        "body": "美术小组准备了 34 盒小鱼图卡，每盒有 2 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：34 × 2。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 68,
+        "expression": "34 × 2"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
+    },
+    {
+      "id": "g4-236",
+      "grade": 4,
+      "format": "open",
+      "type": "mul-div",
+      "difficulty": 1,
+      "category": "basic",
+      "story": {
+        "title": "轻松乘法练习 20",
+        "body": "美术小组准备了 35 盒海底照片，每盒有 2 张。一共有多少张？"
+      },
+      "requiresFiveStep": false,
+      "hints": [
+        "先读清题目，想想要求什么。",
+        "找出题目里已知的数量和要问的未知量。",
+        "根据数量之间的关系选择合适的运算。",
+        "列式：35 × 2。",
+        "最后可以用逆运算或估算复查结果是否合理。"
+      ],
+      "answer": {
+        "value": 70,
+        "expression": "35 × 2"
+      },
+      "similarQuestionIds": [],
+      "tags": [
+        "mul-div",
+        "difficulty-1",
+        "standard:4.NBT.5",
+        "form:fill"
+      ],
+      "sources": [
+        "https://www.thecorestandards.org/Math/Content/4/NBT/"
+      ]
     }
   ]
 }

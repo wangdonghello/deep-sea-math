@@ -36,8 +36,8 @@ export const QUESTION_BANK_LIMITS = {
   minQuestions: 200,
   maxQuestions: 648,
   perGrade: 216,
-  /** 三年级在基础 216 题之外增加了分数/周长面积/年月日/钱币/有余数除法题。 */
-  perGradeOverrides: { 3: 246 } as Readonly<Partial<Record<number, number>>>,
+  /** 三年级扩展题及 2–4 年级新增补充题量。 */
+  perGradeOverrides: { 2: 241, 3: 346, 4: 236 } as Readonly<Partial<Record<number, number>>>,
   minPerCell: 8,
 } as const
 

@@ -2058,6 +2058,2056 @@
         "poem-recitation",
         "extra"
       ]
+    },
+    {
+      "id": "cn3x-extra-001",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "pinyin",
+      "skill": "pinyin-polyphone",
+      "prompt": "“银行” 的“行”读什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "háng"
+        },
+        {
+          "id": "B",
+          "label": "xíng"
+        },
+        {
+          "id": "C",
+          "label": "hàng"
+        },
+        {
+          "id": "D",
+          "label": "xìng"
+        }
+      ],
+      "answer": {
+        "value": "háng",
+        "optionId": "A"
+      },
+      "explanation": "“银行”中的“行”表示行业，读 háng。",
+      "hints": [
+        "想想“行业”这个词。",
+        "这里不是表示行走。"
+      ],
+      "tags": [
+        "pinyin",
+        "pinyin-polyphone",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-002",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "pinyin",
+      "skill": "pinyin-polyphone",
+      "prompt": "“行走” 的“行”读什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "xíng"
+        },
+        {
+          "id": "B",
+          "label": "háng"
+        },
+        {
+          "id": "C",
+          "label": "hàng"
+        },
+        {
+          "id": "D",
+          "label": "xìng"
+        }
+      ],
+      "answer": {
+        "value": "xíng",
+        "optionId": "A"
+      },
+      "explanation": "“行走”表示走路，“行”读 xíng。",
+      "hints": [
+        "想想“走路”的意思。",
+        "这里不是“银行”的读法。"
+      ],
+      "tags": [
+        "pinyin",
+        "pinyin-polyphone",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-003",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "pinyin",
+      "skill": "pinyin-polyphone",
+      "prompt": "“散步” 的“散”读什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "sàn"
+        },
+        {
+          "id": "B",
+          "label": "sǎn"
+        },
+        {
+          "id": "C",
+          "label": "shàn"
+        },
+        {
+          "id": "D",
+          "label": "sān"
+        }
+      ],
+      "answer": {
+        "value": "sàn",
+        "optionId": "A"
+      },
+      "explanation": "“散步”中的“散”读 sàn。",
+      "hints": [
+        "这是一个表示走路活动的词。",
+        "读第四声。"
+      ],
+      "tags": [
+        "pinyin",
+        "pinyin-polyphone",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-004",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "pinyin",
+      "skill": "pinyin-polyphone",
+      "prompt": "“散文” 的“散”读什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "sǎn"
+        },
+        {
+          "id": "B",
+          "label": "sàn"
+        },
+        {
+          "id": "C",
+          "label": "shàn"
+        },
+        {
+          "id": "D",
+          "label": "sān"
+        }
+      ],
+      "answer": {
+        "value": "sǎn",
+        "optionId": "A"
+      },
+      "explanation": "“散文”中的“散”读 sǎn。",
+      "hints": [
+        "想想文章体裁“散文”。",
+        "读第三声。"
+      ],
+      "tags": [
+        "pinyin",
+        "pinyin-polyphone",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-005",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "pinyin",
+      "skill": "pinyin-polyphone",
+      "prompt": "“涨潮” 的“涨”读什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "zhǎng"
+        },
+        {
+          "id": "B",
+          "label": "zhàng"
+        },
+        {
+          "id": "C",
+          "label": "cháng"
+        },
+        {
+          "id": "D",
+          "label": "zhāng"
+        }
+      ],
+      "answer": {
+        "value": "zhǎng",
+        "optionId": "A"
+      },
+      "explanation": "“涨潮”表示潮水升高，“涨”读 zhǎng。",
+      "hints": [
+        "和水位升高有关。",
+        "读第三声。"
+      ],
+      "tags": [
+        "pinyin",
+        "pinyin-polyphone",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-006",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "pinyin",
+      "skill": "pinyin-polyphone",
+      "prompt": "“脸涨红” 的“涨”读什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "zhàng"
+        },
+        {
+          "id": "B",
+          "label": "zhǎng"
+        },
+        {
+          "id": "C",
+          "label": "cháng"
+        },
+        {
+          "id": "D",
+          "label": "zhāng"
+        }
+      ],
+      "answer": {
+        "value": "zhàng",
+        "optionId": "A"
+      },
+      "explanation": "“脸涨红”中的“涨”读 zhàng。",
+      "hints": [
+        "这里表示脸色变红。",
+        "读第四声。"
+      ],
+      "tags": [
+        "pinyin",
+        "pinyin-polyphone",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-007",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "pinyin",
+      "skill": "pinyin-polyphone",
+      "prompt": "“舍弃” 的“舍”读什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "shě"
+        },
+        {
+          "id": "B",
+          "label": "shè"
+        },
+        {
+          "id": "C",
+          "label": "shē"
+        },
+        {
+          "id": "D",
+          "label": "shé"
+        }
+      ],
+      "answer": {
+        "value": "shě",
+        "optionId": "A"
+      },
+      "explanation": "“舍弃”表示放弃，“舍”读 shě。",
+      "hints": [
+        "想想“舍不得”的读音。",
+        "读第三声。"
+      ],
+      "tags": [
+        "pinyin",
+        "pinyin-polyphone",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-008",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "pinyin",
+      "skill": "pinyin-polyphone",
+      "prompt": "“宿舍” 的“舍”读什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "shè"
+        },
+        {
+          "id": "B",
+          "label": "shě"
+        },
+        {
+          "id": "C",
+          "label": "shē"
+        },
+        {
+          "id": "D",
+          "label": "shé"
+        }
+      ],
+      "answer": {
+        "value": "shè",
+        "optionId": "A"
+      },
+      "explanation": "“宿舍”中的“舍”读 shè。",
+      "hints": [
+        "这里指住宿的房间。",
+        "读第四声。"
+      ],
+      "tags": [
+        "pinyin",
+        "pinyin-polyphone",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-009",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "pinyin",
+      "skill": "pinyin-polyphone",
+      "prompt": "“尽管” 的“尽”读什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "jǐn"
+        },
+        {
+          "id": "B",
+          "label": "jìn"
+        },
+        {
+          "id": "C",
+          "label": "jīn"
+        },
+        {
+          "id": "D",
+          "label": "jǐng"
+        }
+      ],
+      "answer": {
+        "value": "jǐn",
+        "optionId": "A"
+      },
+      "explanation": "“尽管”中的“尽”读 jǐn。",
+      "hints": [
+        "想想“尽管放心”的读法。",
+        "读第三声。"
+      ],
+      "tags": [
+        "pinyin",
+        "pinyin-polyphone",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-010",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "pinyin",
+      "skill": "pinyin-polyphone",
+      "prompt": "“尽力” 的“尽”读什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "jìn"
+        },
+        {
+          "id": "B",
+          "label": "jǐn"
+        },
+        {
+          "id": "C",
+          "label": "jīn"
+        },
+        {
+          "id": "D",
+          "label": "jǐng"
+        }
+      ],
+      "answer": {
+        "value": "jìn",
+        "optionId": "A"
+      },
+      "explanation": "“尽力”表示尽最大的努力，“尽”读 jìn。",
+      "hints": [
+        "和努力做到最大程度有关。",
+        "读第四声。"
+      ],
+      "tags": [
+        "pinyin",
+        "pinyin-polyphone",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-011",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "character",
+      "skill": "character-confusion",
+      "prompt": "“天气晴朗”中，表示晴天的字是哪一个？",
+      "options": [
+        {
+          "id": "A",
+          "label": "晴"
+        },
+        {
+          "id": "B",
+          "label": "睛"
+        },
+        {
+          "id": "C",
+          "label": "情"
+        },
+        {
+          "id": "D",
+          "label": "请"
+        }
+      ],
+      "answer": {
+        "value": "晴",
+        "optionId": "A"
+      },
+      "explanation": "“晴”表示天气晴朗；“睛”指眼睛。",
+      "hints": [
+        "这个字和天气有关。",
+        "不要选表示眼睛的字。"
+      ],
+      "tags": [
+        "character",
+        "character-confusion",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-012",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "character",
+      "skill": "character-confusion",
+      "prompt": "“清水”中的“清”应选哪个字？",
+      "options": [
+        {
+          "id": "A",
+          "label": "清"
+        },
+        {
+          "id": "B",
+          "label": "青"
+        },
+        {
+          "id": "C",
+          "label": "轻"
+        },
+        {
+          "id": "D",
+          "label": "情"
+        }
+      ],
+      "answer": {
+        "value": "清",
+        "optionId": "A"
+      },
+      "explanation": "“清水”表示清澈的水，写作“清”。",
+      "hints": [
+        "想想三点水旁的字。",
+        "这里说的是水清澈。"
+      ],
+      "tags": [
+        "character",
+        "character-confusion",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-013",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "character",
+      "skill": "character-confusion",
+      "prompt": "“分辨方向”中的“辨”应选哪个字？",
+      "options": [
+        {
+          "id": "A",
+          "label": "辨"
+        },
+        {
+          "id": "B",
+          "label": "辩"
+        },
+        {
+          "id": "C",
+          "label": "瓣"
+        },
+        {
+          "id": "D",
+          "label": "辫"
+        }
+      ],
+      "answer": {
+        "value": "辨",
+        "optionId": "A"
+      },
+      "explanation": "“分辨”表示分清、判断，写作“辨”。",
+      "hints": [
+        "它表示分清不同事物。",
+        "“辩”常与说话争论有关。"
+      ],
+      "tags": [
+        "character",
+        "character-confusion",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-014",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "character",
+      "skill": "character-confusion",
+      "prompt": "“争辩”中，表示用言语说明看法的字是哪一个？",
+      "options": [
+        {
+          "id": "A",
+          "label": "辩"
+        },
+        {
+          "id": "B",
+          "label": "辨"
+        },
+        {
+          "id": "C",
+          "label": "瓣"
+        },
+        {
+          "id": "D",
+          "label": "辫"
+        }
+      ],
+      "answer": {
+        "value": "辩",
+        "optionId": "A"
+      },
+      "explanation": "“争辩”与说话、辩论有关，写作“辩”。",
+      "hints": [
+        "想想“辩论”这个词。",
+        "它和说话有关。"
+      ],
+      "tags": [
+        "character",
+        "character-confusion",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-015",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "character",
+      "skill": "character-confusion",
+      "prompt": "“花瓣”中的“瓣”应选哪个字？",
+      "options": [
+        {
+          "id": "A",
+          "label": "瓣"
+        },
+        {
+          "id": "B",
+          "label": "辩"
+        },
+        {
+          "id": "C",
+          "label": "辨"
+        },
+        {
+          "id": "D",
+          "label": "辫"
+        }
+      ],
+      "answer": {
+        "value": "瓣",
+        "optionId": "A"
+      },
+      "explanation": "花瓣指花的一部分，写作“瓣”。",
+      "hints": [
+        "想想花朵的一片片组成部分。",
+        "它不是说话或辨认。"
+      ],
+      "tags": [
+        "character",
+        "character-confusion",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-016",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "character",
+      "skill": "character-confusion",
+      "prompt": "“山峰很高”中的“峰”应选哪个字？",
+      "options": [
+        {
+          "id": "A",
+          "label": "峰"
+        },
+        {
+          "id": "B",
+          "label": "蜂"
+        },
+        {
+          "id": "C",
+          "label": "锋"
+        },
+        {
+          "id": "D",
+          "label": "烽"
+        }
+      ],
+      "answer": {
+        "value": "峰",
+        "optionId": "A"
+      },
+      "explanation": "“山峰”指山的顶端，写作“峰”。",
+      "hints": [
+        "它和山有关。",
+        "不是会采蜜的动物。"
+      ],
+      "tags": [
+        "character",
+        "character-confusion",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-017",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "character",
+      "skill": "character-confusion",
+      "prompt": "“蜜蜂采蜜”中的“蜂”应选哪个字？",
+      "options": [
+        {
+          "id": "A",
+          "label": "蜂"
+        },
+        {
+          "id": "B",
+          "label": "峰"
+        },
+        {
+          "id": "C",
+          "label": "锋"
+        },
+        {
+          "id": "D",
+          "label": "烽"
+        }
+      ],
+      "answer": {
+        "value": "蜂",
+        "optionId": "A"
+      },
+      "explanation": "蜜蜂是昆虫，写作“蜂”。",
+      "hints": [
+        "想想会采花蜜的小昆虫。",
+        "山顶才写作“峰”。"
+      ],
+      "tags": [
+        "character",
+        "character-confusion",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-018",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "character",
+      "skill": "character-confusion",
+      "prompt": "“扎辫子”中的“辫”应选哪个字？",
+      "options": [
+        {
+          "id": "A",
+          "label": "辫"
+        },
+        {
+          "id": "B",
+          "label": "辩"
+        },
+        {
+          "id": "C",
+          "label": "辨"
+        },
+        {
+          "id": "D",
+          "label": "瓣"
+        }
+      ],
+      "answer": {
+        "value": "辫",
+        "optionId": "A"
+      },
+      "explanation": "“辫子”指把头发编成的发束，写作“辫”。",
+      "hints": [
+        "想想头发编起来的样子。",
+        "不是辩论或花瓣。"
+      ],
+      "tags": [
+        "character",
+        "character-confusion",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-019",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "character",
+      "skill": "character-confusion",
+      "prompt": "“彩旗飘扬”中的“飘”应选哪个字？",
+      "options": [
+        {
+          "id": "A",
+          "label": "飘"
+        },
+        {
+          "id": "B",
+          "label": "漂"
+        },
+        {
+          "id": "C",
+          "label": "瓢"
+        },
+        {
+          "id": "D",
+          "label": "票"
+        }
+      ],
+      "answer": {
+        "value": "飘",
+        "optionId": "A"
+      },
+      "explanation": "“飘扬”表示随风摆动，写作“飘”。",
+      "hints": [
+        "彩旗会随风动。",
+        "想想“风”字旁的字。"
+      ],
+      "tags": [
+        "character",
+        "character-confusion",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-020",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "character",
+      "skill": "character-confusion",
+      "prompt": "“树叶漂流在水面”中的“漂”应选哪个字？",
+      "options": [
+        {
+          "id": "A",
+          "label": "漂"
+        },
+        {
+          "id": "B",
+          "label": "飘"
+        },
+        {
+          "id": "C",
+          "label": "瓢"
+        },
+        {
+          "id": "D",
+          "label": "票"
+        }
+      ],
+      "answer": {
+        "value": "漂",
+        "optionId": "A"
+      },
+      "explanation": "“漂流”与水有关，写作“漂”。",
+      "hints": [
+        "树叶在水上移动。",
+        "注意三点水旁。"
+      ],
+      "tags": [
+        "character",
+        "character-confusion",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-021",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "idiom-meaning",
+      "prompt": "“画蛇添足”通常比喻什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "做了多余的事，反而不恰当"
+        },
+        {
+          "id": "B",
+          "label": "做事之前认真准备"
+        },
+        {
+          "id": "C",
+          "label": "遇到困难坚持到底"
+        },
+        {
+          "id": "D",
+          "label": "画画时给蛇添上脚"
+        }
+      ],
+      "answer": {
+        "value": "做了多余的事，反而不恰当",
+        "optionId": "A"
+      },
+      "explanation": "“画蛇添足”比喻多做了不必要的事，反而不恰当。",
+      "hints": [
+        "想想蛇本来需要脚吗？",
+        "多添的东西反而坏事。"
+      ],
+      "tags": [
+        "word",
+        "idiom-meaning",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-022",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "idiom-meaning",
+      "prompt": "“井底之蛙”比喻什么样的人？",
+      "options": [
+        {
+          "id": "A",
+          "label": "见识狭窄的人"
+        },
+        {
+          "id": "B",
+          "label": "勇敢帮助别人的人"
+        },
+        {
+          "id": "C",
+          "label": "做事非常细心的人"
+        },
+        {
+          "id": "D",
+          "label": "喜欢在井边玩的人"
+        }
+      ],
+      "answer": {
+        "value": "见识狭窄的人",
+        "optionId": "A"
+      },
+      "explanation": "井底的青蛙看到的天地很小，比喻见识狭窄。",
+      "hints": [
+        "想想青蛙从井底能看到多大的天空。",
+        "这个成语常用来形容眼界小。"
+      ],
+      "tags": [
+        "word",
+        "idiom-meaning",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-023",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "idiom-meaning",
+      "prompt": "“亡羊补牢”告诉我们什么道理？",
+      "options": [
+        {
+          "id": "A",
+          "label": "出了问题后及时补救"
+        },
+        {
+          "id": "B",
+          "label": "遇到问题就放弃"
+        },
+        {
+          "id": "C",
+          "label": "做事一定不能犯错"
+        },
+        {
+          "id": "D",
+          "label": "只要等待就会成功"
+        }
+      ],
+      "answer": {
+        "value": "出了问题后及时补救",
+        "optionId": "A"
+      },
+      "explanation": "羊丢了以后修补羊圈，还不算晚，说明出问题后及时补救。",
+      "hints": [
+        "想想丢羊后应该做什么。",
+        "及时修好羊圈还能防止再丢。"
+      ],
+      "tags": [
+        "word",
+        "idiom-meaning",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-024",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "idiom-meaning",
+      "prompt": "“掩耳盗铃”比喻什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "自己欺骗自己"
+        },
+        {
+          "id": "B",
+          "label": "诚实地承认错误"
+        },
+        {
+          "id": "C",
+          "label": "听见铃声马上出发"
+        },
+        {
+          "id": "D",
+          "label": "认真倾听别人的意见"
+        }
+      ],
+      "answer": {
+        "value": "自己欺骗自己",
+        "optionId": "A"
+      },
+      "explanation": "捂住自己的耳朵偷铃铛，以为别人也听不见，比喻自欺欺人。",
+      "hints": [
+        "捂住耳朵并不能让铃声消失。",
+        "想想这个办法骗得了谁。"
+      ],
+      "tags": [
+        "word",
+        "idiom-meaning",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-025",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "idiom-meaning",
+      "prompt": "“守株待兔”比喻什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "不主动努力，侥幸等待意外收获"
+        },
+        {
+          "id": "B",
+          "label": "每天坚持练习本领"
+        },
+        {
+          "id": "C",
+          "label": "主动寻找解决办法"
+        },
+        {
+          "id": "D",
+          "label": "帮助别人照看庄稼"
+        }
+      ],
+      "answer": {
+        "value": "不主动努力，侥幸等待意外收获",
+        "optionId": "A"
+      },
+      "explanation": "守着树桩等待兔子撞来，比喻不主动努力、只想侥幸得到。",
+      "hints": [
+        "想想农夫为什么不再耕田。",
+        "兔子不会天天自己撞到树桩上。"
+      ],
+      "tags": [
+        "word",
+        "idiom-meaning",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-026",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "idiom-meaning",
+      "prompt": "“刻舟求剑”说明做事不能怎样？",
+      "options": [
+        {
+          "id": "A",
+          "label": "不看情况变化，死守旧办法"
+        },
+        {
+          "id": "B",
+          "label": "认真观察周围环境"
+        },
+        {
+          "id": "C",
+          "label": "根据情况及时改变办法"
+        },
+        {
+          "id": "D",
+          "label": "先想清楚再采取行动"
+        }
+      ],
+      "answer": {
+        "value": "不看情况变化，死守旧办法",
+        "optionId": "A"
+      },
+      "explanation": "船已经移动，剑却还按原来的船的位置找，说明不能不顾变化。",
+      "hints": [
+        "想想船和剑的位置还会一样吗？",
+        "事情变了，办法也要调整。"
+      ],
+      "tags": [
+        "word",
+        "idiom-meaning",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-027",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "idiom-meaning",
+      "prompt": "“胸有成竹”常用来形容什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "做事之前已经有把握"
+        },
+        {
+          "id": "B",
+          "label": "遇事不知所措"
+        },
+        {
+          "id": "C",
+          "label": "做事从不计划"
+        },
+        {
+          "id": "D",
+          "label": "喜欢画竹子的人"
+        }
+      ],
+      "answer": {
+        "value": "做事之前已经有把握",
+        "optionId": "A"
+      },
+      "explanation": "“胸有成竹”比喻做事之前已有成熟的想法和把握。",
+      "hints": [
+        "想想画竹子前已经想好样子的情形。",
+        "这个成语表示心里有数。"
+      ],
+      "tags": [
+        "word",
+        "idiom-meaning",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-028",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "idiom-meaning",
+      "prompt": "“画龙点睛”比喻什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "在关键处加上一笔，使内容更精彩"
+        },
+        {
+          "id": "B",
+          "label": "把事情越做越复杂"
+        },
+        {
+          "id": "C",
+          "label": "只做表面不看重点"
+        },
+        {
+          "id": "D",
+          "label": "遇到困难就停止"
+        }
+      ],
+      "answer": {
+        "value": "在关键处加上一笔，使内容更精彩",
+        "optionId": "A"
+      },
+      "explanation": "“画龙点睛”比喻在关键处用一两句话点明要旨，使内容生动有力。",
+      "hints": [
+        "想想最后点上眼睛后龙有什么变化。",
+        "关键的一笔让整体更精彩。"
+      ],
+      "tags": [
+        "word",
+        "idiom-meaning",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-029",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "idiom-meaning",
+      "prompt": "“滥竽充数”比喻什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "没有真本领却混在行家中凑数"
+        },
+        {
+          "id": "B",
+          "label": "认真练习并提高本领"
+        },
+        {
+          "id": "C",
+          "label": "人数太少需要补充"
+        },
+        {
+          "id": "D",
+          "label": "大家一起演奏得很好"
+        }
+      ],
+      "answer": {
+        "value": "没有真本领却混在行家中凑数",
+        "optionId": "A"
+      },
+      "explanation": "不会吹竽的人混在乐队里凑数，比喻没有真本领却冒充。",
+      "hints": [
+        "想想不会吹竽的人怎样蒙混过关。",
+        "关键是没有真本领。"
+      ],
+      "tags": [
+        "word",
+        "idiom-meaning",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-030",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "idiom-meaning",
+      "prompt": "“杯弓蛇影”比喻什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "因疑神疑鬼而自相惊扰"
+        },
+        {
+          "id": "B",
+          "label": "看到真正的蛇马上逃跑"
+        },
+        {
+          "id": "C",
+          "label": "做事认真仔细"
+        },
+        {
+          "id": "D",
+          "label": "遇到困难勇敢面对"
+        }
+      ],
+      "answer": {
+        "value": "因疑神疑鬼而自相惊扰",
+        "optionId": "A"
+      },
+      "explanation": "把杯中弓影误认为蛇，比喻疑神疑鬼、自相惊扰。",
+      "hints": [
+        "杯子里出现的影子不是真蛇。",
+        "是自己被想象吓到了。"
+      ],
+      "tags": [
+        "word",
+        "idiom-meaning",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-031",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "synonym",
+      "prompt": "“欣赏”的近义词是哪一个？",
+      "options": [
+        {
+          "id": "A",
+          "label": "观赏"
+        },
+        {
+          "id": "B",
+          "label": "破坏"
+        },
+        {
+          "id": "C",
+          "label": "忽略"
+        },
+        {
+          "id": "D",
+          "label": "拒绝"
+        }
+      ],
+      "answer": {
+        "value": "观赏",
+        "optionId": "A"
+      },
+      "explanation": "“欣赏”和“观赏”都有观看并感受美好的意思。",
+      "hints": [
+        "想想参观美景时会做什么。",
+        "不是毁坏或不看。"
+      ],
+      "tags": [
+        "word",
+        "synonym",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-032",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "synonym",
+      "prompt": "“突然”的近义词是哪一个？",
+      "options": [
+        {
+          "id": "A",
+          "label": "忽然"
+        },
+        {
+          "id": "B",
+          "label": "慢慢"
+        },
+        {
+          "id": "C",
+          "label": "一直"
+        },
+        {
+          "id": "D",
+          "label": "经常"
+        }
+      ],
+      "answer": {
+        "value": "忽然",
+        "optionId": "A"
+      },
+      "explanation": "“突然”和“忽然”都表示事情发生得很快、出乎意料。",
+      "hints": [
+        "想想意想不到地发生。",
+        "它不是慢慢发生。"
+      ],
+      "tags": [
+        "word",
+        "synonym",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-033",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "synonym",
+      "prompt": "“继续”的意思最接近哪一个？",
+      "options": [
+        {
+          "id": "A",
+          "label": "接着"
+        },
+        {
+          "id": "B",
+          "label": "停止"
+        },
+        {
+          "id": "C",
+          "label": "放弃"
+        },
+        {
+          "id": "D",
+          "label": "离开"
+        }
+      ],
+      "answer": {
+        "value": "接着",
+        "optionId": "A"
+      },
+      "explanation": "“继续”表示接着做下去。",
+      "hints": [
+        "想想中途没有停下来。",
+        "选择表示接下去的词。"
+      ],
+      "tags": [
+        "word",
+        "synonym",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-034",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "synonym",
+      "prompt": "“仍然”的近义词是哪一个？",
+      "options": [
+        {
+          "id": "A",
+          "label": "依然"
+        },
+        {
+          "id": "B",
+          "label": "立刻"
+        },
+        {
+          "id": "C",
+          "label": "忽然"
+        },
+        {
+          "id": "D",
+          "label": "从未"
+        }
+      ],
+      "answer": {
+        "value": "依然",
+        "optionId": "A"
+      },
+      "explanation": "“仍然”和“依然”都表示情况保持不变。",
+      "hints": [
+        "想想事情没有发生变化。",
+        "它表示到现在还是这样。"
+      ],
+      "tags": [
+        "word",
+        "synonym",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-035",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "synonym",
+      "prompt": "“镇静”的近义词是哪一个？",
+      "options": [
+        {
+          "id": "A",
+          "label": "镇定"
+        },
+        {
+          "id": "B",
+          "label": "慌张"
+        },
+        {
+          "id": "C",
+          "label": "急躁"
+        },
+        {
+          "id": "D",
+          "label": "惊讶"
+        }
+      ],
+      "answer": {
+        "value": "镇定",
+        "optionId": "A"
+      },
+      "explanation": "“镇静”和“镇定”都表示遇事不慌乱。",
+      "hints": [
+        "想想遇到突发情况仍不慌。",
+        "它和慌张意思相反。"
+      ],
+      "tags": [
+        "word",
+        "synonym",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-036",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "杜甫《绝句》中，“两个黄鹂鸣翠柳”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "一行白鹭上青天"
+        },
+        {
+          "id": "B",
+          "label": "窗含西岭千秋雪"
+        },
+        {
+          "id": "C",
+          "label": "门泊东吴万里船"
+        },
+        {
+          "id": "D",
+          "label": "迟日江山丽"
+        }
+      ],
+      "answer": {
+        "value": "一行白鹭上青天",
+        "optionId": "A"
+      },
+      "explanation": "《绝句》写道：“两个黄鹂鸣翠柳，一行白鹭上青天。”",
+      "hints": [
+        "想想天空中成行飞过的白鹭。",
+        "这一句写白鹭飞上蓝天。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-037",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "李白《望天门山》中，“天门中断楚江开”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "碧水东流至此回"
+        },
+        {
+          "id": "B",
+          "label": "两岸青山相对出"
+        },
+        {
+          "id": "C",
+          "label": "孤帆一片日边来"
+        },
+        {
+          "id": "D",
+          "label": "轻舟已过万重山"
+        }
+      ],
+      "answer": {
+        "value": "碧水东流至此回",
+        "optionId": "A"
+      },
+      "explanation": "《望天门山》开头两句是“天门中断楚江开，碧水东流至此回”。",
+      "hints": [
+        "想想江水向东流到这里的样子。",
+        "句中写到碧水回转。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-038",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "苏轼《饮湖上初晴后雨》中，“欲把西湖比西子”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "淡妆浓抹总相宜"
+        },
+        {
+          "id": "B",
+          "label": "水光潋滟晴方好"
+        },
+        {
+          "id": "C",
+          "label": "山色空蒙雨亦奇"
+        },
+        {
+          "id": "D",
+          "label": "接天莲叶无穷碧"
+        }
+      ],
+      "answer": {
+        "value": "淡妆浓抹总相宜",
+        "optionId": "A"
+      },
+      "explanation": "诗句是“欲把西湖比西子，淡妆浓抹总相宜”。",
+      "hints": [
+        "诗人把西湖比作一位美人。",
+        "这一句说怎样打扮都很合适。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-039",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "杜牧《山行》中，“停车坐爱枫林晚”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "霜叶红于二月花"
+        },
+        {
+          "id": "B",
+          "label": "远上寒山石径斜"
+        },
+        {
+          "id": "C",
+          "label": "白云生处有人家"
+        },
+        {
+          "id": "D",
+          "label": "一年好景君须记"
+        }
+      ],
+      "answer": {
+        "value": "霜叶红于二月花",
+        "optionId": "A"
+      },
+      "explanation": "《山行》写道：“停车坐爱枫林晚，霜叶红于二月花。”",
+      "hints": [
+        "想想秋天枫叶的颜色。",
+        "这一句把霜叶和春花作比较。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-040",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "苏轼《赠刘景文》中，“荷尽已无擎雨盖”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "菊残犹有傲霜枝"
+        },
+        {
+          "id": "B",
+          "label": "一年好景君须记"
+        },
+        {
+          "id": "C",
+          "label": "最是橙黄橘绿时"
+        },
+        {
+          "id": "D",
+          "label": "春风花草香"
+        }
+      ],
+      "answer": {
+        "value": "菊残犹有傲霜枝",
+        "optionId": "A"
+      },
+      "explanation": "诗句是“荷尽已无擎雨盖，菊残犹有傲霜枝”。",
+      "hints": [
+        "想想荷花凋谢后，菊花还怎样挺立。",
+        "这一句写菊枝不怕霜。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-041",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "叶绍翁《夜书所见》中，“知有儿童挑促织”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "夜深篱落一灯明"
+        },
+        {
+          "id": "B",
+          "label": "萧萧梧叶送寒声"
+        },
+        {
+          "id": "C",
+          "label": "江上秋风动客情"
+        },
+        {
+          "id": "D",
+          "label": "儿童散学归来早"
+        }
+      ],
+      "answer": {
+        "value": "夜深篱落一灯明",
+        "optionId": "A"
+      },
+      "explanation": "《夜书所见》后两句是“知有儿童挑促织，夜深篱落一灯明”。",
+      "hints": [
+        "想想夜深时篱笆旁看见了什么。",
+        "句子写到一盏灯亮着。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-042",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "王维《九月九日忆山东兄弟》中，“独在异乡为异客”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "每逢佳节倍思亲"
+        },
+        {
+          "id": "B",
+          "label": "遥知兄弟登高处"
+        },
+        {
+          "id": "C",
+          "label": "遍插茱萸少一人"
+        },
+        {
+          "id": "D",
+          "label": "举头望明月"
+        }
+      ],
+      "answer": {
+        "value": "每逢佳节倍思亲",
+        "optionId": "A"
+      },
+      "explanation": "诗句是“独在异乡为异客，每逢佳节倍思亲”。",
+      "hints": [
+        "想想节日时诗人最思念谁。",
+        "这一句写逢佳节更加思念亲人。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-043",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "李白《早发白帝城》中，“两岸猿声啼不住”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "轻舟已过万重山"
+        },
+        {
+          "id": "B",
+          "label": "朝辞白帝彩云间"
+        },
+        {
+          "id": "C",
+          "label": "千里江陵一日还"
+        },
+        {
+          "id": "D",
+          "label": "孤帆远影碧空尽"
+        }
+      ],
+      "answer": {
+        "value": "轻舟已过万重山",
+        "optionId": "A"
+      },
+      "explanation": "《早发白帝城》写道：“两岸猿声啼不住，轻舟已过万重山。”",
+      "hints": [
+        "想想船行得快不快。",
+        "这一句写小船已经越过许多山。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-044",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "李白《望庐山瀑布》中，“日照香炉生紫烟”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "遥看瀑布挂前川"
+        },
+        {
+          "id": "B",
+          "label": "飞流直下三千尺"
+        },
+        {
+          "id": "C",
+          "label": "疑是银河落九天"
+        },
+        {
+          "id": "D",
+          "label": "白日依山尽"
+        }
+      ],
+      "answer": {
+        "value": "遥看瀑布挂前川",
+        "optionId": "A"
+      },
+      "explanation": "《望庐山瀑布》前两句是“日照香炉生紫烟，遥看瀑布挂前川”。",
+      "hints": [
+        "想想远远看见瀑布挂在哪里。",
+        "这一句写远望瀑布。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-045",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "贺知章《咏柳》中，“不知细叶谁裁出”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "二月春风似剪刀"
+        },
+        {
+          "id": "B",
+          "label": "碧玉妆成一树高"
+        },
+        {
+          "id": "C",
+          "label": "万条垂下绿丝绦"
+        },
+        {
+          "id": "D",
+          "label": "春风送暖入屠苏"
+        }
+      ],
+      "answer": {
+        "value": "二月春风似剪刀",
+        "optionId": "A"
+      },
+      "explanation": "诗句是“不知细叶谁裁出，二月春风似剪刀”。",
+      "hints": [
+        "诗人把春风比作什么工具？",
+        "这一句把春风比作剪刀。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-046",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "杨万里《小池》中，“泉眼无声惜细流”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "树阴照水爱晴柔"
+        },
+        {
+          "id": "B",
+          "label": "小荷才露尖尖角"
+        },
+        {
+          "id": "C",
+          "label": "早有蜻蜓立上头"
+        },
+        {
+          "id": "D",
+          "label": "接天莲叶无穷碧"
+        }
+      ],
+      "answer": {
+        "value": "树阴照水爱晴柔",
+        "optionId": "A"
+      },
+      "explanation": "《小池》开头两句是“泉眼无声惜细流，树阴照水爱晴柔”。",
+      "hints": [
+        "想想树荫映在水面上的样子。",
+        "这一句写树阴映水。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-047",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "李白《赠汪伦》中，“李白乘舟将欲行”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "忽闻岸上踏歌声"
+        },
+        {
+          "id": "B",
+          "label": "桃花潭水深千尺"
+        },
+        {
+          "id": "C",
+          "label": "不及汪伦送我情"
+        },
+        {
+          "id": "D",
+          "label": "孤帆远影碧空尽"
+        }
+      ],
+      "answer": {
+        "value": "忽闻岸上踏歌声",
+        "optionId": "A"
+      },
+      "explanation": "诗句是“李白乘舟将欲行，忽闻岸上踏歌声”。",
+      "hints": [
+        "想想诗人离开时听见什么声音。",
+        "这一句写岸上有人踏歌送行。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-048",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "王安石《元日》中，“爆竹声中一岁除”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "春风送暖入屠苏"
+        },
+        {
+          "id": "B",
+          "label": "千门万户曈曈日"
+        },
+        {
+          "id": "C",
+          "label": "总把新桃换旧符"
+        },
+        {
+          "id": "D",
+          "label": "春来江水绿如蓝"
+        }
+      ],
+      "answer": {
+        "value": "春风送暖入屠苏",
+        "optionId": "A"
+      },
+      "explanation": "《元日》写道：“爆竹声中一岁除，春风送暖入屠苏。”",
+      "hints": [
+        "想想新年时春风带来的暖意。",
+        "句中提到屠苏酒。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-049",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "李绅《悯农》（春种一粒粟）中，“春种一粒粟”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "秋收万颗子"
+        },
+        {
+          "id": "B",
+          "label": "四海无闲田"
+        },
+        {
+          "id": "C",
+          "label": "农夫犹饿死"
+        },
+        {
+          "id": "D",
+          "label": "汗滴禾下土"
+        }
+      ],
+      "answer": {
+        "value": "秋收万颗子",
+        "optionId": "A"
+      },
+      "explanation": "诗句是“春种一粒粟，秋收万颗子”。",
+      "hints": [
+        "想想春天播种，秋天会怎样。",
+        "这一句写秋天收获。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn3x-extra-050",
+      "subject": "chinese",
+      "grade": 3,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "杜甫《绝句》（迟日江山丽）中，“泥融飞燕子”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "沙暖睡鸳鸯"
+        },
+        {
+          "id": "B",
+          "label": "春风花草香"
+        },
+        {
+          "id": "C",
+          "label": "两个黄鹂鸣翠柳"
+        },
+        {
+          "id": "D",
+          "label": "一行白鹭上青天"
+        }
+      ],
+      "answer": {
+        "value": "沙暖睡鸳鸯",
+        "optionId": "A"
+      },
+      "explanation": "诗句是“泥融飞燕子，沙暖睡鸳鸯”。",
+      "hints": [
+        "想想暖和的沙滩上有什么鸟。",
+        "这一句写鸳鸯睡在暖沙上。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
     }
   ]
 }

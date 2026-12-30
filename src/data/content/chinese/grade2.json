@@ -1607,6 +1607,1031 @@
         "poem",
         "poem-meaning"
       ]
+    },
+    {
+      "id": "cn2-extra-001",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "pinyin",
+      "skill": "pinyin-polyphone",
+      "prompt": "“校长” 的“长”读什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "zhǎng"
+        },
+        {
+          "id": "B",
+          "label": "cháng"
+        },
+        {
+          "id": "C",
+          "label": "zhàng"
+        },
+        {
+          "id": "D",
+          "label": "chǎng"
+        }
+      ],
+      "answer": {
+        "value": "zhǎng",
+        "optionId": "A"
+      },
+      "explanation": "“校长”指学校的负责人，“长”读 zhǎng。",
+      "hints": [
+        "联系“生长”的读音。",
+        "这里不是表示长度。"
+      ],
+      "tags": [
+        "pinyin",
+        "pinyin-polyphone",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-002",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "pinyin",
+      "skill": "pinyin-polyphone",
+      "prompt": "“长度” 的“长”读什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "cháng"
+        },
+        {
+          "id": "B",
+          "label": "zhǎng"
+        },
+        {
+          "id": "C",
+          "label": "zhàng"
+        },
+        {
+          "id": "D",
+          "label": "chǎng"
+        }
+      ],
+      "answer": {
+        "value": "cháng",
+        "optionId": "A"
+      },
+      "explanation": "“长度”表示长短，“长”读 cháng。",
+      "hints": [
+        "想一想“长短”这个词。",
+        "这里表示长度。"
+      ],
+      "tags": [
+        "pinyin",
+        "pinyin-polyphone",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-003",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "pinyin",
+      "skill": "pinyin-polyphone",
+      "prompt": "“高兴” 的“兴”读什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "xìng"
+        },
+        {
+          "id": "B",
+          "label": "xīng"
+        },
+        {
+          "id": "C",
+          "label": "xíng"
+        },
+        {
+          "id": "D",
+          "label": "xǐng"
+        }
+      ],
+      "answer": {
+        "value": "xìng",
+        "optionId": "A"
+      },
+      "explanation": "“高兴”表示心情愉快，“兴”读 xìng。",
+      "hints": [
+        "这个词表示心情愉快。",
+        "这里读第四声。"
+      ],
+      "tags": [
+        "pinyin",
+        "pinyin-polyphone",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-004",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "pinyin",
+      "skill": "pinyin-polyphone",
+      "prompt": "“音乐” 的“乐”读什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "yuè"
+        },
+        {
+          "id": "B",
+          "label": "lè"
+        },
+        {
+          "id": "C",
+          "label": "yào"
+        },
+        {
+          "id": "D",
+          "label": "lě"
+        }
+      ],
+      "answer": {
+        "value": "yuè",
+        "optionId": "A"
+      },
+      "explanation": "“音乐”中的“乐”读 yuè。",
+      "hints": [
+        "这个词和歌曲有关。",
+        "读第四声。"
+      ],
+      "tags": [
+        "pinyin",
+        "pinyin-polyphone",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-005",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "pinyin",
+      "skill": "pinyin-polyphone",
+      "prompt": "“朝阳” 的“朝”读什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "zhāo"
+        },
+        {
+          "id": "B",
+          "label": "cháo"
+        },
+        {
+          "id": "C",
+          "label": "zhǎo"
+        },
+        {
+          "id": "D",
+          "label": "zhào"
+        }
+      ],
+      "answer": {
+        "value": "zhāo",
+        "optionId": "A"
+      },
+      "explanation": "“朝阳”指早晨的太阳，“朝”读 zhāo。",
+      "hints": [
+        "想想太阳升起的时间。",
+        "读第一声。"
+      ],
+      "tags": [
+        "pinyin",
+        "pinyin-polyphone",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-006",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "character",
+      "skill": "character-radical",
+      "prompt": "“海”字的偏旁是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "氵（三点水）"
+        },
+        {
+          "id": "B",
+          "label": "亻（单人旁）"
+        },
+        {
+          "id": "C",
+          "label": "扌（提手旁）"
+        },
+        {
+          "id": "D",
+          "label": "艹（草字头）"
+        }
+      ],
+      "answer": {
+        "value": "氵（三点水）",
+        "optionId": "A"
+      },
+      "explanation": "“海”与水有关，偏旁是三点水。",
+      "hints": [
+        "想想海水属于哪一类。",
+        "它在字的左边。"
+      ],
+      "tags": [
+        "character",
+        "character-radical",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-007",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "character",
+      "skill": "character-structure",
+      "prompt": "“明”字由哪两个部分组成？",
+      "options": [
+        {
+          "id": "A",
+          "label": "日和月"
+        },
+        {
+          "id": "B",
+          "label": "木和目"
+        },
+        {
+          "id": "C",
+          "label": "口和月"
+        },
+        {
+          "id": "D",
+          "label": "日和目"
+        }
+      ],
+      "answer": {
+        "value": "日和月",
+        "optionId": "A"
+      },
+      "explanation": "“明”由“日”和“月”组成。",
+      "hints": [
+        "想想太阳和月亮都能带来什么。",
+        "两个部分都是常见的字。"
+      ],
+      "tags": [
+        "character",
+        "character-structure",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-008",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "character",
+      "skill": "character-structure",
+      "prompt": "“森”字里面有几个“木”？",
+      "options": [
+        {
+          "id": "A",
+          "label": "三个"
+        },
+        {
+          "id": "B",
+          "label": "一个"
+        },
+        {
+          "id": "C",
+          "label": "两个"
+        },
+        {
+          "id": "D",
+          "label": "四个"
+        }
+      ],
+      "answer": {
+        "value": "三个",
+        "optionId": "A"
+      },
+      "explanation": "“森”由三个“木”组成。",
+      "hints": [
+        "看看这个字的上下排列。",
+        "比“林”多一个木。"
+      ],
+      "tags": [
+        "character",
+        "character-structure",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-009",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "character",
+      "skill": "character-radical",
+      "prompt": "“捉”字的偏旁是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "扌（提手旁）"
+        },
+        {
+          "id": "B",
+          "label": "氵（三点水）"
+        },
+        {
+          "id": "C",
+          "label": "口（口字旁）"
+        },
+        {
+          "id": "D",
+          "label": "木（木字旁）"
+        }
+      ],
+      "answer": {
+        "value": "扌（提手旁）",
+        "optionId": "A"
+      },
+      "explanation": "“捉”要用手做动作，所以偏旁是提手旁。",
+      "hints": [
+        "想想“捉”需要用身体的哪一部分。",
+        "偏旁在字的左边。"
+      ],
+      "tags": [
+        "character",
+        "character-radical",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-010",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "character",
+      "skill": "character-meaning",
+      "prompt": "“休”字像什么情景？",
+      "options": [
+        {
+          "id": "A",
+          "label": "人靠着树休息"
+        },
+        {
+          "id": "B",
+          "label": "人站在水边"
+        },
+        {
+          "id": "C",
+          "label": "两个人说话"
+        },
+        {
+          "id": "D",
+          "label": "树上长出果实"
+        }
+      ],
+      "answer": {
+        "value": "人靠着树休息",
+        "optionId": "A"
+      },
+      "explanation": "“休”由“人”和“木”组成，像人靠树休息。",
+      "hints": [
+        "看看字的左边和右边。",
+        "它和休息的意思有关。"
+      ],
+      "tags": [
+        "character",
+        "character-meaning",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-011",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "synonym",
+      "prompt": "“高兴”的近义词是哪一个？",
+      "options": [
+        {
+          "id": "A",
+          "label": "开心"
+        },
+        {
+          "id": "B",
+          "label": "难过"
+        },
+        {
+          "id": "C",
+          "label": "生气"
+        },
+        {
+          "id": "D",
+          "label": "害怕"
+        }
+      ],
+      "answer": {
+        "value": "开心",
+        "optionId": "A"
+      },
+      "explanation": "“高兴”和“开心”都表示心情愉快。",
+      "hints": [
+        "想想收到礼物时的心情。",
+        "不是不开心的情绪。"
+      ],
+      "tags": [
+        "word",
+        "synonym",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-012",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "antonym",
+      "prompt": "“安静”的反义词是哪一个？",
+      "options": [
+        {
+          "id": "A",
+          "label": "热闹"
+        },
+        {
+          "id": "B",
+          "label": "平静"
+        },
+        {
+          "id": "C",
+          "label": "宁静"
+        },
+        {
+          "id": "D",
+          "label": "清静"
+        }
+      ],
+      "answer": {
+        "value": "热闹",
+        "optionId": "A"
+      },
+      "explanation": "“安静”与“热闹”意思相反。",
+      "hints": [
+        "想想人声很多的地方。",
+        "选择与安静相反的词。"
+      ],
+      "tags": [
+        "word",
+        "antonym",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-013",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "measure-word",
+      "prompt": "“一（ ）小树”中，哪个量词最合适？",
+      "options": [
+        {
+          "id": "A",
+          "label": "棵"
+        },
+        {
+          "id": "B",
+          "label": "条"
+        },
+        {
+          "id": "C",
+          "label": "匹"
+        },
+        {
+          "id": "D",
+          "label": "把"
+        }
+      ],
+      "answer": {
+        "value": "棵",
+        "optionId": "A"
+      },
+      "explanation": "树通常用量词“棵”。",
+      "hints": [
+        "想想“一棵树”的说法。",
+        "它不是动物或细长物品。"
+      ],
+      "tags": [
+        "word",
+        "measure-word",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-014",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "synonym",
+      "prompt": "“立刻”的意思最接近哪一个？",
+      "options": [
+        {
+          "id": "A",
+          "label": "马上"
+        },
+        {
+          "id": "B",
+          "label": "很久以后"
+        },
+        {
+          "id": "C",
+          "label": "慢慢地"
+        },
+        {
+          "id": "D",
+          "label": "偶尔"
+        }
+      ],
+      "answer": {
+        "value": "马上",
+        "optionId": "A"
+      },
+      "explanation": "“立刻”表示马上、立即。",
+      "hints": [
+        "想想听到铃声后马上行动。",
+        "它表示时间很快。"
+      ],
+      "tags": [
+        "word",
+        "synonym",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-015",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "collocation",
+      "prompt": "下面哪个词语搭配最恰当？",
+      "options": [
+        {
+          "id": "A",
+          "label": "听见声音"
+        },
+        {
+          "id": "B",
+          "label": "穿见声音"
+        },
+        {
+          "id": "C",
+          "label": "吃见声音"
+        },
+        {
+          "id": "D",
+          "label": "画见声音"
+        }
+      ],
+      "answer": {
+        "value": "听见声音",
+        "optionId": "A"
+      },
+      "explanation": "“听见声音”是恰当的动词搭配。",
+      "hints": [
+        "声音要用耳朵感受。",
+        "想想耳朵能做什么。"
+      ],
+      "tags": [
+        "word",
+        "collocation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-016",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "antonym",
+      "prompt": "“开始”的反义词是哪一个？",
+      "options": [
+        {
+          "id": "A",
+          "label": "结束"
+        },
+        {
+          "id": "B",
+          "label": "出发"
+        },
+        {
+          "id": "C",
+          "label": "准备"
+        },
+        {
+          "id": "D",
+          "label": "进行"
+        }
+      ],
+      "answer": {
+        "value": "结束",
+        "optionId": "A"
+      },
+      "explanation": "“开始”与“结束”意思相反。",
+      "hints": [
+        "想想一件事情的开头和结尾。",
+        "选择表示结尾的词。"
+      ],
+      "tags": [
+        "word",
+        "antonym",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-017",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "word",
+      "skill": "synonym",
+      "prompt": "“温暖”的近义词是哪一个？",
+      "options": [
+        {
+          "id": "A",
+          "label": "暖和"
+        },
+        {
+          "id": "B",
+          "label": "寒冷"
+        },
+        {
+          "id": "C",
+          "label": "潮湿"
+        },
+        {
+          "id": "D",
+          "label": "明亮"
+        }
+      ],
+      "answer": {
+        "value": "暖和",
+        "optionId": "A"
+      },
+      "explanation": "“温暖”和“暖和”都表示不冷、让人舒服。",
+      "hints": [
+        "想想春天晒太阳的感觉。",
+        "它不是天气很冷。"
+      ],
+      "tags": [
+        "word",
+        "synonym",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-018",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "《静夜思》中，“举头望明月”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "低头思故乡"
+        },
+        {
+          "id": "B",
+          "label": "疑是地上霜"
+        },
+        {
+          "id": "C",
+          "label": "床前明月光"
+        },
+        {
+          "id": "D",
+          "label": "白日依山尽"
+        }
+      ],
+      "answer": {
+        "value": "低头思故乡",
+        "optionId": "A"
+      },
+      "explanation": "《静夜思》的后两句是“举头望明月，低头思故乡”。",
+      "hints": [
+        "想想诗人望月时想起了什么。",
+        "这一句表达思念家乡。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-019",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "《春晓》中，“春眠不觉晓”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "处处闻啼鸟"
+        },
+        {
+          "id": "B",
+          "label": "夜来风雨声"
+        },
+        {
+          "id": "C",
+          "label": "花落知多少"
+        },
+        {
+          "id": "D",
+          "label": "举头望明月"
+        }
+      ],
+      "answer": {
+        "value": "处处闻啼鸟",
+        "optionId": "A"
+      },
+      "explanation": "《春晓》开头两句是“春眠不觉晓，处处闻啼鸟”。",
+      "hints": [
+        "想想春天早晨能听到什么。",
+        "这一句写鸟叫声。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-020",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "《咏鹅》中，“白毛浮绿水”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "红掌拨清波"
+        },
+        {
+          "id": "B",
+          "label": "曲项向天歌"
+        },
+        {
+          "id": "C",
+          "label": "鹅鹅鹅"
+        },
+        {
+          "id": "D",
+          "label": "春风花草香"
+        }
+      ],
+      "answer": {
+        "value": "红掌拨清波",
+        "optionId": "A"
+      },
+      "explanation": "《咏鹅》写道：“白毛浮绿水，红掌拨清波。”",
+      "hints": [
+        "想想鹅的红脚掌在水里做什么。",
+        "句中有“红掌”和“清波”。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-021",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "《悯农》中，“锄禾日当午”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "汗滴禾下土"
+        },
+        {
+          "id": "B",
+          "label": "谁知盘中餐"
+        },
+        {
+          "id": "C",
+          "label": "春种一粒粟"
+        },
+        {
+          "id": "D",
+          "label": "粒粒皆辛苦"
+        }
+      ],
+      "answer": {
+        "value": "汗滴禾下土",
+        "optionId": "A"
+      },
+      "explanation": "《悯农》第一首写道：“锄禾日当午，汗滴禾下土。”",
+      "hints": [
+        "想想农民劳动时会怎样。",
+        "这一句写汗水落在田地里。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-022",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "《赋得古原草送别》中，“野火烧不尽”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "春风吹又生"
+        },
+        {
+          "id": "B",
+          "label": "远芳侵古道"
+        },
+        {
+          "id": "C",
+          "label": "一岁一枯荣"
+        },
+        {
+          "id": "D",
+          "label": "晴翠接荒城"
+        }
+      ],
+      "answer": {
+        "value": "春风吹又生",
+        "optionId": "A"
+      },
+      "explanation": "诗句是“野火烧不尽，春风吹又生”。",
+      "hints": [
+        "想想春天到来后草会怎样。",
+        "小草又长出来了。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-023",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "《小池》中，“小荷才露尖尖角”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "早有蜻蜓立上头"
+        },
+        {
+          "id": "B",
+          "label": "泉眼无声惜细流"
+        },
+        {
+          "id": "C",
+          "label": "树阴照水爱晴柔"
+        },
+        {
+          "id": "D",
+          "label": "接天莲叶无穷碧"
+        }
+      ],
+      "answer": {
+        "value": "早有蜻蜓立上头",
+        "optionId": "A"
+      },
+      "explanation": "《小池》写道：“小荷才露尖尖角，早有蜻蜓立上头。”",
+      "hints": [
+        "想想蜻蜓停在荷叶的哪里。",
+        "这一句写蜻蜓停在荷尖上。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-024",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "《望庐山瀑布》中，“飞流直下三千尺”的下一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "疑是银河落九天"
+        },
+        {
+          "id": "B",
+          "label": "日照香炉生紫烟"
+        },
+        {
+          "id": "C",
+          "label": "遥看瀑布挂前川"
+        },
+        {
+          "id": "D",
+          "label": "两岸猿声啼不住"
+        }
+      ],
+      "answer": {
+        "value": "疑是银河落九天",
+        "optionId": "A"
+      },
+      "explanation": "诗句是“飞流直下三千尺，疑是银河落九天”。",
+      "hints": [
+        "想想诗人把瀑布比作什么。",
+        "句子里有“银河”。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
+    },
+    {
+      "id": "cn2-extra-025",
+      "subject": "chinese",
+      "grade": 2,
+      "difficulty": 2,
+      "kind": "poem",
+      "skill": "poem-recitation",
+      "prompt": "《山行》中，“霜叶红于二月花”的上一句是什么？",
+      "options": [
+        {
+          "id": "A",
+          "label": "停车坐爱枫林晚"
+        },
+        {
+          "id": "B",
+          "label": "远上寒山石径斜"
+        },
+        {
+          "id": "C",
+          "label": "白云生处有人家"
+        },
+        {
+          "id": "D",
+          "label": "一年好景君须记"
+        }
+      ],
+      "answer": {
+        "value": "停车坐爱枫林晚",
+        "optionId": "A"
+      },
+      "explanation": "《山行》后两句是“停车坐爱枫林晚，霜叶红于二月花”。",
+      "hints": [
+        "想想诗人为什么停下车。",
+        "诗人喜爱傍晚的枫林。"
+      ],
+      "tags": [
+        "poem",
+        "poem-recitation",
+        "extra-question"
+      ]
     }
   ]
 }

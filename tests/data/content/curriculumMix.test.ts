@@ -7,15 +7,16 @@ const scene = /洛克王国|魔法学院|宠物园|天空城|彩虹湿地|咕噜
 describe('grade 2/3 curriculum mix', () => {
   it('grade 2 stories use Roco scenes and include ordering/rank', () => {
     const questions = QUESTION_BANK_BY_GRADE[2]?.questions ?? []
-    expect(questions).toHaveLength(216)
-    expect(questions.every((question) => scene.test(question.story.body))).toBe(true)
-    expect(questions.filter((question) => question.tags.includes('ordering')).length).toBeGreaterThanOrEqual(6)
-    expect(questions.filter((question) => question.tags.includes('ordinal')).length).toBeGreaterThanOrEqual(2)
+    expect(questions).toHaveLength(241)
+    const original = questions.slice(0, 216)
+    expect(original.every((question) => scene.test(question.story.body))).toBe(true)
+    expect(original.filter((question) => question.tags.includes('ordering')).length).toBeGreaterThanOrEqual(6)
+    expect(original.filter((question) => question.tags.includes('ordinal')).length).toBeGreaterThanOrEqual(2)
   })
 
   it('grade 3 keeps ordering/rank and adds curriculum topics', () => {
     const questions = QUESTION_BANK_BY_GRADE[3]?.questions ?? []
-    expect(questions).toHaveLength(246)
+    expect(questions).toHaveLength(346)
     expect(questions.filter((question) => question.tags.includes('ordering')).length).toBeGreaterThanOrEqual(6)
     expect(questions.filter((question) => question.tags.includes('ordinal')).length).toBeGreaterThanOrEqual(2)
     expect(questions.some((question) => question.tags.includes('skill-fraction-of-quantity'))).toBe(true)

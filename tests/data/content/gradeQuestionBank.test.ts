@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 
 import { QUESTION_BANK } from '@/data/content'
-import { assertValidQuestionBank } from '@/data/content/schema'
+import { assertValidQuestionBank, QUESTION_BANK_LIMITS } from '@/data/content/schema'
 import type { Question } from '@/domain/model/types'
 
 function cloneBase(): Question {
@@ -15,6 +15,10 @@ function bankWith(questions: Question[]): { version: string; questions: Question
 }
 
 describe('grade question bank validation', () => {
+  it('keeps strict total-count overrides for expanded grade banks', () => {
+    expect(QUESTION_BANK_LIMITS.perGradeOverrides).toEqual({ 2: 241, 3: 346, 4: 236 })
+  })
+
   it('accepts a valid single-grade sample', () => {
     expect(() => assertValidQuestionBank(bankWith([cloneBase()]), { allowPartial: true })).not.toThrow()
   })

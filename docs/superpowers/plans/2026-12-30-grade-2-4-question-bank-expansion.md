@@ -15,7 +15,13 @@
 - 修改 `tests/data/content/grade2Bank.test.ts`：二年级数学总数 241、年级/索引正确，新加 25 道通过完整 schema，保持乘除范围。
 - 修改 `tests/data/content/grade3Bank.test.ts`：三年级数学总数 346、索引与选择题检查正确，新加题答案选项有效。
 - 修改 `tests/data/content/grade4-6Banks.test.ts`：四年级旧 216 道的平衡矩阵仍正确；新 20 题另验均为四年级、难度 1、格式有效且答案与正确选项一致。
+- 修改 `tests/data/content/gradeQuestionBank.test.ts`：锁定二/三/四年级新的严格题量配额。
+- 修改 `tests/data/content/questionBank.test.ts`：将三年级总量、分布索引、规律题量与新增乘除题量级断言更新为扩容后的契约。
+- 修改 `tests/data/content/curriculumMix.test.ts`：校验新的总量，同时只对原始二年级题集断言既有主题约定。
+- 修改 `tests/data/content/arithmeticAudit.test.ts`：逐题核对新增二年级乘除题的运算结果与单位。
 - 修改 `tests/domain/chinese/schema.test.ts`：二年级 65 题、三年级 100 题（写入 `grade3-challenge.json`，该文件是当前三年级挑战题实际校验入口）、四年级 62 题；新选项题的答案文本必须等于 `optionId` 指向的选项。
+- 修改 `src/data/content/schema.ts`：将严格每年级配额从基线调整为二年级 241、三年级 346、四年级 236，保留其余年级原数量和分层下限。
+- 修改 `README.md`：同步展示变更后的数学各年级数量和本次补充的语文题量。
 - 修改 `src/data/content/questionBank.grade2.json`：追加 25 道二年级数学题，ID `g2-217` 至 `g2-241`。
 - 修改 `src/data/content/questionBank.grade3.json`：追加 100 道三年级数学题，ID `q247` 至 `q346`。
 - 修改 `src/data/content/questionBank.grade4.json`：追加 20 道简单四年级数学题，ID `g4-217` 至 `g4-236`，全部基础难度。
@@ -25,7 +31,7 @@
 
 ## 任务 1：用精确计数与映射断言锁定新增范围
 
-- [ ] 在四个测试文件中先把年级总数更新为预期的 241、346、236、65、100、62，并为新增数据添加如下断言：数学新增 ID 数量分别为 25/100/20；四年级新增题全部 `difficulty === 1`；所有数学选择题 `optionId` 指向选项且选项 label 等于 `answer.value + unit`；中文新增 ID 数量精确、没有重复 ID、所有选项题的 `answer.value` 等于 `optionId` 指向的 label。
+- [ ] 在五个测试文件中先把年级总数更新为预期的 241、346、236、65、100、62，并为新增数据添加如下断言：数学新增 ID 数量分别为 25/100/20；四年级新增题全部 `difficulty === 1`；所有数学选择题 `optionId` 指向选项且选项 label 等于 `answer.value + unit`；中文新增 ID 数量精确、没有重复 ID、所有选项题的 `answer.value` 等于 `optionId` 指向的 label；严格校验配额为 241/346/236。
 - [ ] 运行 `npm run test -- tests/data/content/grade2Bank.test.ts tests/data/content/grade3Bank.test.ts tests/data/content/grade4-6Banks.test.ts tests/domain/chinese/schema.test.ts`。预期：失败且失败点是新增题数量/年级总数仍未达到已批准的数量，不是配置或导入错误。
 
 ## 任务 2：追加数学题数据
@@ -59,6 +65,6 @@
 
 ## 计划自检
 
-- 范围覆盖设计说明中的精确数量、现有 schema、年级范围、四年级简单难度、正确选项映射、重复检查、完整测试与类型检查。
+- 范围覆盖设计说明中的精确数量、严格配额同步、现有题目 schema、年级范围、四年级简单难度、正确选项映射、重复检查、完整测试与类型检查。
 - 三年级语文目标文件使用 `grade3-challenge.json`，因为现有 `schema.test.ts` 的 50 道三年级题从该文件导入；不会误改未被该入口校验的 `grade3.json`。
 - 新增数学题不改变现有四年级 216 题的六类 × 三难度平衡基线；测试需把旧基线与新附加部分分开断言。
