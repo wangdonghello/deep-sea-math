@@ -9773,7 +9773,7 @@
       "category": "basic",
       "story": {
         "title": "乘除练习 2",
-        "body": "每页贴 9 张贝壳，这样的页面有 6 页。一共贴了多少张？"
+        "body": "每页贴 9 张贝壳图卡，这样的页面有 6 页。一共贴了多少张？"
       },
       "requiresFiveStep": false,
       "hints": [
@@ -9807,7 +9807,7 @@
       "category": "basic",
       "story": {
         "title": "乘除练习 3",
-        "body": "每页贴 5 张彩珠，这样的页面有 9 页。一共贴了多少张？"
+        "body": "每页贴 5 张彩珠贴纸，这样的页面有 9 页。一共贴了多少张？"
       },
       "requiresFiveStep": false,
       "hints": [
@@ -9875,7 +9875,7 @@
       "category": "basic",
       "story": {
         "title": "乘除练习 5",
-        "body": "每页贴 6 张珊瑚图章，这样的页面有 7 页。一共贴了多少张？"
+        "body": "每页贴 6 张珊瑚贴纸，这样的页面有 7 页。一共贴了多少张？"
       },
       "requiresFiveStep": false,
       "hints": [
@@ -9909,7 +9909,7 @@
       "category": "basic",
       "story": {
         "title": "乘除练习 6",
-        "body": "把 72 枚海星卡平均分给 8 个小组，每组分到多少枚？"
+        "body": "把 72 张海星卡片平均分给 8 个小组，每组分到多少张？"
       },
       "requiresFiveStep": false,
       "hints": [
@@ -9921,7 +9921,7 @@
       ],
       "answer": {
         "value": 9,
-        "unit": "枚"
+        "unit": "张"
       },
       "similarQuestionIds": [],
       "tags": [
@@ -9943,7 +9943,7 @@
       "category": "basic",
       "story": {
         "title": "乘除练习 7",
-        "body": "把 63 枚玻璃珠平均分给 7 个小组，每组分到多少枚？"
+        "body": "把 63 颗玻璃珠平均分给 7 个小组，每组分到多少颗？"
       },
       "requiresFiveStep": false,
       "hints": [
@@ -9955,7 +9955,7 @@
       ],
       "answer": {
         "value": 9,
-        "unit": "枚"
+        "unit": "颗"
       },
       "similarQuestionIds": [],
       "tags": [
@@ -10011,7 +10011,7 @@
       "category": "basic",
       "story": {
         "title": "乘除练习 9",
-        "body": "把 48 枚珍珠贴纸平均分给 6 个小组，每组分到多少枚？"
+        "body": "把 48 张珍珠贴纸平均分给 6 个小组，每组分到多少张？"
       },
       "requiresFiveStep": false,
       "hints": [
@@ -10023,7 +10023,7 @@
       ],
       "answer": {
         "value": 8,
-        "unit": "枚"
+        "unit": "张"
       },
       "similarQuestionIds": [],
       "tags": [
@@ -10045,7 +10045,7 @@
       "category": "basic",
       "story": {
         "title": "乘除练习 10",
-        "body": "把 81 枚海螺卡平均分给 9 个小组，每组分到多少枚？"
+        "body": "把 81 张海螺卡片平均分给 9 个小组，每组分到多少张？"
       },
       "requiresFiveStep": false,
       "hints": [
@@ -10057,7 +10057,7 @@
       ],
       "answer": {
         "value": 9,
-        "unit": "枚"
+        "unit": "张"
       },
       "similarQuestionIds": [],
       "tags": [

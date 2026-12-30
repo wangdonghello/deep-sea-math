@@ -28,6 +28,28 @@ describe('grade 1/2 arithmetic audit', () => {
     }
   })
 
+  it('grade 2 new multiplication/division stories count cards, stickers, beads, and stamps correctly', () => {
+    const expected = new Map<string, { phrase: string; unit: string }>([
+      ['g2-232', { phrase: '张观察卡', unit: '张' }],
+      ['g2-233', { phrase: '张贝壳图卡', unit: '张' }],
+      ['g2-234', { phrase: '张彩珠贴纸', unit: '张' }],
+      ['g2-235', { phrase: '张小鱼贴纸', unit: '张' }],
+      ['g2-236', { phrase: '张珊瑚贴纸', unit: '张' }],
+      ['g2-237', { phrase: '张海星卡片', unit: '张' }],
+      ['g2-238', { phrase: '颗玻璃珠', unit: '颗' }],
+      ['g2-239', { phrase: '枚海洋邮票', unit: '枚' }],
+      ['g2-240', { phrase: '张珍珠贴纸', unit: '张' }],
+      ['g2-241', { phrase: '张海螺卡片', unit: '张' }],
+    ])
+    const questions = QUESTION_BANK_BY_GRADE[2]?.questions ?? []
+    for (const [id, { phrase, unit }] of expected) {
+      const question = questions.find((item) => item.id === id)
+      expect(question, id).toBeDefined()
+      expect(question!.story.body, id).toContain(phrase)
+      expect(question!.answer.unit, id).toBe(unit)
+    }
+  })
+
   it('grade 1 unit/time/route answers follow sum or difference and match units', () => {
     const questions = QUESTION_BANK_BY_GRADE[1]?.questions.filter(
       (question) => question.type === 'unit-time-route',
@@ -65,8 +87,8 @@ describe('grade 1/2 arithmetic audit', () => {
       const [a, b] = values
       if (question.story.body.includes('平均分给')) {
         expect(question.answer.value, question.story.body).toBe(a / b)
-        const isNewQuestion = question.id.startsWith('g2-') && Number(question.id.slice(3)) >= 232
-        expect(question.answer.unit, question.id).toBe(isNewQuestion ? '枚' : '颗')
+        const newUnits = new Map([['g2-237', '张'], ['g2-238', '颗'], ['g2-239', '枚'], ['g2-240', '张'], ['g2-241', '张']])
+        expect(question.answer.unit, question.id).toBe(newUnits.get(question.id) ?? '颗')
       } else if (question.story.body.includes('每盒装')) {
         expect(question.answer.value, question.story.body).toBe(a / b)
         expect(question.answer.unit).toBe('盒')
