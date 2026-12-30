@@ -7,6 +7,27 @@ function numbersOf(text: string): number[] {
 }
 
 describe('grade 1/2 arithmetic audit', () => {
+  it('grade 2 added animal/material stories use matching classifiers', () => {
+    const expected = new Map([
+      ['g2-217', '只小虾'],
+      ['g2-218', '只海星'],
+      ['g2-219', '枚贝壳'],
+      ['g2-220', '只海龟'],
+      ['g2-221', '条小鱼'],
+      ['g2-222', '颗珍珠'],
+      ['g2-223', '颗珊瑚珠'],
+      ['g2-224', '只海马'],
+      ['g2-225', '枚螺壳'],
+      ['g2-226', '只水母'],
+    ])
+    const questions = QUESTION_BANK_BY_GRADE[2]?.questions ?? []
+    for (const [id, classifier] of expected) {
+      const question = questions.find((item) => item.id === id)
+      expect(question, id).toBeDefined()
+      expect(question!.story.body, id).toContain(classifier)
+    }
+  })
+
   it('grade 1 unit/time/route answers follow sum or difference and match units', () => {
     const questions = QUESTION_BANK_BY_GRADE[1]?.questions.filter(
       (question) => question.type === 'unit-time-route',

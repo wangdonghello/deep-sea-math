@@ -31,6 +31,7 @@ describe('grade 4–6 question banks', () => {
         expect(added).toHaveLength(20)
         expect(added.every((question) => question.grade === 4 && question.difficulty === 1)).toBe(true)
         expect(new Set(added.map((question) => question.id)).size).toBe(20)
+        expect(added.every((question) => /图卡|卡片|记录卡|贴纸|书签卡|照片|图册页|贴画/.test(question.story.body))).toBe(true)
       })
     }
 
