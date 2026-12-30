@@ -23,7 +23,7 @@
  */
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 
-import { ANIMAL_REWARDS, BLIND_BOX_REWARDS, type BlindBoxReward } from '@/data/content/blindBox'
+import { ANIMAL_REWARDS, BLIND_BOX_REWARDS, isBaihuPromoActive, type BlindBoxReward } from '@/data/content/blindBox'
 import { FOOD_ITEMS, TOY_ITEMS } from '@/data/content/petCatalog'
 import { PERFECT_SESSIONS_PER_SHINY, SHINY_SPIRITS, SPIRIT_REWARDS } from '@/data/content/spirits'
 import { SEASON_SPIRITS } from '@/data/content/seasons'
@@ -85,6 +85,7 @@ const {
 
 /** 界面侧的「现在」：饱食度衰减与 UTC 日统计都以它为基准。 */
 const now = ref(clock())
+const baihuPromoActive = computed(() => isBaihuPromoActive(now.value))
 
 /** 动作失败（每日上限、库存不足等）的提示；与加载失败的 `error` 分开。 */
 const actionError = ref('')
@@ -894,6 +895,9 @@ onBeforeUnmount(() => {
             <span>🎁 盲盒</span>
             <span class="pet-room__blindbox-tickets" data-testid="blind-box-tickets">券 {{ state.tickets }}</span>
           </header>
+          <p v-if="baihuPromoActive" class="pet-room__boost" data-testid="baihu-promo">
+            🐯 限时活动：未获得白虎时，抽中白虎概率 100%（北京时间 2027 年 1 月 1 日 00:00 恢复原概率）
+          </p>
           <p v-if="state.nextTicketBoost" class="pet-room__boost" data-testid="blind-box-boost">
             这张券来自全对题组：抽到龙的概率 ×10
           </p>
@@ -911,7 +915,7 @@ onBeforeUnmount(() => {
             <ul>
               <li v-for="reward in BLIND_BOX_REWARDS" :key="reward.id">
                 <span>{{ reward.emoji }} {{ reward.name }}</span>
-                <span>{{ reward.weight }}%</span>
+                <span>{{ baihuPromoActive && reward.id === 'companion-baihu' ? '100%' : `${reward.weight}%` }}</span>
               </li>
             </ul>
             <p>第一次开盒必出宠物；动物不会重复，食物、玩具、经验可重复获得。</p>

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import { ANIMAL_REWARDS, BLIND_BOX_REWARDS, DRAGON_REWARD_IDS, drawBlindBox } from '@/data/content/blindBox'
+import { ANIMAL_REWARDS, BLIND_BOX_REWARDS, BAIHU_PROMO_END_AT, BAIHU_PROMO_START_AT, DRAGON_REWARD_IDS, drawBlindBox, isBaihuPromoActive } from '@/data/content/blindBox'
 
 describe('blind box catalog', () => {
   it('奖励按概率从大到小排列，权重合计 100', () => {
@@ -36,4 +36,22 @@ describe('blind box catalog', () => {
     const draw = drawBlindBox(() => 0.5, owned)
     expect(draw.reward.kind).not.toBe('animal')
   })
+  it('白虎限时 100%：北京时间 2026 年底前必出，2027-01-01 00:00 起恢复正常', () => {
+    expect(isBaihuPromoActive(BAIHU_PROMO_START_AT - 1)).toBe(false)
+    expect(isBaihuPromoActive(BAIHU_PROMO_START_AT)).toBe(true)
+    expect(isBaihuPromoActive(BAIHU_PROMO_END_AT - 1)).toBe(true)
+    expect(isBaihuPromoActive(BAIHU_PROMO_END_AT)).toBe(false)
+
+    expect(drawBlindBox(() => 0.9999, [], false, false, BAIHU_PROMO_END_AT - 1).reward.id).toBe('companion-baihu')
+    expect(drawBlindBox(() => 0.9999, [], true, false, BAIHU_PROMO_END_AT - 1).reward.id).toBe('companion-baihu')
+    expect(drawBlindBox(() => 0, [], false, false, BAIHU_PROMO_END_AT).reward.kind).toBe('xp')
+    expect(DRAGON_REWARD_IDS).toContain(drawBlindBox(() => 0.7, [], false, true, BAIHU_PROMO_END_AT).reward.id)
+  })
+
+  it('白虎已拥有后活动期不再重复出白虎，恢复正常池', () => {
+    const owned = ['companion-baihu']
+    expect(drawBlindBox(() => 0, owned, false, false, BAIHU_PROMO_END_AT - 1).reward.id).not.toBe('companion-baihu')
+    expect(drawBlindBox(() => 0, owned, false, false, BAIHU_PROMO_END_AT - 1).reward.kind).toBe('xp')
+  })
+
 })

@@ -9,6 +9,8 @@
  * - 第一只宠物由第一次开盒保证抽出动物，避免新档案抽到食物后没有宠物。
  * - 动物概率按“剩余未拥有动物”重新归一化，因此神龙在后期会更稀有一点，
  *   但不会因为动物集齐就开不了盒。
+ * - 限时活动：北京时间 2026-12-30 00:00 至 2027-01-01 00:00，未拥有白虎时必出白虎；
+ *   2027-01-01 00:00 起恢复上面的正常概率。
  */
 
 export type BlindBoxKind = 'snack' | 'xp' | 'toy' | 'animal'
@@ -54,6 +56,16 @@ export const DRAGON_REWARD_IDS: readonly string[] = [
   'companion-dragon', 'companion-yinglong', 'companion-zhulong', 'companion-qinglong',
 ]
 
+
+/** 白虎限时 100% 的北京时间区间：2026-12-30 00:00 起，到 2027-01-01 00:00 结束（左闭右开）。 */
+export const BAIHU_PROMO_START_AT = Date.UTC(2026, 11, 29, 16, 0, 0)
+export const BAIHU_PROMO_END_AT = Date.UTC(2026, 11, 31, 16, 0, 0)
+
+/** 指定时刻是否处于白虎 100% 活动期内（按北京时间判断）。 */
+export function isBaihuPromoActive(now: number): boolean {
+  return now >= BAIHU_PROMO_START_AT && now < BAIHU_PROMO_END_AT
+}
+
 export interface BlindBoxDraw {
   readonly reward: BlindBoxReward
   /** 兼容旧日志：历史事件里可能记录过重复动物转换。 */
@@ -83,18 +95,24 @@ function pickWeighted(random: () => number, pool: readonly BlindBoxReward[]): Bl
  * @param ownedAnimalIds 已拥有的动物 id，重复的不进入抽取池。
  * @param firstPet 第一次开盒：只在动物池里抽，保证新档案先拿到宠物。
  * @param dragonBoost 该券来自正确率 100% 的题组：龙的权重 ×10。
+ * @param now 抽盒时刻；白虎活动期内（北京时间 2026 年底前）若未拥有白虎则必出。
  */
 export function drawBlindBox(
   random: () => number,
   ownedAnimalIds: readonly string[],
   firstPet = false,
   dragonBoost = false,
+  now = 0,
 ): BlindBoxDraw {
   const unownedAnimals = ANIMAL_REWARDS.filter((reward) => !ownedAnimalIds.includes(reward.id))
   const pool = firstPet
     ? unownedAnimals
     : BLIND_BOX_REWARDS.filter((reward) => reward.kind !== 'animal' || !ownedAnimalIds.includes(reward.id))
   if (pool.length === 0) throw new Error('盲盒里暂时没有可抽的奖励')
+  if (isBaihuPromoActive(now)) {
+    const baihu = pool.find((reward) => reward.id === 'companion-baihu')
+    if (baihu !== undefined) return { reward: baihu }
+  }
   if (!dragonBoost) return { reward: pickWeighted(random, pool) }
 
   // 把「龙的总概率」精确放大到原来的 10 倍，而不是简单把权重 ×10：
